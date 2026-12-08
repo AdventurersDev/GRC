@@ -1,0 +1,945 @@
+{
+ "count": 36,
+ "note": "De-branded policy templates. Placeholders: [Organization], [Name], [contact email], [internal link], [phone], [organization number].",
+ "policies": [
+  {
+   "slug": "acceptableusepolicy",
+   "file": "policies/acceptableusepolicy.md",
+   "title": "Acceptable Use Policy",
+   "category": "Security",
+   "source_label": "acceptableusepolicy-v4",
+   "words": 1018,
+   "library_controls": [
+    "GOV-01",
+    "HR-02",
+    "AST-04",
+    "END-01",
+    "END-02",
+    "END-04"
+   ],
+   "soc2": [
+    "C1.1",
+    "CC1.1",
+    "CC1.3",
+    "CC1.4",
+    "CC2.1",
+    "CC2.2",
+    "CC5.2",
+    "CC5.3",
+    "CC6.1",
+    "CC6.4",
+    "CC6.5",
+    "CC6.6",
+    "CC6.7",
+    "CC6.8",
+    "CC7.1",
+    "CC7.2"
+   ],
+   "gdpr": [
+    "5",
+    "24",
+    "25",
+    "28",
+    "29",
+    "32",
+    "34"
+   ]
+  },
+  {
+   "slug": "anti-corruption-anti-briberypolicy",
+   "file": "policies/anti-corruption-anti-briberypolicy.md",
+   "title": "Anti-corruption & anti-bribery policy",
+   "category": "HR & conduct",
+   "source_label": "anti-corruption-anti-briberypolicy-v3-4",
+   "words": 659,
+   "library_controls": [
+    "GOV-02"
+   ],
+   "soc2": [
+    "CC1.1",
+    "CC1.4",
+    "CC1.5"
+   ],
+   "gdpr": []
+  },
+  {
+   "slug": "anti-harassment-anti-bullyingpolicy",
+   "file": "policies/anti-harassment-anti-bullyingpolicy.md",
+   "title": "Rev_B 230323",
+   "category": "HR & conduct",
+   "source_label": "anti-harassment-anti-bullyingpolicy-v2-1",
+   "words": 2666,
+   "library_controls": [
+    "GOV-02",
+    "HR-06"
+   ],
+   "soc2": [
+    "CC1.1",
+    "CC1.4",
+    "CC1.5"
+   ],
+   "gdpr": [
+    "32"
+   ]
+  },
+  {
+   "slug": "assetmanagementpolicy",
+   "file": "policies/assetmanagementpolicy.md",
+   "title": "Asset Management Policy for [Organization]",
+   "category": "Security",
+   "source_label": "assetmanagementpolicy-v3",
+   "words": 1800,
+   "library_controls": [
+    "AST-01",
+    "AST-02",
+    "AST-03",
+    "AST-04",
+    "CFG-01"
+   ],
+   "soc2": [
+    "C1.1",
+    "C1.2",
+    "CC2.1",
+    "CC6.1",
+    "CC6.4",
+    "CC6.5",
+    "CC6.7",
+    "CC6.8",
+    "CC7.1",
+    "CC8.1",
+    "P4.3"
+   ],
+   "gdpr": [
+    "5",
+    "9",
+    "25",
+    "32"
+   ]
+  },
+  {
+   "slug": "backuppolicy",
+   "file": "policies/backuppolicy.md",
+   "title": "Backup Policy",
+   "category": "Continuity",
+   "source_label": "backuppolicy-v3",
+   "words": 449,
+   "library_controls": [
+    "BCP-03",
+    "BCP-04",
+    "BCP-05"
+   ],
+   "soc2": [
+    "A1.2",
+    "A1.3",
+    "CC9.1"
+   ],
+   "gdpr": [
+    "32"
+   ]
+  },
+  {
+   "slug": "breachnotificationpolicy",
+   "file": "policies/breachnotificationpolicy.md",
+   "title": "Breach Notification Policy",
+   "category": "Privacy (HIPAA)",
+   "source_label": "breachnotificationpolicy-v4",
+   "words": 3768,
+   "library_controls": [
+    "INC-05",
+    "INC-06",
+    "INC-07"
+   ],
+   "soc2": [
+    "CC2.3",
+    "CC7.3",
+    "CC7.4",
+    "CC7.5",
+    "P6.3",
+    "P6.6"
+   ],
+   "gdpr": [
+    "33",
+    "34"
+   ]
+  },
+  {
+   "slug": "businessassociatepolicy",
+   "file": "policies/businessassociatepolicy.md",
+   "title": "Business Associate Policy (HIPAA) for [Organization]",
+   "category": "Privacy (HIPAA)",
+   "source_label": "businessassociatepolicy-v6",
+   "words": 4595,
+   "library_controls": [
+    "VND-05",
+    "PRV-17"
+   ],
+   "soc2": [
+    "CC2.3",
+    "CC9.2",
+    "P6.4"
+   ],
+   "gdpr": [
+    "28",
+    "29",
+    "32"
+   ]
+  },
+  {
+   "slug": "businesscontinuityplan",
+   "file": "policies/businesscontinuityplan.md",
+   "title": "Business Continuity Plan",
+   "category": "Continuity",
+   "source_label": "businesscontinuityplan-v5",
+   "words": 1670,
+   "library_controls": [
+    "BCP-01",
+    "BCP-02"
+   ],
+   "soc2": [
+    "A1.2",
+    "A1.3",
+    "CC5.3",
+    "CC7.5",
+    "CC9.1"
+   ],
+   "gdpr": [
+    "32"
+   ]
+  },
+  {
+   "slug": "changemanagementpolicy",
+   "file": "policies/changemanagementpolicy.md",
+   "title": "Change Management Policy",
+   "category": "Security",
+   "source_label": "changemanagementpolicy-v1-1",
+   "words": 1001,
+   "library_controls": [
+    "CHG-01",
+    "CHG-02",
+    "CHG-03",
+    "CHG-04",
+    "CHG-05",
+    "CHG-06"
+   ],
+   "soc2": [
+    "CC5.1",
+    "CC5.2",
+    "CC5.3",
+    "CC6.1",
+    "CC8.1",
+    "PI1.3"
+   ],
+   "gdpr": [
+    "25",
+    "32"
+   ]
+  },
+  {
+   "slug": "codeofconduct",
+   "file": "policies/codeofconduct.md",
+   "title": "Code of Conduct",
+   "category": "HR & conduct",
+   "source_label": "codeofconduct-v4-5",
+   "words": 754,
+   "library_controls": [
+    "GOV-02",
+    "HR-06"
+   ],
+   "soc2": [
+    "CC1.1",
+    "CC1.4",
+    "CC1.5"
+   ],
+   "gdpr": [
+    "32"
+   ]
+  },
+  {
+   "slug": "corporatesocialresponsibility-csr",
+   "file": "policies/corporatesocialresponsibility-csr.md",
+   "title": "Corporate Social Responsibility (CSR) for [Organization]",
+   "category": "Corporate",
+   "source_label": "corporatesocialresponsibility-csr-v4",
+   "words": 528,
+   "library_controls": [],
+   "soc2": [],
+   "gdpr": []
+  },
+  {
+   "slug": "dataclassificationpolicy",
+   "file": "policies/dataclassificationpolicy.md",
+   "title": "Data Classification Policy for [Organization]",
+   "category": "Security",
+   "source_label": "dataclassificationpolicy-v3",
+   "words": 882,
+   "library_controls": [
+    "AST-02",
+    "CNF-03",
+    "CRY-01"
+   ],
+   "soc2": [
+    "C1.1",
+    "C1.2",
+    "CC2.1",
+    "CC6.1",
+    "CC6.6",
+    "CC6.7",
+    "P4.2",
+    "P4.3"
+   ],
+   "gdpr": [
+    "5",
+    "9",
+    "17",
+    "25",
+    "32",
+    "34"
+   ]
+  },
+  {
+   "slug": "dataprotectionpolicy",
+   "file": "policies/dataprotectionpolicy.md",
+   "title": "Data Protection Policy (Privacy Version)",
+   "category": "Security",
+   "source_label": "dataprotectionpolicy-v4-3",
+   "words": 1893,
+   "library_controls": [
+    "AST-02",
+    "CRY-01",
+    "CRY-02",
+    "CNF-05",
+    "ACC-11",
+    "LOG-02"
+   ],
+   "soc2": [
+    "C1.1",
+    "CC2.1",
+    "CC6.1",
+    "CC6.3",
+    "CC6.6",
+    "CC6.7",
+    "CC7.2"
+   ],
+   "gdpr": [
+    "5",
+    "9",
+    "28",
+    "29",
+    "32",
+    "34"
+   ]
+  },
+  {
+   "slug": "dataretentionpolicy",
+   "file": "policies/dataretentionpolicy.md",
+   "title": "Data Retention Policy",
+   "category": "Privacy",
+   "source_label": "dataretentionpolicy-v3-1",
+   "words": 296,
+   "library_controls": [
+    "CNF-03",
+    "CNF-04"
+   ],
+   "soc2": [
+    "C1.2",
+    "P4.2",
+    "P4.3"
+   ],
+   "gdpr": [
+    "5",
+    "17",
+    "25",
+    "28"
+   ]
+  },
+  {
+   "slug": "disasterrecoveryplan",
+   "file": "policies/disasterrecoveryplan.md",
+   "title": "Disaster Recovery Plan",
+   "category": "Continuity",
+   "source_label": "disasterrecoveryplan-v4",
+   "words": 1381,
+   "library_controls": [
+    "BCP-01",
+    "BCP-02",
+    "BCP-05"
+   ],
+   "soc2": [
+    "A1.2",
+    "A1.3",
+    "CC5.3",
+    "CC7.5",
+    "CC9.1"
+   ],
+   "gdpr": [
+    "32"
+   ]
+  },
+  {
+   "slug": "dsepolicy",
+   "file": "policies/dsepolicy.md",
+   "title": "Display Screen Equipment (DSE)",
+   "category": "HR & conduct",
+   "source_label": "dsepolicy-v2-1",
+   "words": 470,
+   "library_controls": [],
+   "soc2": [],
+   "gdpr": []
+  },
+  {
+   "slug": "dtacstatement",
+   "file": "policies/dtacstatement.md",
+   "title": "To Whom It May Concern,",
+   "category": "Statement / notice",
+   "source_label": "dtacstatement-v1-1",
+   "words": 307,
+   "library_controls": [
+    "COM-01"
+   ],
+   "soc2": [
+    "CC2.3",
+    "CC3.1"
+   ],
+   "gdpr": []
+  },
+  {
+   "slug": "encryptionpolicy",
+   "file": "policies/encryptionpolicy.md",
+   "title": "Encryption Policy",
+   "category": "Security",
+   "source_label": "encryptionpolicy-v5",
+   "words": 1405,
+   "library_controls": [
+    "CRY-01",
+    "CRY-02",
+    "CRY-03",
+    "END-01"
+   ],
+   "soc2": [
+    "C1.1",
+    "CC6.1",
+    "CC6.6",
+    "CC6.7"
+   ],
+   "gdpr": [
+    "32",
+    "34"
+   ]
+  },
+  {
+   "slug": "equality-diversity-inclusion",
+   "file": "policies/equality-diversity-inclusion.md",
+   "title": "Equality, Diversity & Inclusion (EDI) Policy",
+   "category": "HR & conduct",
+   "source_label": "equality-diversity-inclusion-v2-4",
+   "words": 2042,
+   "library_controls": [
+    "GOV-02"
+   ],
+   "soc2": [
+    "CC1.1",
+    "CC1.4",
+    "CC1.5"
+   ],
+   "gdpr": []
+  },
+  {
+   "slug": "incidentresponseplan",
+   "file": "policies/incidentresponseplan.md",
+   "title": "Incident Response Plan",
+   "category": "Security",
+   "source_label": "incidentresponseplan-v3",
+   "words": 3681,
+   "library_controls": [
+    "INC-01",
+    "INC-02",
+    "INC-03",
+    "INC-04",
+    "INC-05",
+    "INC-06",
+    "INC-07"
+   ],
+   "soc2": [
+    "CC2.3",
+    "CC4.2",
+    "CC7.3",
+    "CC7.4",
+    "CC7.5",
+    "CC9.1",
+    "P6.3",
+    "P6.6"
+   ],
+   "gdpr": [
+    "32",
+    "33",
+    "34"
+   ]
+  },
+  {
+   "slug": "informationsecuritymanagementsystem-isms-plan",
+   "file": "policies/informationsecuritymanagementsystem-isms-plan.md",
+   "title": "Information Security Management System Plan",
+   "category": "Security (ISMS)",
+   "source_label": "informationsecuritymanagementsystem-isms-plan-v3",
+   "words": 10557,
+   "library_controls": [
+    "GOV-01",
+    "GOV-04",
+    "GOV-05",
+    "GOV-07",
+    "GOV-08",
+    "RSK-01",
+    "RSK-02"
+   ],
+   "soc2": [
+    "A1.2",
+    "CC1.1",
+    "CC1.2",
+    "CC1.3",
+    "CC1.5",
+    "CC2.1",
+    "CC2.2",
+    "CC3.1",
+    "CC3.2",
+    "CC3.3",
+    "CC3.4",
+    "CC4.1",
+    "CC4.2",
+    "CC5.1",
+    "CC5.2",
+    "CC5.3",
+    "CC9.1"
+   ],
+   "gdpr": [
+    "5",
+    "24",
+    "25",
+    "32"
+   ]
+  },
+  {
+   "slug": "informationsecuritypolicy",
+   "file": "policies/informationsecuritypolicy.md",
+   "title": "Information Security Policy",
+   "category": "Security",
+   "source_label": "informationsecuritypolicy-v3-3",
+   "words": 2602,
+   "library_controls": [
+    "GOV-01",
+    "ACC-01",
+    "HR-03"
+   ],
+   "soc2": [
+    "CC1.1",
+    "CC1.4",
+    "CC2.1",
+    "CC2.2",
+    "CC5.2",
+    "CC5.3",
+    "CC6.1",
+    "CC6.2",
+    "CC6.3"
+   ],
+   "gdpr": [
+    "5",
+    "24",
+    "25",
+    "29",
+    "32",
+    "39"
+   ]
+  },
+  {
+   "slug": "loggingandmonitoringpolicy",
+   "file": "policies/loggingandmonitoringpolicy.md",
+   "title": "Logging and Monitoring Policy",
+   "category": "Security",
+   "source_label": "loggingandmonitoringpolicy-v1-3",
+   "words": 1633,
+   "library_controls": [
+    "LOG-01",
+    "LOG-02",
+    "LOG-03"
+   ],
+   "soc2": [
+    "CC7.2",
+    "CC7.3"
+   ],
+   "gdpr": [
+    "32",
+    "33"
+   ]
+  },
+  {
+   "slug": "passwordpolicy",
+   "file": "policies/passwordpolicy.md",
+   "title": "Password Policy",
+   "category": "Security",
+   "source_label": "passwordpolicy-v3-2",
+   "words": 394,
+   "library_controls": [
+    "ACC-04",
+    "END-05"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.6"
+   ],
+   "gdpr": [
+    "32"
+   ]
+  },
+  {
+   "slug": "physicalsecuritypolicy",
+   "file": "policies/physicalsecuritypolicy.md",
+   "title": "Physical Security Policy",
+   "category": "Security",
+   "source_label": "physicalsecuritypolicy-v3-2",
+   "words": 1304,
+   "library_controls": [
+    "PHY-01",
+    "PHY-02"
+   ],
+   "soc2": [
+    "A1.2",
+    "CC6.4",
+    "CC9.2"
+   ],
+   "gdpr": [
+    "28",
+    "32"
+   ]
+  },
+  {
+   "slug": "privacy-use-anddisclosurepolicy",
+   "file": "policies/privacy-use-anddisclosurepolicy.md",
+   "title": "Privacy, Use, and Disclosure Policy for [Organization]",
+   "category": "Privacy",
+   "source_label": "privacy-use-anddisclosurepolicy-v1-3",
+   "words": 927,
+   "library_controls": [
+    "PRV-01",
+    "PRV-17",
+    "PRV-23"
+   ],
+   "soc2": [
+    "CC2.1",
+    "CC2.3",
+    "P3.1",
+    "P6.1",
+    "P6.2",
+    "P6.4",
+    "P6.7"
+   ],
+   "gdpr": [
+    "6",
+    "9",
+    "10",
+    "15",
+    "19",
+    "28",
+    "29",
+    "30",
+    "32"
+   ]
+  },
+  {
+   "slug": "privacyandpersonaldataprotectionpolicy",
+   "file": "policies/privacyandpersonaldataprotectionpolicy.md",
+   "title": "Rev C_0324",
+   "category": "Privacy",
+   "source_label": "privacyandpersonaldataprotectionpolicy-v4-1",
+   "words": 2164,
+   "library_controls": [
+    "PRV-01",
+    "PRV-02",
+    "PRV-03",
+    "PRV-04",
+    "PRV-06",
+    "PRV-10",
+    "PRV-13",
+    "PRV-15",
+    "INC-05"
+   ],
+   "soc2": [
+    "CC1.3",
+    "CC2.1",
+    "CC2.3",
+    "CC3.2",
+    "CC3.4",
+    "CC7.3",
+    "CC7.4",
+    "CC9.2",
+    "P1.1",
+    "P2.1",
+    "P3.1",
+    "P3.2",
+    "P5.1",
+    "P5.2",
+    "P6.1",
+    "P6.6",
+    "P8.1"
+   ],
+   "gdpr": [
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "24",
+    "26",
+    "30",
+    "33",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "44",
+    "45",
+    "46",
+    "47",
+    "49"
+   ]
+  },
+  {
+   "slug": "purchasingpolicy",
+   "file": "policies/purchasingpolicy.md",
+   "title": "Purchasing Policy",
+   "category": "Corporate",
+   "source_label": "purchasingpolicy-v5-3",
+   "words": 795,
+   "library_controls": [
+    "VND-02"
+   ],
+   "soc2": [
+    "CC3.2",
+    "CC9.2"
+   ],
+   "gdpr": [
+    "28"
+   ]
+  },
+  {
+   "slug": "responsibledisclosurepolicy",
+   "file": "policies/responsibledisclosurepolicy.md",
+   "title": "Responsible Disclosure Policy",
+   "category": "Security",
+   "source_label": "responsibledisclosurepolicy-v3",
+   "words": 925,
+   "library_controls": [
+    "COM-02"
+   ],
+   "soc2": [
+    "CC2.3",
+    "CC7.3",
+    "P8.1"
+   ],
+   "gdpr": []
+  },
+  {
+   "slug": "riskassessmentpolicy",
+   "file": "policies/riskassessmentpolicy.md",
+   "title": "Risk Assessment Policy",
+   "category": "Security",
+   "source_label": "riskassessmentpolicy-v3",
+   "words": 1144,
+   "library_controls": [
+    "RSK-01",
+    "RSK-02"
+   ],
+   "soc2": [
+    "A1.2",
+    "CC3.1",
+    "CC3.2",
+    "CC3.3",
+    "CC3.4",
+    "CC4.1",
+    "CC4.2",
+    "CC5.1",
+    "CC5.2",
+    "CC5.3",
+    "CC9.1"
+   ],
+   "gdpr": [
+    "24",
+    "25",
+    "32"
+   ]
+  },
+  {
+   "slug": "softwaredevelopmentlifecyclepolicy",
+   "file": "policies/softwaredevelopmentlifecyclepolicy.md",
+   "title": "1. Purpose",
+   "category": "Security",
+   "source_label": "softwaredevelopmentlifecyclepolicy-v4-3",
+   "words": 771,
+   "library_controls": [
+    "CHG-01",
+    "CHG-03",
+    "CHG-07",
+    "CHG-08",
+    "PRV-11",
+    "VUL-04"
+   ],
+   "soc2": [
+    "C1.1",
+    "CC1.4",
+    "CC5.1",
+    "CC5.2",
+    "CC5.3",
+    "CC7.1",
+    "CC8.1"
+   ],
+   "gdpr": [
+    "5",
+    "25",
+    "32"
+   ]
+  },
+  {
+   "slug": "systemaccesscontrolpolicy",
+   "file": "policies/systemaccesscontrolpolicy.md",
+   "title": "System Access Control Policy",
+   "category": "Security",
+   "source_label": "systemaccesscontrolpolicy-v3-1",
+   "words": 769,
+   "library_controls": [
+    "ACC-01",
+    "ACC-02",
+    "ACC-03",
+    "ACC-04",
+    "ACC-05",
+    "ACC-06",
+    "ACC-07",
+    "ACC-08",
+    "ACC-09"
+   ],
+   "soc2": [
+    "C1.1",
+    "CC4.1",
+    "CC5.1",
+    "CC5.2",
+    "CC5.3",
+    "CC6.1",
+    "CC6.2",
+    "CC6.3",
+    "CC6.4",
+    "CC6.6"
+   ],
+   "gdpr": [
+    "25",
+    "29",
+    "32"
+   ]
+  },
+  {
+   "slug": "vendormanagementpolicy",
+   "file": "policies/vendormanagementpolicy.md",
+   "title": "Vendor Management Policy",
+   "category": "Security",
+   "source_label": "vendormanagementpolicy-v3",
+   "words": 1952,
+   "library_controls": [
+    "VND-01",
+    "VND-02",
+    "VND-03",
+    "VND-04"
+   ],
+   "soc2": [
+    "CC2.3",
+    "CC3.2",
+    "CC3.4",
+    "CC4.1",
+    "CC6.4",
+    "CC9.2",
+    "P6.4",
+    "P6.5"
+   ],
+   "gdpr": [
+    "28"
+   ]
+  },
+  {
+   "slug": "vulnerabilitymanagementpolicy",
+   "file": "policies/vulnerabilitymanagementpolicy.md",
+   "title": "Vulnerability Management Policy",
+   "category": "Security",
+   "source_label": "vulnerabilitymanagementpolicy-v4",
+   "words": 930,
+   "library_controls": [
+    "VUL-01",
+    "VUL-02",
+    "VUL-03"
+   ],
+   "soc2": [
+    "CC3.2",
+    "CC4.1",
+    "CC4.2",
+    "CC5.2",
+    "CC7.1"
+   ],
+   "gdpr": [
+    "32"
+   ]
+  },
+  {
+   "slug": "websiteprivacynotice",
+   "file": "policies/websiteprivacynotice.md",
+   "title": "Website Privacy Policy",
+   "category": "Statement / notice",
+   "source_label": "websiteprivacynotice-v2",
+   "words": 1199,
+   "library_controls": [
+    "PRV-03",
+    "PRV-05"
+   ],
+   "soc2": [
+    "CC2.3",
+    "P1.1",
+    "P2.1"
+   ],
+   "gdpr": [
+    "5",
+    "7",
+    "11",
+    "12",
+    "13",
+    "14",
+    "21",
+    "24",
+    "26"
+   ]
+  },
+  {
+   "slug": "whistle-blowingpolicy",
+   "file": "policies/whistle-blowingpolicy.md",
+   "title": "Whistleblowing policy",
+   "category": "HR & conduct",
+   "source_label": "whistle-blowingpolicy-v2-3",
+   "words": 2386,
+   "library_controls": [
+    "COM-03"
+   ],
+   "soc2": [
+    "CC1.1",
+    "CC1.5",
+    "CC2.2"
+   ],
+   "gdpr": []
+  }
+ ]
+}

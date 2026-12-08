@@ -1,0 +1,4 @@
+interface:
+  display_name: "Maintain Sources"
+  short_description: "Index and reconcile compliance sources"
+  default_prompt: "Use $compliance-maintain-sources to ingest and reconcile these sources."

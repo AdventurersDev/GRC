@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vendor Review"
+  short_description: "Review vendor reports, DPAs, BAAs and terms"
+  default_prompt: "Use $compliance-vendor-review to review this vendor."

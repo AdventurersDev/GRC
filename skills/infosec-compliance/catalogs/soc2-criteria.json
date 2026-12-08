@@ -1,0 +1,1892 @@
+{
+ "framework": "SOC 2",
+ "edition": "2017 Trust Services Criteria, revised points of focus 2022",
+ "status_as_of": "2026-12-07",
+ "note": "Requirement text and points of focus are paraphrases written for this plugin, not AICPA wording. Use the licensed AICPA publication (or the GRC platform's licensed copy) for exact text.",
+ "count": 61,
+ "criteria": [
+  {
+   "id": "CC1.1",
+   "category": "Security (common criteria)",
+   "series": "CC1 Control environment",
+   "title": "Integrity and ethical values",
+   "requirement": "The entity shows a commitment to integrity and ethical values.",
+   "focus": [
+    "Tone at the top set by board and management",
+    "Standards of conduct defined and communicated",
+    "Adherence to standards evaluated",
+    "Deviations addressed in a timely way",
+    "Third-party service providers held to the standards"
+   ],
+   "evidence": [
+    "Code of conduct and acknowledgments",
+    "Background check records",
+    "Whistleblower/ethics channel",
+    "Disciplinary records for deviations"
+   ],
+   "library_controls": [
+    "GOV-01",
+    "GOV-02",
+    "HR-01",
+    "HR-02",
+    "HR-05",
+    "COM-03"
+   ],
+   "drata_dcf": [
+    "DCF-40",
+    "DCF-9",
+    "DCF-32",
+    "DCF-38",
+    "DCF-39"
+   ]
+  },
+  {
+   "id": "CC1.2",
+   "category": "Security (common criteria)",
+   "series": "CC1 Control environment",
+   "title": "Board independence and oversight",
+   "requirement": "The board (or equivalent governing body) is independent of management and oversees the design and operation of internal control.",
+   "focus": [
+    "Oversight responsibilities defined",
+    "Relevant expertise on the board",
+    "Independence from management",
+    "Oversight of security, availability and other in-scope commitments",
+    "Supplements with external expertise where needed"
+   ],
+   "evidence": [
+    "Board or governing body charter",
+    "Minutes showing security/risk reporting",
+    "Board composition and independence notes"
+   ],
+   "library_controls": [
+    "GOV-03",
+    "GOV-04",
+    "ISMS-04"
+   ],
+   "drata_dcf": [
+    "DCF-19",
+    "DCF-41",
+    "DCF-42",
+    "DCF-144",
+    "DCF-146"
+   ]
+  },
+  {
+   "id": "CC1.3",
+   "category": "Security (common criteria)",
+   "series": "CC1 Control environment",
+   "title": "Structures, reporting lines and responsibilities",
+   "requirement": "Management, with board oversight, sets structures, reporting lines and appropriate authorities and responsibilities to pursue objectives.",
+   "focus": [
+    "Considers all structures of the entity",
+    "Reporting lines established",
+    "Authorities and responsibilities defined and limited",
+    "Roles for third parties defined",
+    "Structures reviewed periodically"
+   ],
+   "evidence": [
+    "Org chart",
+    "Role descriptions incl. security and privacy roles",
+    "RACI or ownership register",
+    "Employment/contractor terms"
+   ],
+   "library_controls": [
+    "GOV-03",
+    "GOV-04",
+    "GOV-09",
+    "HR-02",
+    "PRV-13",
+    "PRV-14"
+   ],
+   "drata_dcf": [
+    "DCF-14",
+    "DCF-42",
+    "DCF-144",
+    "DCF-173"
+   ]
+  },
+  {
+   "id": "CC1.4",
+   "category": "Security (common criteria)",
+   "series": "CC1 Control environment",
+   "title": "Competence",
+   "requirement": "The entity demonstrates a commitment to attract, develop and retain competent individuals in line with objectives.",
+   "focus": [
+    "Competence policies and practices set",
+    "Competence evaluated and shortfalls addressed",
+    "Talent attracted, developed and retained",
+    "Succession planned",
+    "Training to maintain technical competence"
+   ],
+   "evidence": [
+    "Job descriptions with required skills",
+    "Hiring/screening records",
+    "Security awareness and role training completion",
+    "Performance reviews"
+   ],
+   "library_controls": [
+    "GOV-02",
+    "HR-01",
+    "HR-02",
+    "HR-03",
+    "HR-04",
+    "HR-05",
+    "CHG-08",
+    "AI-03"
+   ],
+   "drata_dcf": [
+    "DCF-40",
+    "DCF-36",
+    "DCF-38",
+    "DCF-44",
+    "DCF-46"
+   ]
+  },
+  {
+   "id": "CC1.5",
+   "category": "Security (common criteria)",
+   "series": "CC1 Control environment",
+   "title": "Accountability",
+   "requirement": "The entity holds individuals accountable for their internal control responsibilities.",
+   "focus": [
+    "Accountability enforced through structures and authorities",
+    "Performance measures and incentives set",
+    "Pressures considered",
+    "Performance evaluated and rewards/discipline applied"
+   ],
+   "evidence": [
+    "Performance evaluations",
+    "Disciplinary policy and cases",
+    "Signed responsibilities/acknowledgments"
+   ],
+   "library_controls": [
+    "GOV-02",
+    "GOV-04",
+    "HR-05",
+    "HR-06",
+    "COM-03"
+   ],
+   "drata_dcf": [
+    "DCF-9",
+    "DCF-14",
+    "DCF-38",
+    "DCF-44",
+    "DCF-570"
+   ]
+  },
+  {
+   "id": "CC2.1",
+   "category": "Security (common criteria)",
+   "series": "CC2 Information and communication",
+   "title": "Quality information",
+   "requirement": "The entity obtains or generates and uses relevant, quality information to support the functioning of internal control.",
+   "focus": [
+    "Information requirements identified",
+    "Internal and external data captured",
+    "Data processed into reliable information",
+    "Quality maintained through processing",
+    "Information assets inventoried and documented"
+   ],
+   "evidence": [
+    "Asset and data inventories",
+    "Architecture and data-flow diagrams",
+    "System description",
+    "Policy set with version control"
+   ],
+   "library_controls": [
+    "GOV-01",
+    "GOV-05",
+    "ISMS-05",
+    "COM-05",
+    "AST-01",
+    "AST-02",
+    "PRV-01",
+    "AI-01"
+   ],
+   "drata_dcf": [
+    "DCF-13",
+    "DCF-20",
+    "DCF-21",
+    "DCF-22",
+    "DCF-33"
+   ]
+  },
+  {
+   "id": "CC2.2",
+   "category": "Security (common criteria)",
+   "series": "CC2 Information and communication",
+   "title": "Internal communication",
+   "requirement": "The entity communicates information internally, including objectives and responsibilities for internal control, needed to support internal control.",
+   "focus": [
+    "Internal control information communicated",
+    "Communication with the board",
+    "Separate channels for reporting (e.g. whistleblowing)",
+    "Responsibilities communicated to personnel",
+    "Security and privacy obligations communicated"
+   ],
+   "evidence": [
+    "Policy publication and acknowledgments",
+    "Security training content and completion",
+    "Internal channels and announcements",
+    "Incident reporting instructions"
+   ],
+   "library_controls": [
+    "GOV-01",
+    "GOV-04",
+    "HR-03",
+    "HR-04",
+    "COM-03",
+    "AI-03"
+   ],
+   "drata_dcf": [
+    "DCF-9",
+    "DCF-14",
+    "DCF-32",
+    "DCF-33",
+    "DCF-36"
+   ]
+  },
+  {
+   "id": "CC2.3",
+   "category": "Security (common criteria)",
+   "series": "CC2 Information and communication",
+   "title": "External communication",
+   "requirement": "The entity communicates with external parties about matters affecting the functioning of internal control.",
+   "focus": [
+    "Communication with external parties about commitments",
+    "Inbound channels from customers and others",
+    "Communication with the board about external findings",
+    "Separate channels for external reporting",
+    "System boundaries and changes communicated to users"
+   ],
+   "evidence": [
+    "Terms of service, MSA, SLA",
+    "Security/trust page or documentation",
+    "Customer change notifications",
+    "External vulnerability/incident reporting channel"
+   ],
+   "library_controls": [
+    "GOV-10",
+    "GOV-11",
+    "COM-01",
+    "COM-02",
+    "COM-04",
+    "INC-06",
+    "INC-08",
+    "VND-03",
+    "VND-04",
+    "VND-06",
+    "CNF-02",
+    "PRV-03",
+    "PRV-17",
+    "PRV-18",
+    "PRV-19",
+    "AI-04"
+   ],
+   "drata_dcf": [
+    "DCF-8",
+    "DCF-56",
+    "DCF-57",
+    "DCF-63",
+    "DCF-64"
+   ]
+  },
+  {
+   "id": "CC3.1",
+   "category": "Security (common criteria)",
+   "series": "CC3 Risk assessment",
+   "title": "Objectives specified",
+   "requirement": "The entity specifies objectives clearly enough to identify and assess risks relating to them.",
+   "focus": [
+    "Operational, reporting and compliance objectives set",
+    "Objectives reflect commitments and system requirements",
+    "Risk tolerances considered",
+    "Objectives reviewed"
+   ],
+   "evidence": [
+    "Documented security/availability/confidentiality objectives",
+    "Customer commitments",
+    "Risk methodology referencing objectives"
+   ],
+   "library_controls": [
+    "GOV-05",
+    "ISMS-03",
+    "RSK-01",
+    "RSK-02",
+    "COM-01"
+   ],
+   "drata_dcf": [
+    "DCF-15",
+    "DCF-16",
+    "DCF-17",
+    "DCF-19",
+    "DCF-64"
+   ]
+  },
+  {
+   "id": "CC3.2",
+   "category": "Security (common criteria)",
+   "series": "CC3 Risk assessment",
+   "title": "Risk identification and analysis",
+   "requirement": "The entity identifies risks to its objectives across the entity and analyzes them to decide how they should be managed.",
+   "focus": [
+    "Entity, subsidiary, division and function levels covered",
+    "Internal and external factors analyzed",
+    "Appropriate management involved",
+    "Significance of risks estimated",
+    "Response determined",
+    "Threats and vulnerabilities to system components identified",
+    "Vendor and business-partner risks considered"
+   ],
+   "evidence": [
+    "Risk assessment report and register",
+    "Threat and vulnerability inputs",
+    "Risk treatment decisions"
+   ],
+   "library_controls": [
+    "GOV-06",
+    "RSK-01",
+    "RSK-02",
+    "RSK-05",
+    "VUL-01",
+    "VUL-02",
+    "VND-02",
+    "VND-04",
+    "PRV-10",
+    "AI-01",
+    "AI-02",
+    "AI-05",
+    "AI-10"
+   ],
+   "drata_dcf": [
+    "DCF-15",
+    "DCF-16",
+    "DCF-17",
+    "DCF-18",
+    "DCF-56"
+   ]
+  },
+  {
+   "id": "CC3.3",
+   "category": "Security (common criteria)",
+   "series": "CC3 Risk assessment",
+   "title": "Fraud risk",
+   "requirement": "The entity considers the potential for fraud when assessing risks.",
+   "focus": [
+    "Types of fraud considered",
+    "Incentives and pressures assessed",
+    "Opportunities assessed (including unauthorized access and data alteration)",
+    "Attitudes and rationalizations assessed",
+    "Threats from use of technology considered"
+   ],
+   "evidence": [
+    "Fraud risk assessment section or document",
+    "Related control mappings"
+   ],
+   "library_controls": [
+    "GOV-07",
+    "RSK-01",
+    "RSK-02",
+    "RSK-03"
+   ],
+   "drata_dcf": [
+    "DCF-15",
+    "DCF-16",
+    "DCF-17",
+    "DCF-160",
+    "DCF-778"
+   ]
+  },
+  {
+   "id": "CC3.4",
+   "category": "Security (common criteria)",
+   "series": "CC3 Risk assessment",
+   "title": "Change impact",
+   "requirement": "The entity identifies and assesses changes that could significantly affect the system of internal control.",
+   "focus": [
+    "External environment changes assessed",
+    "Business model changes assessed",
+    "Leadership changes assessed",
+    "Changes in vendor and business-partner relationships assessed",
+    "Technology changes assessed"
+   ],
+   "evidence": [
+    "Risk reassessment triggered by significant change",
+    "Change impact records",
+    "Management meeting minutes"
+   ],
+   "library_controls": [
+    "RSK-01",
+    "RSK-02",
+    "RSK-04",
+    "VND-04",
+    "PRV-10"
+   ],
+   "drata_dcf": [
+    "DCF-15",
+    "DCF-16",
+    "DCF-17",
+    "DCF-19",
+    "DCF-56"
+   ]
+  },
+  {
+   "id": "CC4.1",
+   "category": "Security (common criteria)",
+   "series": "CC4 Monitoring activities",
+   "title": "Ongoing and separate evaluations",
+   "requirement": "The entity selects, develops and performs ongoing and/or separate evaluations to confirm that internal control components are present and functioning.",
+   "focus": [
+    "Mix of ongoing and separate evaluations",
+    "Rate of change considered",
+    "Baseline understanding established",
+    "Knowledgeable personnel perform evaluations",
+    "Business processes integrated",
+    "Scope and frequency adjusted to risk",
+    "Objective evaluations (e.g. internal audit, pen tests)"
+   ],
+   "evidence": [
+    "Continuous control monitoring results with run history",
+    "Internal audit or self-assessment reports",
+    "Penetration test reports",
+    "Access review records"
+   ],
+   "library_controls": [
+    "GOV-07",
+    "ISMS-03",
+    "ISMS-06",
+    "RSK-01",
+    "ACC-07",
+    "VUL-01",
+    "VUL-02",
+    "OPS-05",
+    "VND-03",
+    "PRV-24",
+    "PRV-25"
+   ],
+   "drata_dcf": [
+    "DCF-11",
+    "DCF-15",
+    "DCF-18",
+    "DCF-19",
+    "DCF-56"
+   ]
+  },
+  {
+   "id": "CC4.2",
+   "category": "Security (common criteria)",
+   "series": "CC4 Monitoring activities",
+   "title": "Deficiency communication",
+   "requirement": "The entity evaluates internal control deficiencies and communicates them in a timely way to those responsible for corrective action, including senior management and the board as appropriate.",
+   "focus": [
+    "Results assessed",
+    "Deficiencies communicated to responsible parties and to management/board",
+    "Corrective actions monitored"
+   ],
+   "evidence": [
+    "Deficiency/finding tracker",
+    "Remediation tickets with closure",
+    "Management or board reporting"
+   ],
+   "library_controls": [
+    "GOV-03",
+    "GOV-08",
+    "ISMS-04",
+    "RSK-01",
+    "RSK-02",
+    "VUL-02",
+    "VUL-03",
+    "INC-04"
+   ],
+   "drata_dcf": [
+    "DCF-15",
+    "DCF-16",
+    "DCF-17",
+    "DCF-19",
+    "DCF-56"
+   ]
+  },
+  {
+   "id": "CC5.1",
+   "category": "Security (common criteria)",
+   "series": "CC5 Control activities",
+   "title": "Control selection",
+   "requirement": "The entity selects and develops control activities that help mitigate risks to acceptable levels.",
+   "focus": [
+    "Integrated with risk assessment",
+    "Entity-specific factors considered",
+    "Relevant business processes covered",
+    "Mix of control types",
+    "Different levels of the entity",
+    "Segregation of duties addressed"
+   ],
+   "evidence": [
+    "Risk-to-control mapping",
+    "Control matrix",
+    "Segregation-of-duties design"
+   ],
+   "library_controls": [
+    "RSK-01",
+    "RSK-02",
+    "ACC-05",
+    "ACC-09",
+    "CHG-03",
+    "CHG-05",
+    "PRV-25",
+    "AI-07"
+   ],
+   "drata_dcf": [
+    "DCF-15",
+    "DCF-16",
+    "DCF-17",
+    "DCF-19",
+    "DCF-69"
+   ]
+  },
+  {
+   "id": "CC5.2",
+   "category": "Security (common criteria)",
+   "series": "CC5 Control activities",
+   "title": "Technology general controls",
+   "requirement": "The entity selects and develops general control activities over technology to support achievement of objectives.",
+   "focus": [
+    "Dependency between business processes and technology general controls determined",
+    "Technology infrastructure controls",
+    "Security management process controls",
+    "Technology acquisition, development and maintenance controls"
+   ],
+   "evidence": [
+    "IT general controls matrix",
+    "Vulnerability management and hardening standards",
+    "SDLC controls"
+   ],
+   "library_controls": [
+    "GOV-01",
+    "RSK-01",
+    "RSK-02",
+    "ACC-01",
+    "VUL-01",
+    "VUL-02",
+    "CHG-01",
+    "CHG-10"
+   ],
+   "drata_dcf": [
+    "DCF-16",
+    "DCF-17",
+    "DCF-18",
+    "DCF-19",
+    "DCF-32"
+   ]
+  },
+  {
+   "id": "CC5.3",
+   "category": "Security (common criteria)",
+   "series": "CC5 Control activities",
+   "title": "Policies and procedures",
+   "requirement": "The entity deploys control activities through policies that set expectations and procedures that put policies into action.",
+   "focus": [
+    "Policies and procedures established",
+    "Responsibility and accountability assigned",
+    "Performed in a timely manner",
+    "Corrective action taken",
+    "Competent personnel perform them",
+    "Policies reassessed periodically"
+   ],
+   "evidence": [
+    "Approved policy set and procedures",
+    "Policy owners and review dates",
+    "Policy exception records"
+   ],
+   "library_controls": [
+    "GOV-01",
+    "GOV-04",
+    "GOV-06",
+    "ISMS-05",
+    "RSK-01",
+    "ACC-01",
+    "OPS-01",
+    "CHG-01",
+    "BCP-01",
+    "BCP-02",
+    "AI-06"
+   ],
+   "drata_dcf": [
+    "DCF-13",
+    "DCF-15",
+    "DCF-25",
+    "DCF-26",
+    "DCF-32"
+   ]
+  },
+  {
+   "id": "CC6.1",
+   "category": "Security (common criteria)",
+   "series": "CC6 Logical and physical access",
+   "title": "Logical access security architecture",
+   "requirement": "The entity implements logical access security software, infrastructure and architectures over protected information assets to protect them from security events.",
+   "focus": [
+    "Information assets identified and inventoried",
+    "Logical access restricted",
+    "Users identified and authenticated",
+    "Network segmentation considered",
+    "Points of access managed",
+    "Access to data, software and functions restricted",
+    "Credentials and keys managed",
+    "Encryption used to protect data",
+    "Cryptographic keys protected",
+    "Access to data and system components reviewed"
+   ],
+   "evidence": [
+    "Asset inventory",
+    "Identity provider/SSO/MFA configuration",
+    "Network and security-group configuration",
+    "Encryption and key management configuration",
+    "Hardening baselines"
+   ],
+   "library_controls": [
+    "HR-08",
+    "AST-01",
+    "AST-02",
+    "AST-04",
+    "END-01",
+    "END-04",
+    "END-05",
+    "ACC-01",
+    "ACC-02",
+    "ACC-03",
+    "ACC-04",
+    "ACC-07",
+    "ACC-08",
+    "ACC-09",
+    "ACC-10",
+    "ACC-11",
+    "NET-01",
+    "NET-02",
+    "NET-03",
+    "CRY-01",
+    "CRY-02",
+    "CRY-03",
+    "CFG-01",
+    "OPS-03",
+    "CHG-05",
+    "CHG-09",
+    "CNF-01"
+   ],
+   "drata_dcf": [
+    "DCF-55",
+    "DCF-71",
+    "DCF-12",
+    "DCF-20",
+    "DCF-49"
+   ]
+  },
+  {
+   "id": "CC6.2",
+   "category": "Security (common criteria)",
+   "series": "CC6 Logical and physical access",
+   "title": "User registration and removal",
+   "requirement": "Before issuing credentials and granting access, the entity registers and authorizes new users; it removes credentials when access is no longer authorized.",
+   "focus": [
+    "Access request authorized before credentials issued",
+    "Credentials removed when no longer authorized",
+    "Credentials reviewed periodically"
+   ],
+   "evidence": [
+    "Joiner tickets with approval",
+    "Leaver tickets reconciled to HR terminations with timeliness",
+    "User access review records"
+   ],
+   "library_controls": [
+    "HR-07",
+    "ACC-01",
+    "ACC-02",
+    "ACC-05",
+    "ACC-06",
+    "ACC-07"
+   ],
+   "drata_dcf": [
+    "DCF-71",
+    "DCF-10",
+    "DCF-11",
+    "DCF-43",
+    "DCF-69"
+   ]
+  },
+  {
+   "id": "CC6.3",
+   "category": "Security (common criteria)",
+   "series": "CC6 Logical and physical access",
+   "title": "Role-based access, least privilege and segregation of duties",
+   "requirement": "The entity authorizes, modifies or removes access to data, software, functions and other protected assets based on roles, responsibilities or system design, considering least privilege and segregation of duties.",
+   "focus": [
+    "Access creation and modification authorized",
+    "Access removed on role change or termination",
+    "Role-based access control used",
+    "Access reviewed periodically"
+   ],
+   "evidence": [
+    "Role definitions and permission matrices",
+    "Mover tickets",
+    "Privileged access lists and reviews",
+    "Access review evidence with resulting changes"
+   ],
+   "library_controls": [
+    "HR-07",
+    "ACC-01",
+    "ACC-02",
+    "ACC-05",
+    "ACC-06",
+    "ACC-07",
+    "ACC-08",
+    "ACC-09",
+    "ACC-11"
+   ],
+   "drata_dcf": [
+    "DCF-71",
+    "DCF-10",
+    "DCF-11",
+    "DCF-43",
+    "DCF-69"
+   ]
+  },
+  {
+   "id": "CC6.4",
+   "category": "Security (common criteria)",
+   "series": "CC6 Logical and physical access",
+   "title": "Physical access",
+   "requirement": "The entity restricts physical access to facilities and protected information assets (such as data centers, backup media and other sensitive locations) to authorized personnel.",
+   "focus": [
+    "Physical access created, modified and removed with authorization",
+    "Physical access reviewed periodically",
+    "Physical access recovered on termination"
+   ],
+   "evidence": [
+    "Office badge system records and reviews",
+    "Visitor logs",
+    "Cloud/data center provider SOC report (subservice)",
+    "Device management for physical assets"
+   ],
+   "library_controls": [
+    "HR-07",
+    "AST-04",
+    "ACC-07",
+    "PHY-01",
+    "PHY-02",
+    "PHY-03",
+    "PHY-04",
+    "VND-03",
+    "VND-04"
+   ],
+   "drata_dcf": [
+    "DCF-11",
+    "DCF-43",
+    "DCF-56",
+    "DCF-57",
+    "DCF-574"
+   ]
+  },
+  {
+   "id": "CC6.5",
+   "category": "Security (common criteria)",
+   "series": "CC6 Logical and physical access",
+   "title": "Asset disposal",
+   "requirement": "The entity removes protections over physical assets only after the ability to read or recover data and software from them has been diminished and is no longer needed.",
+   "focus": [
+    "Data and software identified for disposal",
+    "Data removed or destroyed before disposal",
+    "Disposal confirmed"
+   ],
+   "evidence": [
+    "Media sanitization and destruction certificates",
+    "Device wipe records (MDM)",
+    "Disposal procedure"
+   ],
+   "library_controls": [
+    "HR-07",
+    "AST-03",
+    "AST-04"
+   ],
+   "drata_dcf": [
+    "DCF-43",
+    "DCF-107",
+    "DCF-109",
+    "DCF-123",
+    "DCF-574"
+   ]
+  },
+  {
+   "id": "CC6.6",
+   "category": "Security (common criteria)",
+   "series": "CC6 Logical and physical access",
+   "title": "Protection against external threats",
+   "requirement": "The entity implements logical access security measures to protect against threats from sources outside its system boundaries.",
+   "focus": [
+    "Access restricted at boundary points",
+    "Identification and authentication of external users",
+    "Credentials protected during transmission (e.g. encryption, MFA)",
+    "Boundary protection systems (firewalls, WAF, IDS)",
+    "Remote access secured"
+   ],
+   "evidence": [
+    "Firewall/security-group rules and reviews",
+    "MFA enforcement",
+    "WAF/DDoS configuration",
+    "VPN/ZTNA configuration",
+    "Session timeout settings"
+   ],
+   "library_controls": [
+    "HR-08",
+    "END-04",
+    "ACC-03",
+    "ACC-04",
+    "NET-01",
+    "NET-02",
+    "NET-03",
+    "NET-04",
+    "CRY-01",
+    "CRY-02"
+   ],
+   "drata_dcf": [
+    "DCF-48",
+    "DCF-55",
+    "DCF-54",
+    "DCF-62",
+    "DCF-67"
+   ]
+  },
+  {
+   "id": "CC6.7",
+   "category": "Security (common criteria)",
+   "series": "CC6 Logical and physical access",
+   "title": "Restricting transmission and movement of information",
+   "requirement": "The entity restricts the transmission, movement and removal of information to authorized internal and external users and processes, and protects it during transmission, movement or removal.",
+   "focus": [
+    "Data transmission restricted",
+    "Encryption used in transit",
+    "Removable media protected",
+    "Mobile devices protected"
+   ],
+   "evidence": [
+    "TLS configuration evidence",
+    "Endpoint disk encryption reports",
+    "DLP or removable-media controls",
+    "MDM compliance reports"
+   ],
+   "library_controls": [
+    "AST-02",
+    "AST-04",
+    "END-01",
+    "END-03",
+    "AST-05",
+    "CRY-02",
+    "CNF-01",
+    "CNF-05"
+   ],
+   "drata_dcf": [
+    "DCF-51",
+    "DCF-55",
+    "DCF-45",
+    "DCF-52",
+    "DCF-61"
+   ]
+  },
+  {
+   "id": "CC6.8",
+   "category": "Security (common criteria)",
+   "series": "CC6 Logical and physical access",
+   "title": "Malicious and unauthorized software",
+   "requirement": "The entity implements controls to prevent or detect, and act upon, the introduction of unauthorized or malicious software.",
+   "focus": [
+    "Application and software installation restricted",
+    "Unauthorized changes to software detected",
+    "Defined configuration standards",
+    "Anti-malware deployed and updated",
+    "Software scanned before implementation"
+   ],
+   "evidence": [
+    "EDR/anti-malware coverage report",
+    "Software allow-listing or install restrictions",
+    "File integrity monitoring or detection alerts"
+   ],
+   "library_controls": [
+    "AST-04",
+    "END-02",
+    "END-03",
+    "NET-05",
+    "OPS-03",
+    "OPS-04"
+   ],
+   "drata_dcf": [
+    "DCF-50",
+    "DCF-87",
+    "DCF-152",
+    "DCF-293",
+    "DCF-294"
+   ]
+  },
+  {
+   "id": "CC7.1",
+   "category": "Security (common criteria)",
+   "series": "CC7 System operations",
+   "title": "Configuration and vulnerability detection",
+   "requirement": "To meet its objectives, the entity uses detection and monitoring procedures to identify configuration changes that introduce new vulnerabilities and susceptibilities to newly discovered vulnerabilities.",
+   "focus": [
+    "Configuration standards defined and monitored",
+    "Infrastructure and software monitored for noncompliance",
+    "Changes that introduce vulnerabilities detected",
+    "Unknown or unauthorized components detected",
+    "Vulnerability scans conducted"
+   ],
+   "evidence": [
+    "Vulnerability scan results and remediation tickets",
+    "Configuration monitoring (CSPM) results",
+    "Penetration test findings and fixes",
+    "Patch status"
+   ],
+   "library_controls": [
+    "RSK-05",
+    "END-02",
+    "END-03",
+    "NET-05",
+    "CFG-01",
+    "VUL-01",
+    "VUL-02",
+    "VUL-03",
+    "VUL-04"
+   ],
+   "drata_dcf": [
+    "DCF-51",
+    "DCF-18",
+    "DCF-19",
+    "DCF-50",
+    "DCF-87"
+   ]
+  },
+  {
+   "id": "CC7.2",
+   "category": "Security (common criteria)",
+   "series": "CC7 System operations",
+   "title": "Anomaly monitoring",
+   "requirement": "The entity monitors system components and their operation for anomalies indicating malicious acts, natural disasters and errors, and analyzes anomalies to decide whether they are security events.",
+   "focus": [
+    "Detection policies and procedures",
+    "Detection measures designed and deployed",
+    "Filters to analyze anomalies",
+    "Detection tools monitored for effectiveness"
+   ],
+   "evidence": [
+    "Logging and monitoring policy",
+    "SIEM/log platform configuration and retention",
+    "Alert rules and alert populations",
+    "IDS/WAF alerts"
+   ],
+   "library_controls": [
+    "END-02",
+    "ACC-11",
+    "NET-04",
+    "NET-05",
+    "LOG-01",
+    "LOG-02",
+    "LOG-03",
+    "OPS-02",
+    "AI-08"
+   ],
+   "drata_dcf": [
+    "DCF-79",
+    "DCF-87",
+    "DCF-88",
+    "DCF-91",
+    "DCF-741"
+   ]
+  },
+  {
+   "id": "CC7.3",
+   "category": "Security (common criteria)",
+   "series": "CC7 System operations",
+   "title": "Security event evaluation",
+   "requirement": "The entity evaluates security events to determine whether they could or did cause a failure to meet objectives (security incidents) and, if so, acts to prevent or address such failures.",
+   "focus": [
+    "Responsibility to evaluate events assigned",
+    "Incident response procedures in place",
+    "Events evaluated and escalated",
+    "Root cause of incidents determined",
+    "Personal information breaches identified (if in scope)"
+   ],
+   "evidence": [
+    "Security event/ticket population with triage",
+    "Incident classification records",
+    "Escalation evidence"
+   ],
+   "library_controls": [
+    "COM-02",
+    "LOG-03",
+    "INC-01",
+    "INC-02",
+    "INC-03",
+    "INC-04",
+    "INC-05",
+    "INC-06",
+    "INC-07",
+    "AI-09"
+   ],
+   "drata_dcf": [
+    "DCF-28",
+    "DCF-29",
+    "DCF-30",
+    "DCF-135",
+    "DCF-154"
+   ]
+  },
+  {
+   "id": "CC7.4",
+   "category": "Security (common criteria)",
+   "series": "CC7 System operations",
+   "title": "Incident response",
+   "requirement": "The entity responds to identified security incidents by running a defined incident response program to understand, contain, remediate and communicate them.",
+   "focus": [
+    "Roles and responsibilities assigned",
+    "Incidents contained",
+    "Threats mitigated",
+    "Affected parties communicated with",
+    "Incident response plan evaluated and tested periodically"
+   ],
+   "evidence": [
+    "Incident response plan",
+    "Incident records with timeline, containment and communication",
+    "Tabletop or IR test records"
+   ],
+   "library_controls": [
+    "OPS-01",
+    "INC-01",
+    "INC-02",
+    "INC-03",
+    "INC-04",
+    "INC-05",
+    "INC-06",
+    "AI-09"
+   ],
+   "drata_dcf": [
+    "DCF-28",
+    "DCF-29",
+    "DCF-30",
+    "DCF-135",
+    "DCF-154"
+   ]
+  },
+  {
+   "id": "CC7.5",
+   "category": "Security (common criteria)",
+   "series": "CC7 System operations",
+   "title": "Incident recovery",
+   "requirement": "The entity identifies, develops and implements activities to recover from identified security incidents.",
+   "focus": [
+    "Affected environment restored",
+    "Root cause communicated",
+    "Changes implemented to prevent recurrence",
+    "Lessons learned identified",
+    "Recovery plan tested"
+   ],
+   "evidence": [
+    "Post-incident reviews and lessons learned",
+    "Corrective action tickets",
+    "Recovery evidence"
+   ],
+   "library_controls": [
+    "INC-01",
+    "INC-02",
+    "INC-03",
+    "INC-04",
+    "INC-06",
+    "BCP-02"
+   ],
+   "drata_dcf": [
+    "DCF-28",
+    "DCF-29",
+    "DCF-30",
+    "DCF-135",
+    "DCF-154"
+   ]
+  },
+  {
+   "id": "CC8.1",
+   "category": "Security (common criteria)",
+   "series": "CC8 Change management",
+   "title": "Change management",
+   "requirement": "The entity authorizes, designs, develops or acquires, configures, documents, tests, approves and implements changes to infrastructure, data, software and procedures to meet its objectives.",
+   "focus": [
+    "Changes managed through the system lifecycle",
+    "Changes authorized, designed, documented and tracked",
+    "Baseline configuration maintained",
+    "Changes tested and approved",
+    "Emergency changes handled",
+    "Segregation between development and production",
+    "Confidentiality and privacy considered in design",
+    "Patches managed"
+   ],
+   "evidence": [
+    "Change population from version control/CI",
+    "Pull-request approvals and branch protection",
+    "Test results in pipeline",
+    "Deployment logs and deployer identity",
+    "Emergency change records"
+   ],
+   "library_controls": [
+    "NET-02",
+    "CFG-01",
+    "VUL-04",
+    "CHG-01",
+    "CHG-02",
+    "CHG-03",
+    "CHG-04",
+    "CHG-05",
+    "CHG-06",
+    "CHG-07",
+    "CHG-08",
+    "CHG-09",
+    "CHG-10",
+    "CHG-11",
+    "PRV-11",
+    "AI-06"
+   ],
+   "drata_dcf": [
+    "DCF-4",
+    "DCF-5",
+    "DCF-31",
+    "DCF-76",
+    "DCF-104"
+   ]
+  },
+  {
+   "id": "CC9.1",
+   "category": "Security (common criteria)",
+   "series": "CC9 Risk mitigation",
+   "title": "Business disruption risk",
+   "requirement": "The entity identifies, selects and develops risk mitigation activities for risks arising from potential business disruptions.",
+   "focus": [
+    "Risk mitigation activities considered for business disruption",
+    "Insurance considered to offset financial impact"
+   ],
+   "evidence": [
+    "Business continuity and disaster recovery plan",
+    "BC/DR test results",
+    "Cyber insurance policy"
+   ],
+   "library_controls": [
+    "RSK-01",
+    "RSK-02",
+    "RSK-06",
+    "INC-01",
+    "BCP-01",
+    "BCP-02",
+    "BCP-03"
+   ],
+   "drata_dcf": [
+    "DCF-15",
+    "DCF-25",
+    "DCF-26",
+    "DCF-157",
+    "DCF-159"
+   ]
+  },
+  {
+   "id": "CC9.2",
+   "category": "Security (common criteria)",
+   "series": "CC9 Risk mitigation",
+   "title": "Vendor and business-partner risk",
+   "requirement": "The entity assesses and manages risks associated with vendors and business partners.",
+   "focus": [
+    "Requirements for vendor relationships established",
+    "Vendor risks assessed and periodically reviewed",
+    "Vendor performance and compliance monitored",
+    "Vendor relationships terminated when needed",
+    "Vendor confidentiality and privacy commitments obtained",
+    "Vendor controls (e.g. SOC reports) reviewed"
+   ],
+   "evidence": [
+    "Vendor management policy and inventory with risk tiers",
+    "Due diligence records",
+    "Annual review of vendor SOC/ISO reports and CUECs",
+    "Vendor contracts and DPAs"
+   ],
+   "library_controls": [
+    "INC-08",
+    "CHG-11",
+    "PHY-02",
+    "VND-01",
+    "VND-02",
+    "VND-03",
+    "VND-04",
+    "VND-05",
+    "VND-06",
+    "VND-07",
+    "HIP-03",
+    "PRV-15",
+    "AI-11"
+   ],
+   "drata_dcf": [
+    "DCF-56",
+    "DCF-57",
+    "DCF-168",
+    "DCF-507",
+    "DCF-537"
+   ]
+  },
+  {
+   "id": "A1.1",
+   "category": "Availability",
+   "series": "A1 Availability",
+   "title": "Capacity management",
+   "requirement": "The entity maintains, monitors and evaluates current processing capacity and use of system components to manage demand and enable additional capacity to meet objectives.",
+   "focus": [
+    "Current usage measured",
+    "Capacity forecasted",
+    "Changes made based on forecasts"
+   ],
+   "evidence": [
+    "Capacity and performance dashboards with thresholds",
+    "Autoscaling/load-balancer configuration",
+    "Capacity review records"
+   ],
+   "library_controls": [
+    "BCP-06",
+    "BCP-07"
+   ],
+   "drata_dcf": [
+    "DCF-96"
+   ]
+  },
+  {
+   "id": "A1.2",
+   "category": "Availability",
+   "series": "A1 Availability",
+   "title": "Environmental protections, backup and recovery infrastructure",
+   "requirement": "The entity authorizes, designs, develops or acquires, implements, operates, approves, maintains and monitors environmental protections, software, data backup processes and recovery infrastructure to meet objectives.",
+   "focus": [
+    "Environmental threats identified",
+    "Environmental protections designed and monitored",
+    "Backup processes implemented and monitored",
+    "Recovery infrastructure in place (e.g. redundant regions)"
+   ],
+   "evidence": [
+    "Backup configuration and job population with failure follow-up",
+    "Redundancy/multi-AZ architecture",
+    "Cloud provider SOC report for environmental controls",
+    "DR plan"
+   ],
+   "library_controls": [
+    "RSK-01",
+    "BCP-01",
+    "BCP-02",
+    "BCP-03",
+    "BCP-04",
+    "BCP-07",
+    "PHY-02",
+    "PHY-04"
+   ],
+   "drata_dcf": [
+    "DCF-16",
+    "DCF-25",
+    "DCF-26",
+    "DCF-77",
+    "DCF-99"
+   ]
+  },
+  {
+   "id": "A1.3",
+   "category": "Availability",
+   "series": "A1 Availability",
+   "title": "Recovery testing",
+   "requirement": "The entity tests recovery plan procedures that support system recovery to meet its objectives.",
+   "focus": [
+    "Recovery plan implemented",
+    "Recovery plan tested periodically",
+    "Test results evaluated and plans updated",
+    "Integrity and completeness of backup data tested"
+   ],
+   "evidence": [
+    "DR/BCP test reports",
+    "Backup restore test records",
+    "Plan updates after tests"
+   ],
+   "library_controls": [
+    "BCP-01",
+    "BCP-02",
+    "BCP-05"
+   ],
+   "drata_dcf": [
+    "DCF-25",
+    "DCF-26",
+    "DCF-100"
+   ]
+  },
+  {
+   "id": "C1.1",
+   "category": "Confidentiality",
+   "series": "C1 Confidentiality",
+   "title": "Identify and maintain confidential information",
+   "requirement": "The entity identifies and maintains confidential information to meet its confidentiality objectives.",
+   "focus": [
+    "Confidential information identified",
+    "Confidential information protected from destruction and unauthorized access",
+    "Confidentiality commitments in contracts"
+   ],
+   "evidence": [
+    "Data classification policy",
+    "Confidential data inventory",
+    "Encryption and access restrictions on confidential stores",
+    "Tenant segregation design",
+    "NDAs"
+   ],
+   "library_controls": [
+    "GOV-11",
+    "HR-02",
+    "AST-02",
+    "AST-05",
+    "ACC-09",
+    "ACC-11",
+    "CRY-01",
+    "CRY-02",
+    "CHG-07",
+    "CNF-01",
+    "CNF-02",
+    "CNF-05",
+    "PRV-21"
+   ],
+   "drata_dcf": [
+    "DCF-55",
+    "DCF-45",
+    "DCF-54",
+    "DCF-59",
+    "DCF-61"
+   ]
+  },
+  {
+   "id": "C1.2",
+   "category": "Confidentiality",
+   "series": "C1 Confidentiality",
+   "title": "Dispose of confidential information",
+   "requirement": "The entity disposes of confidential information to meet its confidentiality objectives.",
+   "focus": [
+    "Confidential information identified for destruction",
+    "Confidential information destroyed per retention and commitments"
+   ],
+   "evidence": [
+    "Retention schedule",
+    "Customer data deletion on termination records",
+    "Secure disposal records"
+   ],
+   "library_controls": [
+    "HR-07",
+    "AST-03",
+    "VND-07",
+    "CNF-03",
+    "CNF-04"
+   ],
+   "drata_dcf": [
+    "DCF-43",
+    "DCF-103",
+    "DCF-107",
+    "DCF-109",
+    "DCF-123"
+   ]
+  },
+  {
+   "id": "PI1.1",
+   "category": "Processing integrity",
+   "series": "PI1 Processing integrity",
+   "title": "Processing specifications",
+   "requirement": "The entity obtains or generates, uses and communicates relevant, quality information about processing objectives, including definitions of data processed and product and service specifications.",
+   "focus": [
+    "Functional and nonfunctional requirements defined",
+    "Data definitions documented",
+    "Specifications communicated to users"
+   ],
+   "evidence": [
+    "Product/data specifications",
+    "API documentation",
+    "Customer-facing processing descriptions"
+   ],
+   "library_controls": [
+    "PIN-01"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "PI1.2",
+   "category": "Processing integrity",
+   "series": "PI1 Processing integrity",
+   "title": "Input controls",
+   "requirement": "The entity implements policies and procedures over system inputs, including controls over completeness and accuracy, to meet processing integrity objectives.",
+   "focus": [
+    "Input requirements defined",
+    "Input completeness and accuracy checked",
+    "Input errors identified and corrected"
+   ],
+   "evidence": [
+    "Input validation rules",
+    "Rejected-input logs and resolution"
+   ],
+   "library_controls": [
+    "PIN-02",
+    "AI-05"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "PI1.3",
+   "category": "Processing integrity",
+   "series": "PI1 Processing integrity",
+   "title": "Processing controls",
+   "requirement": "The entity implements policies and procedures over system processing so that products, services and reporting meet specifications.",
+   "focus": [
+    "Processing specifications defined",
+    "Processing activities monitored",
+    "Errors detected and corrected",
+    "Processing recorded"
+   ],
+   "evidence": [
+    "Job monitoring and error queues",
+    "Reconciliations",
+    "Automated tests"
+   ],
+   "library_controls": [
+    "CHG-04",
+    "PIN-03",
+    "AI-08"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "PI1.4",
+   "category": "Processing integrity",
+   "series": "PI1 Processing integrity",
+   "title": "Output controls",
+   "requirement": "The entity implements policies and procedures so that system output is complete, accurate, timely and delivered only to intended recipients, in line with specifications.",
+   "focus": [
+    "Output protected",
+    "Output distributed only to intended parties",
+    "Output completeness and accuracy reviewed"
+   ],
+   "evidence": [
+    "Output reconciliation",
+    "Delivery logs",
+    "Recipient access controls"
+   ],
+   "library_controls": [
+    "PIN-04"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "PI1.5",
+   "category": "Processing integrity",
+   "series": "PI1 Processing integrity",
+   "title": "Storage controls",
+   "requirement": "The entity implements policies and procedures to store inputs, items in processing and outputs completely, accurately and on time, in line with specifications.",
+   "focus": [
+    "Stored items protected from theft, corruption and destruction",
+    "Archived and backup data protected",
+    "Records of system activity retained"
+   ],
+   "evidence": [
+    "Data integrity checks",
+    "Versioning/immutability settings",
+    "Retention configuration"
+   ],
+   "library_controls": [
+    "PIN-05"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P1.1",
+   "category": "Privacy",
+   "series": "P1 Notice",
+   "title": "Privacy notice",
+   "requirement": "The entity gives data subjects notice about its privacy practices, kept current and delivered in a timely way.",
+   "focus": [
+    "Notice communicated at or before collection",
+    "Changes communicated",
+    "Notice clear and conspicuous",
+    "Purpose, choice, collection, use, retention, access, disclosure and quality covered"
+   ],
+   "evidence": [
+    "Privacy notice versions with dates",
+    "Notice placement at collection points"
+   ],
+   "library_controls": [
+    "PRV-03",
+    "HIP-02",
+    "AI-12"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P2.1",
+   "category": "Privacy",
+   "series": "P2 Choice and consent",
+   "title": "Choice and consent",
+   "requirement": "The entity communicates the choices available about collection, use, retention, disclosure and disposal of personal information, obtains consent where needed, and documents it.",
+   "focus": [
+    "Choices communicated",
+    "Consequences of refusal communicated",
+    "Consent obtained before processing where required",
+    "Consent documented",
+    "Explicit consent for sensitive information"
+   ],
+   "evidence": [
+    "Consent records and logs",
+    "Preference center/cookie banner configuration",
+    "Withdrawal handling records"
+   ],
+   "library_controls": [
+    "PRV-04",
+    "PRV-05",
+    "PRV-09",
+    "CCP-01"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P3.1",
+   "category": "Privacy",
+   "series": "P3 Collection",
+   "title": "Collection limited to objectives",
+   "requirement": "Personal information is collected consistent with the entity's privacy objectives.",
+   "focus": [
+    "Collection limited to stated purposes",
+    "Fair and lawful collection",
+    "Third-party sources reviewed"
+   ],
+   "evidence": [
+    "Data inventory vs. stated purposes",
+    "Lawful-basis/purpose register",
+    "Form field reviews"
+   ],
+   "library_controls": [
+    "PRV-01",
+    "PRV-02",
+    "PRV-12"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P3.2",
+   "category": "Privacy",
+   "series": "P3 Collection",
+   "title": "Explicit consent for collection",
+   "requirement": "Where explicit consent is required, the entity communicates the need, the consequences of refusal, and obtains and documents consent before collecting.",
+   "focus": [
+    "Need for explicit consent communicated",
+    "Consent obtained and documented before collection"
+   ],
+   "evidence": [
+    "Explicit consent flows and records"
+   ],
+   "library_controls": [
+    "PRV-04"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P4.1",
+   "category": "Privacy",
+   "series": "P4 Use, retention and disposal",
+   "title": "Use limitation",
+   "requirement": "The entity limits use of personal information to the purposes identified in its objectives.",
+   "focus": [
+    "Uses limited to stated purposes",
+    "New purposes assessed before use"
+   ],
+   "evidence": [
+    "Purpose register",
+    "Annual purpose review",
+    "Access controls on personal data"
+   ],
+   "library_controls": [
+    "PRV-12",
+    "HIP-01"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P4.2",
+   "category": "Privacy",
+   "series": "P4 Use, retention and disposal",
+   "title": "Retention",
+   "requirement": "The entity retains personal information consistent with its objectives.",
+   "focus": [
+    "Retention periods defined",
+    "Information protected while retained"
+   ],
+   "evidence": [
+    "Retention schedule",
+    "Automated retention configuration"
+   ],
+   "library_controls": [
+    "CNF-03"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P4.3",
+   "category": "Privacy",
+   "series": "P4 Use, retention and disposal",
+   "title": "Secure disposal",
+   "requirement": "The entity securely disposes of personal information consistent with its objectives.",
+   "focus": [
+    "Information captured for disposal",
+    "Disposed of securely",
+    "Requests for deletion handled"
+   ],
+   "evidence": [
+    "Deletion job logs",
+    "Erasure request records",
+    "Disposal certificates"
+   ],
+   "library_controls": [
+    "AST-03",
+    "CNF-03",
+    "CNF-04",
+    "PRV-08"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P5.1",
+   "category": "Privacy",
+   "series": "P5 Access",
+   "title": "Data subject access",
+   "requirement": "The entity grants identified and authenticated data subjects the ability to access their stored personal information for review and, on request, provides physical or electronic copies.",
+   "focus": [
+    "Identity authenticated",
+    "Access provided in an understandable form",
+    "Denials explained"
+   ],
+   "evidence": [
+    "DSAR log with response dates",
+    "Identity verification records",
+    "Sample responses"
+   ],
+   "library_controls": [
+    "PRV-06",
+    "PRV-07",
+    "HIP-01"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P5.2",
+   "category": "Privacy",
+   "series": "P5 Access",
+   "title": "Correction",
+   "requirement": "The entity corrects, amends or appends personal information based on information from data subjects, and communicates changes to third parties as committed or required.",
+   "focus": [
+    "Corrections made",
+    "Denials explained",
+    "Corrections passed to third parties"
+   ],
+   "evidence": [
+    "Rectification request records",
+    "Downstream notification records"
+   ],
+   "library_controls": [
+    "PRV-06",
+    "PRV-08"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P6.1",
+   "category": "Privacy",
+   "series": "P6 Disclosure and notification",
+   "title": "Disclosure with consent",
+   "requirement": "The entity discloses personal information to third parties with the data subject's explicit consent where required, and consent is obtained before disclosure.",
+   "focus": [
+    "Disclosures communicated",
+    "Consent obtained where required",
+    "Disclosure only for identified purposes"
+   ],
+   "evidence": [
+    "Third-party/recipient register",
+    "Consent records for disclosures"
+   ],
+   "library_controls": [
+    "VND-06",
+    "PRV-15",
+    "PRV-23",
+    "HIP-01"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P6.2",
+   "category": "Privacy",
+   "series": "P6 Disclosure and notification",
+   "title": "Record of authorized disclosures",
+   "requirement": "The entity creates and keeps a complete, accurate and timely record of authorized disclosures of personal information.",
+   "focus": [
+    "Disclosures recorded",
+    "Records retained"
+   ],
+   "evidence": [
+    "Disclosure log",
+    "Law-enforcement request register"
+   ],
+   "library_controls": [
+    "PRV-16",
+    "PRV-23"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P6.3",
+   "category": "Privacy",
+   "series": "P6 Disclosure and notification",
+   "title": "Record of unauthorized disclosures",
+   "requirement": "The entity creates and keeps a complete, accurate and timely record of detected or reported unauthorized disclosures, including breaches.",
+   "focus": [
+    "Unauthorized disclosures recorded",
+    "Records retained"
+   ],
+   "evidence": [
+    "Breach/incident register incl. non-notified breaches"
+   ],
+   "library_controls": [
+    "INC-07"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P6.4",
+   "category": "Privacy",
+   "series": "P6 Disclosure and notification",
+   "title": "Third-party privacy commitments",
+   "requirement": "The entity obtains privacy commitments from vendors and other third parties who have access to personal information and assesses their compliance periodically.",
+   "focus": [
+    "Commitments obtained",
+    "Compliance assessed",
+    "Corrective action taken"
+   ],
+   "evidence": [
+    "DPAs and privacy terms",
+    "Vendor privacy reviews"
+   ],
+   "library_controls": [
+    "VND-04",
+    "VND-05",
+    "HIP-03",
+    "PRV-17"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P6.5",
+   "category": "Privacy",
+   "series": "P6 Disclosure and notification",
+   "title": "Third-party breach notification commitments",
+   "requirement": "The entity obtains commitments from vendors and other third parties with access to personal information to notify it of actual or suspected unauthorized disclosures, and acts on those notifications.",
+   "focus": [
+    "Notification commitments obtained",
+    "Notifications handled"
+   ],
+   "evidence": [
+    "Contract breach-notice clauses",
+    "Vendor incident notifications and handling"
+   ],
+   "library_controls": [
+    "INC-08",
+    "VND-04",
+    "HIP-03"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P6.6",
+   "category": "Privacy",
+   "series": "P6 Disclosure and notification",
+   "title": "Breach notification",
+   "requirement": "The entity notifies affected data subjects, regulators and others of breaches and incidents as required to meet its objectives.",
+   "focus": [
+    "Notification procedures in place",
+    "Notifications made within required timeframes"
+   ],
+   "evidence": [
+    "Notification decision log",
+    "Copies of notices with dates"
+   ],
+   "library_controls": [
+    "INC-05",
+    "INC-06"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P6.7",
+   "category": "Privacy",
+   "series": "P6 Disclosure and notification",
+   "title": "Accounting of information and disclosures",
+   "requirement": "On request, the entity provides data subjects an accounting of the personal information it holds and its disclosures.",
+   "focus": [
+    "Accounting provided on request",
+    "Identity authenticated"
+   ],
+   "evidence": [
+    "Access responses listing recipients",
+    "Disclosure records"
+   ],
+   "library_controls": [
+    "PRV-07",
+    "PRV-23",
+    "HIP-01"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P7.1",
+   "category": "Privacy",
+   "series": "P7 Quality",
+   "title": "Data quality",
+   "requirement": "The entity collects and maintains accurate, up-to-date, complete and relevant personal information.",
+   "focus": [
+    "Accuracy and completeness maintained",
+    "Relevance assessed"
+   ],
+   "evidence": [
+    "Self-service update features",
+    "Data quality checks"
+   ],
+   "library_controls": [
+    "PRV-20"
+   ],
+   "drata_dcf": []
+  },
+  {
+   "id": "P8.1",
+   "category": "Privacy",
+   "series": "P8 Monitoring and enforcement",
+   "title": "Inquiries, complaints and compliance monitoring",
+   "requirement": "The entity has a process to receive, address, resolve and communicate privacy inquiries, complaints and disputes, and monitors compliance with its privacy commitments, correcting deficiencies.",
+   "focus": [
+    "Complaints and inquiries handled",
+    "Resolution communicated",
+    "Compliance reviewed periodically",
+    "Deficiencies corrected"
+   ],
+   "evidence": [
+    "Privacy inquiry/complaint log",
+    "Privacy program review or audit",
+    "Corrective actions"
+   ],
+   "library_controls": [
+    "GOV-09",
+    "COM-02",
+    "PRV-06",
+    "PRV-19",
+    "PRV-22",
+    "PRV-24"
+   ],
+   "drata_dcf": []
+  }
+ ]
+}

@@ -1,0 +1,3648 @@
+{
+ "source": "Drata Control Framework (DCF) controls as enabled in a Drata workspace (298 of the full DCF library; 64 archived). Organization names replaced. Readiness/owner/evidence flags removed.",
+ "status_as_of": "2026-12-07",
+ "count": 298,
+ "controls": [
+  {
+   "code": "DCF-1",
+   "name": "Customer Data Policies",
+   "description": "The organization Management has approved all policies that detail how customer data may be made accessible and should be handled. These policies are accessible to all employees and contractors.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "AST-02"
+   ]
+  },
+  {
+   "code": "DCF-2",
+   "name": "Least-Privileged Policy for Sensitive Data Access",
+   "description": "The organization authorizes access to information resources, including data and the systems that store or process sensitive data, based on the principle of least privilege.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "ACC-11"
+   ]
+  },
+  {
+   "code": "DCF-3",
+   "name": "Encryption of Web-Based Management Interfaces",
+   "description": "Administrator access to web-based management interfaces is encrypted with strong cryptographic algorithms.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "CRY-02"
+   ]
+  },
+  {
+   "code": "DCF-4",
+   "name": "Version Control System",
+   "description": "The organization uses a version control system to manage source code, change documentation and tracking, release labeling, and other change management tasks. Access to the version control system is restricted to authorized personnel.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "CHG-02"
+   ]
+  },
+  {
+   "code": "DCF-5",
+   "name": "Change Review Process",
+   "description": "Changes are peer-reviewed and approved prior to deployment by an individual different from the developer to maintain segregation of duties. Review requirements are enforced through automated mechanisms such as branch protection settings in the production code repository.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "CHG-03"
+   ]
+  },
+  {
+   "code": "DCF-6",
+   "name": "Production Changes Restricted",
+   "description": "Access to deploy changes to production is restricted to authorized personnel in accordance with segregation of duties principles.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "CHG-03",
+    "CHG-05"
+   ]
+  },
+  {
+   "code": "DCF-7",
+   "name": "Separate Environments",
+   "description": "Pre-production environments (e.g., development, testing, etc.) are separated from production environments and the separation is enforced with access controls.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-8",
+   "name": "External Communication Channels",
+   "description": "The organization provides external communication mechanisms to customers (e.g., communication features, support portal, external ticketing system, etc.) to report complaints, failures, bugs, incidents, vulnerabilities, requests for information, etc. Customer support tickets are responded by the support team within defined SLAs.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "COM-02"
+   ]
+  },
+  {
+   "code": "DCF-9",
+   "name": "Internal Communication Channels",
+   "description": "Internal communication channels are in place for employees to report failures, events, incidents, policy violations, concerns, and other issues to company management, including anonymous reporting channels if applicable.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "COM-03"
+   ]
+  },
+  {
+   "code": "DCF-10",
+   "name": "Access Control Policy",
+   "description": "The organization has developed and documented a policy that outlines requirements for access control.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "ACC-01"
+   ]
+  },
+  {
+   "code": "DCF-11",
+   "name": "Periodic Access Reviews",
+   "description": "User access reviews are performed periodically (as defined by policy and compliance requirements) to validate user accounts, including third party or vendor accounts, and their associated privileges remain appropriate based on job function. The review includes validation of logical and physical access as necessary. Changes resulting from the review, if any, are documented and implemented.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "ACC-07"
+   ]
+  },
+  {
+   "code": "DCF-12",
+   "name": "System Security Configuration and Hardening Standards",
+   "description": "The organization has documented baseline security configuration standards for all system components in accordance with industry-accepted system hardening standards or vendor hardening recommendations. These standards are updated as needed when vulnerabilities are identified and verified to be in place before or immediately after a system component is connected to a production environment.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "CFG-01"
+   ]
+  },
+  {
+   "code": "DCF-13",
+   "name": "Information Security Policies",
+   "description": "The organization has defined and documented an information security policy and other topic-specific policies as needed to support the functioning of internal control.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "GOV-01",
+    "PRV-25"
+   ]
+  },
+  {
+   "code": "DCF-14",
+   "name": "Organizational Chart",
+   "description": "An organizational chart is in place to describe the organizational structure and reporting lines. The chart is available to all employees (e.g., through the company's HRMS, intranets, etc.) and is updated upon changes to the organizational structure.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "GOV-04"
+   ]
+  },
+  {
+   "code": "DCF-15",
+   "name": "Risk Assessment Policy",
+   "description": "The organization has defined a formal risk management process that specifies risk tolerances and the process for evaluating risks based on identified threats and the specified tolerances.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "RSK-01"
+   ]
+  },
+  {
+   "code": "DCF-16",
+   "name": "Annual Risk Assessment",
+   "description": "The organization conducts risks assessments periodically as required by company policy and compliance requirements. The risk assessment includes consideration of threats and vulnerabilities and an evaluation of the likelihood and impact for each risk. A risk owner is assigned to each risk, and every risk is assigned a risk treatment option. Results of the risk assessment are documented.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "RSK-01"
+   ]
+  },
+  {
+   "code": "DCF-17",
+   "name": "Risk Treatment Plan",
+   "description": "The organization's management has documented a risk treatment plan to formally manage risks identified in risk assessment activities.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "RSK-02"
+   ]
+  },
+  {
+   "code": "DCF-18",
+   "name": "Vulnerability Scans",
+   "description": "The organization conducts vulnerability scans of the production environment as dictated by company policy and compliance requirements. Results are reviewed by company personnel and vulnerabilities are tracked to resolution in accordance with company policies.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "VUL-01"
+   ]
+  },
+  {
+   "code": "DCF-19",
+   "name": "Annual Penetration Tests",
+   "description": "The organization engages with third-party to conduct penetration tests of the production environment at least annually. Results are reviewed by management and high priority findings are tracked to resolution.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "VUL-02"
+   ]
+  },
+  {
+   "code": "DCF-20",
+   "name": "Asset Inventory",
+   "description": "A centralized asset register is maintained for physical, cloud, and other information assets and includes business description, owner, and other attributes deemed relevant by the organization.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "AST-01"
+   ]
+  },
+  {
+   "code": "DCF-21",
+   "name": "Architectural Diagram",
+   "description": "The organization maintains an accurate architectural diagram to document system boundaries to support the functioning of internal control.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "COM-05"
+   ]
+  },
+  {
+   "code": "DCF-22",
+   "name": "Network Diagram",
+   "description": "A documented network diagram is in place to document system boundaries and connections to external networks.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "COM-05"
+   ]
+  },
+  {
+   "code": "DCF-23",
+   "name": "Security Issues are Prioritized",
+   "description": "The organization tracks and prioritizes security deficiencies through internal tools according to their severity by an independent technical resource.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-24",
+   "name": "SLA for Security Bugs",
+   "description": "The organization tracks security deficiencies through internal tools and closes them within an SLA that management has pre-specified.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-25",
+   "name": "Disaster Recovery Plan",
+   "description": "The organization has a documented disaster recovery plan that outlines roles, responsibilities and detailed procedures for recovery of systems in the event of a disaster scenario.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "BCP-01"
+   ]
+  },
+  {
+   "code": "DCF-26",
+   "name": "BCP/DR Tests Conducted Annually",
+   "description": "The organization conducts annual BCP/DR tests and documents according to the BCDR Plan.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "BCP-02"
+   ]
+  },
+  {
+   "code": "DCF-27",
+   "name": "Region or Zone Redundancy",
+   "description": "Business-critical resources are deployed or replicated across multiple availability zones or regions.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-28",
+   "name": "Security Events Tracked and Evaluated",
+   "description": "The organization evaluates security events to determine if they constitute an incident. Incidents are assigned a priority, documented, tracked, and resolved in accordance with company policies and procedures.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "INC-02"
+   ]
+  },
+  {
+   "code": "DCF-29",
+   "name": "Incident Response Team",
+   "description": "The organization has identified and documented incident response team members who have the responsibility and authority to coordinate and execute incident response procedures.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "INC-01"
+   ]
+  },
+  {
+   "code": "DCF-30",
+   "name": "Incident Response Lessons Learned Documented",
+   "description": "The organization documents a post-mortem review for identified incidents that includes root-cause analysis, documentation of evidence, and lessons learned as applicable per company policies and procedures. The incident response plan is modified and evolved according to lessons learned and to incorporate industry developments.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA"
+   ],
+   "library_controls": [
+    "INC-04"
+   ]
+  },
+  {
+   "code": "DCF-31",
+   "name": "Software Development Policies",
+   "description": "The organization has developed policies and procedures governing the system development life cycle, including documented policies for tracking, testing, approving, and validating  software development changes.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "CHG-01"
+   ]
+  },
+  {
+   "code": "DCF-32",
+   "name": "Security Policies",
+   "description": "Company policies are accessible to all employees and, as appropriate, third parties. Personnel are required to acknowledge the information security policy and other topic-specific policies based on their job duties during onboarding and annually thereafter.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "GDPR"
+   ],
+   "library_controls": [
+    "GOV-01"
+   ]
+  },
+  {
+   "code": "ISO-33",
+   "name": "Oversight of Security Controls ISO27001",
+   "description": "Management reviews security policies on an annual basis.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-33",
+   "name": "Periodic Policy Reviews",
+   "description": "Management reviews and approves company policies at least annually. Updates to the policies are made as deemed necessary based on changes to business objectives or risks to the environment.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "GOV-01"
+   ]
+  },
+  {
+   "code": "DCF-34",
+   "name": "Security Team/Steering Committee",
+   "description": "The organization has an assigned security team that is responsible for the design, implementation, management, and review of the organization's security policies, standards, baselines, procedures, and guidelines.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "GOV-04"
+   ]
+  },
+  {
+   "code": "DCF-35",
+   "name": "Security Team Communicates in a Timely Manner",
+   "description": "The security team communicates important information security events to company management in a timely manner.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "COM-03"
+   ]
+  },
+  {
+   "code": "DCF-36",
+   "name": "Periodic Security Training",
+   "description": "The organization has established training programs to help personnel understand their obligations and responsibilities for information security. Personnel (including employees and contractors as applicable) are required to complete the training during onboarding and annually thereafter.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "HR-03"
+   ]
+  },
+  {
+   "code": "DCF-37",
+   "name": "Acceptable Use Policy",
+   "description": "The organization has policies and procedures in place to establish acceptable use of information assets approved by management, posted on the company wiki, and accessible to all employees. All employees must acknowledge the Acceptable Use Policy upon hire.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "GOV-01"
+   ]
+  },
+  {
+   "code": "DCF-38",
+   "name": "Performance Evaluations",
+   "description": "Management conducts performance evaluations for eligible personnel at least annually.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "HR-05"
+   ]
+  },
+  {
+   "code": "DCF-39",
+   "name": "Background Checks",
+   "description": "Background checks are conducted on eligible personnel (employees and third parties as deemed necessary by the organization) prior to hire as permitted by local laws.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "HR-01"
+   ]
+  },
+  {
+   "code": "DCF-40",
+   "name": "Contractor Requirements",
+   "description": "The organization requires its contractors to read and accept the Code of Conduct, read and accept the Acceptable Use Policy, and pass a background check.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "HR-01",
+    "HR-02"
+   ]
+  },
+  {
+   "code": "DCF-41",
+   "name": "Independent Board of Directors",
+   "description": "The board of directors includes members independent from management who are not involved in control operations.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": [
+    "GOV-03"
+   ]
+  },
+  {
+   "code": "DCF-42",
+   "name": "Defined Roles and Responsibilities",
+   "description": "Management has established and documented roles and responsibilities for personnel, including responsibilities for implementation of the risk management and compliance program (e.g., security, privacy, AI, etc.) and oversight activities.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "GOV-04"
+   ]
+  },
+  {
+   "code": "DCF-43",
+   "name": "Termination/Offboarding Checklist",
+   "description": "The organization uses a termination checklist to ensure that an employee's system access, including physical access, is removed within a specified timeframe and all organization assets (physical or electronic) are properly returned.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "HR-07",
+    "ACC-06"
+   ]
+  },
+  {
+   "code": "DCF-44",
+   "name": "Code of Conduct",
+   "description": "The organization maintains a documented code of conduct. Eligible personnel are required to acknowledge the organization's code of conduct during onboarding and annually thereafter.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "GOV-02"
+   ]
+  },
+  {
+   "code": "DCF-45",
+   "name": "Data Protection Policy",
+   "description": "The organization has a documented a policy that outlines the procedures and technical measures to be implemented at the organization to protect the confidentiality, integrity, and availability of data.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "AST-02"
+   ]
+  },
+  {
+   "code": "DCF-46",
+   "name": "Formal Screening Process",
+   "description": "Management evaluates candidates for employment through a formal screening process. The process may include verification of academic and professional qualifications, identity verifications, validation of personal or professional references, technical interviews, or other steps as deemed applicable by the organization.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "HR-01"
+   ]
+  },
+  {
+   "code": "DCF-47",
+   "name": "Job Descriptions",
+   "description": "The organization has documented job descriptions for each position at the company, which include roles and responsibilities as well as required qualifications, skills, and experience for the role.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-48",
+   "name": "Screen Lockout",
+   "description": "Company-managed devices are configured to enforce a screensaver lock with a timeout of 15 minutes or less.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "END-04"
+   ]
+  },
+  {
+   "code": "DCF-49",
+   "name": "Password Manager",
+   "description": "A password manager is installed on all company-managed devices.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "END-05"
+   ]
+  },
+  {
+   "code": "DCF-50",
+   "name": "Antimalware Software on Devices",
+   "description": "Antimalware software is installed on all company-managed devices.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "END-02"
+   ]
+  },
+  {
+   "code": "DCF-51",
+   "name": "Automated Updates on Devices",
+   "description": "Automated operating system (OS) updates are enabled on company-managed devices to install security patches.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA"
+   ],
+   "library_controls": [
+    "END-03"
+   ]
+  },
+  {
+   "code": "DCF-52",
+   "name": "Hard-Disk Encryption",
+   "description": "Hard-disk encryption is enabled on all company-managed devices.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "END-01"
+   ]
+  },
+  {
+   "code": "DCF-53",
+   "name": "Cryptography Policies",
+   "description": "The organization has an established policy and procedures that governs the use of cryptographic controls.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-54",
+   "name": "Encryption at Rest",
+   "description": "Data at rest is encrypted using strong cryptographic algorithms.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "CRY-01"
+   ]
+  },
+  {
+   "code": "DCF-55",
+   "name": "Encryption in Transit",
+   "description": "Data in transit is encrypted using strong cryptographic algorithms.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "CRY-02"
+   ]
+  },
+  {
+   "code": "DCF-56",
+   "name": "Vendor Agreements Maintained",
+   "description": "The organization maintains a directory of its key vendors, including its agreements that specify terms, conditions and responsibilities.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "VND-04"
+   ]
+  },
+  {
+   "code": "DCF-57",
+   "name": "Vendor Compliance Reports",
+   "description": "The organization maintains a directory of its key vendors, including their compliance reports. Critical vendor compliance reports are reviewed annually.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "VND-03"
+   ]
+  },
+  {
+   "code": "DCF-58",
+   "name": "Authentication Protocol",
+   "description": "Username and password (password standard implemented) or SSO required to authenticate into application, MFA optional for external users, and MFA required for employee users.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "ACC-04"
+   ]
+  },
+  {
+   "code": "DCF-59",
+   "name": "Role-Based Security Implementation",
+   "description": "Role-based security is in place for internal and external users, including super admin users.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "ACC-09"
+   ]
+  },
+  {
+   "code": "DCF-60",
+   "name": "Secure Password Storage",
+   "description": "The organization has implemented technical measures to protect stored user passwords for the system (e.g., encryption, hashing, salting, etc.).",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "ACC-10"
+   ]
+  },
+  {
+   "code": "DCF-61",
+   "name": "Customer Data Segregation",
+   "description": "The organization has implemented segregation controls so that customers cannot impact or access data or resources of other customers.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "CNF-01"
+   ]
+  },
+  {
+   "code": "DCF-62",
+   "name": "Inactivity and Browser Exit Logout",
+   "description": "The organization's systems are configured to automatically log users out after a predefined period of inactivity and/or closure of the system or internet browser.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "ACC-04"
+   ]
+  },
+  {
+   "code": "DCF-63",
+   "name": "Terms of Service",
+   "description": "The organization maintains a publicly available terms of service for use of the system. All users must agree to the terms of service prior to using the system.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "COM-01"
+   ]
+  },
+  {
+   "code": "DCF-64",
+   "name": "Commitments Communicated to Customers",
+   "description": "The organization communicates service commitments and system requirements to customers and other external parties, as appropriate, through contracts, agreements, company website, etc. the organization provides notification to relevant parties of any changes to service commitments and system requirements.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "COM-01"
+   ]
+  },
+  {
+   "code": "DCF-65",
+   "name": "Public Privacy Policy",
+   "description": "The organization maintains a publicly available privacy policy or privacy notice.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "PRV-03"
+   ]
+  },
+  {
+   "code": "DCF-66",
+   "name": "Master Service Agreements",
+   "description": "Master service agreements outlining specific requirements are executed with enterprise customers or when the standard terms of service may not apply.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-67",
+   "name": "Multi-Factor Authentication",
+   "description": "Authentication to systems requires the use of multi-factor authentication.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA"
+   ],
+   "library_controls": [
+    "ACC-03"
+   ]
+  },
+  {
+   "code": "DCF-68",
+   "name": "Authentication Configurations",
+   "description": "The organization uses a directory service or SSO provider to centralize access control for enterprise assets where supported. Strong password requirements are enforced for the directory service or SSO provider and any systems that use native authentication in accordance with company policy.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "ACC-04"
+   ]
+  },
+  {
+   "code": "DCF-69",
+   "name": "Access Provisioning",
+   "description": "Access requests to information resources, including physical access and access to systems and data, are documented and approved by management based on least privilege, need to know, and segregation of duties principles.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "ACC-05"
+   ]
+  },
+  {
+   "code": "DCF-70",
+   "name": "Access Deprovisioning",
+   "description": "System and physical access is revoked within one business day of effective termination date for terminated users (including employees, third parties and vendors, and other personnel).",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "HR-07",
+    "ACC-06"
+   ]
+  },
+  {
+   "code": "DCF-71",
+   "name": "Unique User IDs",
+   "description": "Unique user IDs are used for authentication to systems.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "ACC-02"
+   ]
+  },
+  {
+   "code": "DCF-72",
+   "name": "Root Access Control",
+   "description": "Root password authentication to production resources (e.g., virtual machines, containers, etc.) is disabled and only allowed for under exceptional circumstances for a limited time duration based on documented business justification and approval from management.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-73",
+   "name": "Access to Remote Server Administration Ports Restricted",
+   "description": "Network security controls are in place to restrict public access to remote server administration ports (e.g., SSH, RDP) to authorized IP addresses or address ranges only.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-74",
+   "name": "Communication of System Changes",
+   "description": "The organization communicates system changes via release notes posted in the company's website or via periodic communications.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-75",
+   "name": "Restricted Public Access",
+   "description": "Cloud resources are configured to deny public access.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-76",
+   "name": "Critical Change Management",
+   "description": "Emergency changes or hot fixes implemented outside of the standard change management process are reviewed and approved by an authorized individual after implementation.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "CHG-06"
+   ]
+  },
+  {
+   "code": "DCF-77",
+   "name": "Database Backups",
+   "description": "Backups of production data are performed at least daily and are configured to be retained in accordance with the retention periods established in company policies and procedures.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "BCP-03"
+   ]
+  },
+  {
+   "code": "DCF-78",
+   "name": "Storage Bucket Versioning",
+   "description": "Storage buckets that contain sensitive data have versioning enabled to preserve, retrieve, and restore versions of objects.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-79",
+   "name": "Logging System",
+   "description": "The organization uses a system that collects and stores logs of system activity and sends alerts to personnel based on pre-configured rules. Access to logs is restricted to authorized personnel.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "LOG-02"
+   ]
+  },
+  {
+   "code": "DCF-80",
+   "name": "Log Management System",
+   "description": "The organization uses logging software that sends alerts to appropriate personnel. Corrective actions are performed, as necessary, in a timely manner.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "LOG-02"
+   ]
+  },
+  {
+   "code": "DCF-81",
+   "name": "Databases Monitored and Alarmed",
+   "description": "The organization has implemented tools to monitor the organization's databases and notify appropriate personnel of any events or incidents based on predetermined criteria. Incidents are escalated per policy.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "BCP-06"
+   ]
+  },
+  {
+   "code": "DCF-82",
+   "name": "Messaging Queues Monitored and Alarmed",
+   "description": "The organization has implemented tools to monitor the organization's messaging queues and notify appropriate personnel of any events or incidents based on predetermined criteria. Incidents are escalated per policy.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "BCP-06"
+   ]
+  },
+  {
+   "code": "DCF-83",
+   "name": "Database Monitored and Alarmed",
+   "description": "The organization has implemented tools to monitor the organization's databases and notify appropriate personnel of any events or incidents based on predetermined criteria. Incidents are escalated per policy.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-84",
+   "name": "Servers Monitored and Alarmed",
+   "description": "The organization has implemented tools to monitor the organization's servers and notify appropriate personnel of any events or incidents based on predetermined criteria. Incidents are escalated per policy.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-85",
+   "name": "Network Security Controls",
+   "description": "Network security controls are in place to limit inbound and outbound traffic to the environment to only what is necessary based on business justification. All other traffic is specifically denied.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-86",
+   "name": "Operational Monitoring",
+   "description": "Production resources are monitored through operational tools that send automated alerts to personnel when specific thresholds are crossed. Events are evaluated to determine if they constitute an incident and escalated per policy if necessary.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-87",
+   "name": "Threat Detection System",
+   "description": "A threat detection system is in place to monitor web traffic and suspicious activity. When anomalous traffic activity is identified, alerts are automatically sent to personnel, investigated, and escalated through the incident management process, if necessary.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "NET-05"
+   ]
+  },
+  {
+   "code": "DCF-88",
+   "name": "Web Application Firewall",
+   "description": "A web application firewall is in place to protect public-facing web applications from outside threats.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA"
+   ],
+   "library_controls": [
+    "NET-04"
+   ]
+  },
+  {
+   "code": "DCF-89",
+   "name": "Cloud Infrastructure Linked to Drata",
+   "description": "The organization is using Drata to monitor the security and compliance of its cloud infrastructure configuration",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-90",
+   "name": "Root Infrastructure Account Monitored",
+   "description": "Access to the root account in the cloud infrastructure provider is monitored. Login activity for the root account is investigated and validated for appropriateness.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-91",
+   "name": "Intrusion Detection/Prevention System",
+   "description": "An intrusion detection system (IDS)/intrusion prevention system (IPS) or equivalent is in place to detect real-time suspicious or anomalous network traffic that may be indicative of threat actor activity and is configured to alert personnel when a potential intrusion is detected.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "NET-05"
+   ]
+  },
+  {
+   "code": "DCF-92",
+   "name": "VPN Required for Production Access",
+   "description": "Users can only access the production system remotely through the use of encrypted communication systems.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-93",
+   "name": "Credential Keys Managed",
+   "description": "The organization has an established key management process in place to support the organization's use of cryptographic techniques.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "CRY-03"
+   ]
+  },
+  {
+   "code": "DCF-94",
+   "name": "Physical Security Policy",
+   "description": "The organization has a documented policy that outlines requirements for physical security.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-95",
+   "name": "Monitoring Processing Capacity and Usage",
+   "description": "The organization monitors its processing capacity and usage on a quarterly basis in order to appropriately manage capacity demand and to enable the implementation of additional capacity to meet availability commitments.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-96",
+   "name": "Load Balancer",
+   "description": "The organization uses a load balancer to automatically distribute incoming application traffic across multiple instances and availability zones.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "BCP-07"
+   ]
+  },
+  {
+   "code": "DCF-97",
+   "name": "Autoscaling",
+   "description": "The organization has enabled auto-scaling configurations to provision new cloud resources when predefined capacity thresholds are met.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-98",
+   "name": "Backup Storage",
+   "description": "Backups are encrypted and segmented from production systems (e.g., air-gapped, replicated to a different region, stored offsite, etc.) to ensure protection from a disaster or incident.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "BCP-03"
+   ]
+  },
+  {
+   "code": "DCF-99",
+   "name": "Backup Monitoring",
+   "description": "Automated notifications are sent to personnel in the event of a backup failure. Backup failures are investigated and resolved by engineering personnel following company policies and procedures.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "BCP-04"
+   ]
+  },
+  {
+   "code": "DCF-100",
+   "name": "Backup Restore Testing",
+   "description": "The organization tests the integrity and recoverability of backed-up data at least annually.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "BCP-05"
+   ]
+  },
+  {
+   "code": "DCF-101",
+   "name": "Data Retention Policy",
+   "description": "The organization has a documented and implemented a policy for data retention defining the types of data (including company and customer data) and the period of time for which they should be retained.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "CNF-03"
+   ]
+  },
+  {
+   "code": "DCF-102",
+   "name": "Data Classification Policy",
+   "description": "The organization has established a data classification policy in order to identify the types of information stored or processed by the entity and the protection measures that are required for each.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-103",
+   "name": "Customer Data Deletion Upon Termination",
+   "description": "The organization deletes customer data within 30 days of the customer terminating its contract.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "CNF-04"
+   ]
+  },
+  {
+   "code": "DCF-104",
+   "name": "Test Data",
+   "description": "Test data is used in testing and development environments to prevent sensitive information from being copied to non-production environments.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "CHG-07"
+   ]
+  },
+  {
+   "code": "DCF-105",
+   "name": "Personnel Non-Disclosure Agreements (NDA)",
+   "description": "Personnel, including employees and contractors, are required to sign an agreement that outlines confidentiality requirements (e.g.., non-disclosure agreements) prior to hire.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-106",
+   "name": "Clean Desk and Clear Screen Policies and Procedures",
+   "description": "The organization has defined clear desk and clear screen policies and procedures to protect confidential data (physical and electronic) which are communicated to personnel and enforced across the organization.",
+   "archived": true,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-107",
+   "name": "Disposal of Sensitive Data on Paper",
+   "description": "The organization disposes of hardcopy material with sensitive data when no longer needed (for legal or business reasons, or upon expiration of their retention period) through secure means such as cross-cut shredding, incinerating, or pulping, so that the data cannot be reconstructed.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "AST-03"
+   ]
+  },
+  {
+   "code": "DCF-108",
+   "name": "Storage of Sensitive Data on Paper",
+   "description": "The organization places paper documents containing sensitive data in a secured storage bin",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-109",
+   "name": "Disposal of Sensitive Data on Hardware",
+   "description": "The organization disposes of data on hardware through secure means, such as wiping and hard drive destruction, in accordance with documented policies and procedures.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "AST-03"
+   ]
+  },
+  {
+   "code": "DCF-110",
+   "name": "Application Edits",
+   "description": "The organization's application edits limit input to acceptable value ranges",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-111",
+   "name": "System Edits",
+   "description": "The organization system edits require mandatory fields to be complete before record entry is accepted.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-112",
+   "name": "Notice and Acknowledgement of Privacy Practices",
+   "description": "The organization provides notice of its privacy practices to users prior to accessing the system. Users are required to explicitly acknowledge the privacy policy prior to entering information into the system.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "HIP-02"
+   ]
+  },
+  {
+   "code": "DCF-113",
+   "name": "Review Privacy Notice Annually",
+   "description": "The organization's management reviews the privacy notice to ensure that the privacy notice is accurate.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-114",
+   "name": "Privacy Policy Publicly Available",
+   "description": "The organization communicates its Privacy Policy on its public-facing website.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "PRV-03"
+   ]
+  },
+  {
+   "code": "DCF-115",
+   "name": "Privacy Policy Content",
+   "description": "The organization's documented Privacy Policy includes information on:\n- Purpose for collecting/processing personal information\n- Lawful basis for collecting/processing personal information \n- Types of personal information collected or processed\n- Choice and consent\n- Methods of collection (for example, use of cookies or other tracking techniques)\n- Use, retention, and disposal\n- Data subject rights\n- Use of subprocessors \n- Technical and organizational measures\n- Quality, including data subjects' responsibilities for quality\n- Monitoring and enforcement",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": [
+    "PRV-03"
+   ]
+  },
+  {
+   "code": "DCF-116",
+   "name": "Acknowledge The Privacy Policy",
+   "description": "The organization's users are required to explicitly acknowledge the notice of privacy practices prior to entering information into the application.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-117",
+   "name": "Minimal Information Required",
+   "description": "The organization's collection of personal information is limited to that necessary to meet the entity's objectives.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": [
+    "PRV-12"
+   ]
+  },
+  {
+   "code": "DCF-118",
+   "name": "Third Party Reliability",
+   "description": "The organization's management confirms that third parties from whom personal information is collected (that is, sources other than the individual) are reliable sources that collect information fairly and lawfully.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-119",
+   "name": "Allowable Use and Disclosure",
+   "description": "The organization maintains policies and procedures that define allowable use and disclosure scenarios.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-120",
+   "name": "Annual Review of Purposes",
+   "description": "The organization's management reviews privacy policies and procedures annually to ensure that personal information is used in conformity with the purposes identified in the privacy notice.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "PRV-12"
+   ]
+  },
+  {
+   "code": "DCF-121",
+   "name": "Purposeful Use Only",
+   "description": "The organization only uses personal information for the purposes identified in the entity's privacy policy.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": [
+    "PRV-12"
+   ]
+  },
+  {
+   "code": "DCF-122",
+   "name": "Requests for Deletion",
+   "description": "The organization captures requests for deletion of personal information and information related to the requests is appropriately deleted.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-123",
+   "name": "Procedures for Information Disposal",
+   "description": "The organization has documented policies and procedures for erasure or destruction of information that has been identified for disposal.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "AST-03"
+   ]
+  },
+  {
+   "code": "DCF-124",
+   "name": "Require Authentication for Access",
+   "description": "Users accessing their personal information through the organization's application must be authenticated with a username and password.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "ACC-04"
+   ]
+  },
+  {
+   "code": "DCF-125",
+   "name": "Users Can Access All Their Information",
+   "description": "Users can access all of their personal information through the application by navigating to their settings and profile.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "PRV-07"
+   ]
+  },
+  {
+   "code": "DCF-126",
+   "name": "Users Can Update their Information",
+   "description": "Users can correct, amend, or append their personal information by logging into the application and navigating to their settings and profile.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "PRV-20"
+   ]
+  },
+  {
+   "code": "DCF-127",
+   "name": "Privacy Requirements Communicated to Third parties",
+   "description": "The organization's privacy policies or other specific instructions for handling personal information, including requirements and procedures to notify the organization of breaches or unauthorized disclosures, are communicated to third parties to whom personal information is disclosed.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "VND-05"
+   ]
+  },
+  {
+   "code": "DCF-128",
+   "name": "Disclosure with 3rd Parties",
+   "description": "The organization discloses personal information only to third parties who have agreements with the organization to protect personal information in a manner consistent with the relevant aspects of the organization's privacy notice or other specific instructions or requirements.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "PRV-23"
+   ]
+  },
+  {
+   "code": "DCF-129",
+   "name": "PII with 3rd Parties and Vendors",
+   "description": "The organization maintains a documented list of third parties and vendors that are authorized to receive or access PII",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "VND-05"
+   ]
+  },
+  {
+   "code": "DCF-130",
+   "name": "Documentation of Breaches or Unauthorized Disclosures of PII",
+   "description": "The organization maintains documentation of any personal data breaches or unauthorized disclosures of PII including the facts relating to the personal data breach or disclosure, its effects and impact, and the remedial action taken.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "GDPR"
+   ],
+   "library_controls": [
+    "INC-05",
+    "INC-07"
+   ]
+  },
+  {
+   "code": "DCF-131",
+   "name": "Incident Report Template and Process",
+   "description": "The organization has incident management procedures that include detailed instructions on how to escalate a suspected incident to the Information Security Team and, when necessary, to the Privacy or Legal department. the organization has a standard incident report template that must be completed for each incident.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "INC-02"
+   ]
+  },
+  {
+   "code": "DCF-132",
+   "name": "Vendors and PHI",
+   "description": "The organization ensures that vendors and third parties with access to protected health information (PHI) are required to sign a Business Associate Agreement (BAA) on an annual basis.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "HIP-03"
+   ]
+  },
+  {
+   "code": "DCF-133",
+   "name": "Unauthorized Disclosures by 3rd Parties",
+   "description": "The organization requires vendors and third parties with access to personal information to sign a formal contract that requires them to notify the organization in the event of actual or suspected unauthorized disclosures of personal information",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-134",
+   "name": "3rd Parties and Vendors Given Instructions on Breach Reporting",
+   "description": "The organization provides vendors and third parties with information on how to report breaches to the organization.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "INC-08"
+   ]
+  },
+  {
+   "code": "DCF-135",
+   "name": "Notification of Incidents or Breaches",
+   "description": "The organization provides notices of breaches and incidents to affected parties and authorities in accordance with company policies and procedures and contractual and legal obligations.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "INC-06"
+   ]
+  },
+  {
+   "code": "DCF-136",
+   "name": "Privacy Policy Includes 3rd Party Vendors",
+   "description": "The organization's privacy practices posted on their website include the list of third parties authorized to receive personal information.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-137",
+   "name": "Data Entry Field Completion Automated",
+   "description": "As personal information is collected, automated edit checks are in place to ensure that data entry fields are completed properly.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-138",
+   "name": "Confirmation Before Submission",
+   "description": "As personal information is collected, users are asked to confirm that their information is correct prior to submitting the information to the organization.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-139",
+   "name": "Contact Information for Privacy Concerns",
+   "description": "The organization informs users about how to contact the organization with inquiries, complaints, and disputes via the privacy practices that are posted on the the organization's public-facing website.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-140",
+   "name": "Customer Portal",
+   "description": "Data subjects can submit inquiries, complaints, and disputes via the customer portal.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-141",
+   "name": "Customer Inquiries Tracked",
+   "description": "The organization has a process for tracking users' inquiries, complaints, and disputes within the incident tracking system.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-142",
+   "name": "Quarterly Review of Privacy Compliance",
+   "description": "Executive management meets on a quarterly basis to review compliance with privacy practices and privacy regulations.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-143",
+   "name": "Board Oversight Briefings Conducted",
+   "description": "The company's board of directors or a relevant subcommittee is briefed by senior management at least annually on the state of the company's cybersecurity and privacy risk. The board provides feedback and direction to management as needed.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "GOV-03"
+   ]
+  },
+  {
+   "code": "DCF-144",
+   "name": "Board Charter Documented",
+   "description": "The company's board of directors has a documented charter that outlines its oversight responsibilities for internal control.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "GOV-03"
+   ]
+  },
+  {
+   "code": "DCF-145",
+   "name": "Board Expertise Developed",
+   "description": "The company's board members have sufficient expertise to oversee management's ability to design, implement and operate information security controls. The board engages third-party information security experts and consultants as needed.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-146",
+   "name": "Board Meetings Conducted",
+   "description": "The company's board of directors meets at least annually and maintains formal meeting minutes. The board includes directors that are independent of the company.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": [
+    "GOV-03"
+   ]
+  },
+  {
+   "code": "DCF-147",
+   "name": "Physical Access to Facilities is Protected",
+   "description": "The organization has security policies that have been approved by management and detail how physical access to the company's headquarters is maintained. These policies are accessible to all employees and contractors.",
+   "archived": true,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-148",
+   "name": "Regression Testing in Place",
+   "description": "The organization does application regression testing to validate key processing for the application during the change management process.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-149",
+   "name": "Removable Media Device Encryption",
+   "description": "The organization encrypts removable media devices, such as USB drives, digital video disks, compact disks, external or removable hard disk, etc., that contain sensitive data, to protect the confidentiality of the information during transit.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-150",
+   "name": "Data Loss Prevention (DLP) Mechanisms",
+   "description": "The organization has implemented data leakage prevention mechanisms to systems that process, store or transmit sensitive information. These mechanisms are configured to prevent data leakage and generate audit logs and alerts.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "CNF-05"
+   ]
+  },
+  {
+   "code": "DCF-151",
+   "name": "FIM (File Integrity Monitoring) Software in Place",
+   "description": "The organization ensures that file integrity monitoring (FIM) software is in place to detect whether operating system and application software files have been tampered with.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "CFG-01"
+   ]
+  },
+  {
+   "code": "DCF-152",
+   "name": "Automated Security Updates",
+   "description": "The organization has implemented automated mechanisms (e.g., unattended upgrades, automated patching tools, etc.) to install security fixes to systems.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "END-03"
+   ]
+  },
+  {
+   "code": "DCF-153",
+   "name": "Conduct Control Self-Assessments",
+   "description": "The organization performs control self-assessments at least annually to gain assurance that controls are in place and operating effectively. Corrective actions are taken based on relevant findings.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-154",
+   "name": "Annual Incident Response Test",
+   "description": "The organization performs a test of all components of the incident response plan and procedures at least annually through different mechanisms including simulated events. The documented plan and procedures are updated if necessary based on the results of the test.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "INC-03"
+   ]
+  },
+  {
+   "code": "DCF-155",
+   "name": "Testing of Changes",
+   "description": "Changes are tested in an environment separate from production prior to deployment in accordance with the nature of the change. Documented evidence of testing criteria and testing results is retained.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-156",
+   "name": "Change Releases Approved",
+   "description": "Change releases are approved by authorized personnel prior to deployment to production.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-157",
+   "name": "Cybersecurity Insurance",
+   "description": "The organization maintains cybersecurity insurance to mitigate the financial impact of security incidents and business disruptions.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": [
+    "RSK-06"
+   ]
+  },
+  {
+   "code": "DCF-158",
+   "name": "MFA Available for External Users",
+   "description": "The organization allows for external users to implement multi-factor authentication on their accounts in order to require two forms of authentication prior to authentication",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-159",
+   "name": "Incident Response Plan",
+   "description": "The organization has a documented incident response plan that outlines roles, responsibilities, and procedures to document, analyze, classify, and respond to incidents.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "INC-01"
+   ]
+  },
+  {
+   "code": "DCF-160",
+   "name": "Continuous Control Monitoring",
+   "description": "The organization uses compliance automation software to identify, select, and continuously monitor internal controls.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "GOV-07"
+   ]
+  },
+  {
+   "code": "DCF-161",
+   "name": "ISMS Scope",
+   "description": "The organization has a well-defined documented scope that reflects the boundaries and applicability of its Information Security Management System",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-162",
+   "name": "Statement of Applicability",
+   "description": "The organization has a documented statement of applicability, which defines the controls deemed necessary by the organization as a result of the risk assessment to implement the risk treatment plan.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-163",
+   "name": "Interested Parties and Legal Requirements",
+   "description": "The organization has identified and documented the legal, statutory, regulatory and contractual requirements relevant to the organization as well as the specific processes to manage and satisfy these requirements.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-164",
+   "name": "Management System Management Review",
+   "description": "The organization's top management conducts reviews of its management system(s) at planned intervals to evaluate suitability, adequacy and effectiveness. the organization retains documentation of the results of management reviews.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-165",
+   "name": "Periodic Independent Assessments",
+   "description": "The organization conducts independent assessments (e.g., internal audits) at planned intervals to ensure that its internal controls are effectively implemented and maintained and in conformance with the organization's requirements. the organization retains documented information of the internal audit program and audit results.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-166",
+   "name": "Business Continuity Plan",
+   "description": "The organization has a defined business continuity plan that outlines strategies for maintaining operations during a disruption.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "BCP-01"
+   ]
+  },
+  {
+   "code": "DCF-167",
+   "name": "Business Impact Analysis",
+   "description": "The organization has a Business Impact Analysis process to determine resources and time required to ensure business continuity after a disruptive incident.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "BCP-01"
+   ]
+  },
+  {
+   "code": "DCF-168",
+   "name": "Vendor Management Policy",
+   "description": "The organization has a documented policy that outlines requirements for managing vendor and third party relationships through their entire life cycle.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "VND-01"
+   ]
+  },
+  {
+   "code": "DCF-169",
+   "name": "Backup Policy",
+   "description": "The organization has a defined backup policy that establishes the requirements for backup information, software and systems.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "BCP-03"
+   ]
+  },
+  {
+   "code": "DCF-170",
+   "name": "Management System Objectives",
+   "description": "The organization has documented objectives for its management system(s) (e.g., security objectives, privacy objectives, AI objectives, etc.) and plans to achieve them.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-171",
+   "name": "Documented Operating Procedures",
+   "description": "The organization maintains documented procedures that describe how to perform activities including controls, methods, and processes to be followed to achieve the company's policies objectives and compliance activities. The procedures are reviewed and updated as needed to address changes in processes, technologies, and business objectives, or at least annually, and are available to all relevant parties.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "CCPA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-172",
+   "name": "Organizational Change Management",
+   "description": "The organization has a defined change management process for the organization, business processes, and information processing facilities and systems that affect information security.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-173",
+   "name": "Employment Terms & Conditions",
+   "description": "Personnel responsibilities for information security (including confidentiality, legal, and data handling requirements), including responsibilities that remain after employment, are communicated to and acknowledged by personnel (e.g., through employment contracts, etc.)",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013"
+   ],
+   "library_controls": [
+    "HR-02"
+   ]
+  },
+  {
+   "code": "DCF-174",
+   "name": "Telework and Endpoint Devices",
+   "description": "The organization has a defined policy that establishes requirements and responsibilities for remote work and the use of company and personal IT devices.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "CCPA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-175",
+   "name": "ISMS Communication Plan",
+   "description": "The organization has a defined communications plan that establishes procedures for internal and external communications relevant to the ISMS",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-176",
+   "name": "Measurement and Monitoring Plan",
+   "description": "The organization has defined performance and/or effectiveness measurements for its management system(s) and implemented procedures to monitor these measurements periodically as determined by the organization.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-177",
+   "name": "Event Logging",
+   "description": "The organization has a defined plan for event logging that establishes the required criteria for logs, protection of logged information, clock synchronization.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "LOG-02"
+   ]
+  },
+  {
+   "code": "DCF-178",
+   "name": "Record Management and Control",
+   "description": "The organization has documented and implemented procedures for the control of documented information relevant for its management system(s).",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-179",
+   "name": "Information Security Skills Matrix",
+   "description": "The organization has an established list of applicable information security roles and specified skill and competence level required for each role.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "GOV-04"
+   ]
+  },
+  {
+   "code": "DCF-180",
+   "name": "Secure Information Transfer",
+   "description": "The organization has defined and documented policies and procedures for the secure transfer of information within the organization and with any external parties.",
+   "archived": false,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-181",
+   "name": "Encryption Policy",
+   "description": "The organization has a documented policy that establishes requirements for the use of cryptographic controls.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "CRY-03"
+   ]
+  },
+  {
+   "code": "DCF-182",
+   "name": "Asset Management Policy",
+   "description": "The organization has a defined policy that establishes requirements for the proper management and tracking of organizational assets.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "AST-01"
+   ]
+  },
+  {
+   "code": "DCF-183",
+   "name": "Vulnerability Management Policy",
+   "description": "The organization has a defined policy that establishes requirements for vulnerability management across the organization, including monitoring, cataloging, and assigning risk ratings to vulnerabilities to prioritize remediation efforts.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "ISO 27001:2013",
+    "CCPA",
+    "GDPR",
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-184",
+   "name": "Information Security Management System (ISMS)",
+   "description": "The organization has a defined and documented Information Security Management System (ISMS) Plan, for the establishment, implementation, maintenance, and continuous improvement of its information security and risk management program.",
+   "archived": true,
+   "framework_tags": [
+    "ISO 27001:2013"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-189",
+   "name": "Activity Review",
+   "description": "The organization performs a review of information system activities on regular intervals",
+   "archived": false,
+   "framework_tags": [
+    "CCPA",
+    "HIPAA"
+   ],
+   "library_controls": [
+    "LOG-03"
+   ]
+  },
+  {
+   "code": "DCF-190",
+   "name": "Designated Security Officials",
+   "description": "The organization has identified and assigned members to appropriate information security roles",
+   "archived": false,
+   "framework_tags": [
+    "HIPAA"
+   ],
+   "library_controls": [
+    "GOV-04"
+   ]
+  },
+  {
+   "code": "DCF-191",
+   "name": "Security Updates",
+   "description": "The organization has documented procedures for periodic communication of security updates and reminders to all personnel, and other interested parties when appropriate",
+   "archived": false,
+   "framework_tags": [
+    "HIPAA"
+   ],
+   "library_controls": [
+    "END-03"
+   ]
+  },
+  {
+   "code": "DCF-192",
+   "name": "Privacy, Use, and Disclosure",
+   "description": "The organization has a defined policy that establishes the requirements of the HIPAA Privacy Rule",
+   "archived": false,
+   "framework_tags": [
+    "HIPAA"
+   ],
+   "library_controls": [
+    "HIP-01"
+   ]
+  },
+  {
+   "code": "DCF-193",
+   "name": "Breach Notification",
+   "description": "The organization information security policies should be augmented by a statement concerning support for and commitment to achieving compliance with applicable PII protection legislation and the contractual terms agreed between the public cloud PII processor and its clients (cloud service customers).",
+   "archived": false,
+   "framework_tags": [
+    "HIPAA"
+   ],
+   "library_controls": [
+    "INC-06"
+   ]
+  },
+  {
+   "code": "DCF-194",
+   "name": "Group Health Plans",
+   "description": "The organization has a defined policy that establishes the requirements related to Group Health Plans",
+   "archived": true,
+   "framework_tags": [
+    "HIPAA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-195",
+   "name": "Business Associate Agreements",
+   "description": "The organization has a defined policy that establishes the requirements related to Business Associate Agreements",
+   "archived": false,
+   "framework_tags": [
+    "HIPAA"
+   ],
+   "library_controls": [
+    "HIP-03"
+   ]
+  },
+  {
+   "code": "DCF-196",
+   "name": "HIPAA Awareness Training",
+   "description": "The organization has established a training program for the use and disclosure of protected health information (PHI) to help employees understand their obligations and responsibilities to comply with the the organization's security policies and procedures, as they apply to HIPAA. All members of the organization's workforce are required to complete this training upon hire and annually thereafter.",
+   "archived": false,
+   "framework_tags": [
+    "HIPAA"
+   ],
+   "library_controls": [
+    "HR-04"
+   ]
+  },
+  {
+   "code": "DCF-197",
+   "name": "Document Retention Period",
+   "description": "The organization retains required documentation for 6 years from the date of the document's creation or when it was last in effect (whichever is later).",
+   "archived": false,
+   "framework_tags": [
+    "HIPAA"
+   ],
+   "library_controls": [
+    "CNF-03"
+   ]
+  },
+  {
+   "code": "DCF-204",
+   "name": "Dataflow Diagram",
+   "description": "A dataflow diagram is maintained to show all account data flows across systems and networks.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "CCPA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-253",
+   "name": "Data Secure Disposal",
+   "description": "The organization disposes of data securely upon expiration of the established retention periods, when requested by customers, or when no longer needed for legal, regulatory, and/or business reasons.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-273",
+   "name": "Strong Key Generation Policies and Procedures",
+   "description": "Key-management policies and procedures are documented and implemented including: generation of strong cryptographic keys, secure distribution, and secure storage of cryptographic keys used to protect sensitive data.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-278",
+   "name": "Key Retirement Policies and Procedures",
+   "description": "The organization retires, replaces or destructs cryptographic keys that are no longer used or needed or when the key expires, the integrity of the key has been weakened, or the key is known or suspected to be compromised, in accordance with documented company policies and procedures. Retired or replaced keys are not used for encryption operations.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-291",
+   "name": "Anti-Virus Capability",
+   "description": "An anti-malware solution is deployed on all system components, except for those system components identified through periodic risk assessments that concludes the system components are not at risk from malware.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-292",
+   "name": "Periodic Evaluation of Malware Threats",
+   "description": "The organization performs periodic evaluations to identify and evaluate evolving malware threats in order to confirm whether those systems considered to not be commonly affected by malicious software continue as such.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-293",
+   "name": "Anti-Malware Capabilities and Automatic Updates",
+   "description": "The deployed anti-malware solution is configured to detect all known types of malware and to remove, block, or contain all known types of malware, and is kept current via automatic updates.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "CCPA"
+   ],
+   "library_controls": [
+    "END-02"
+   ]
+  },
+  {
+   "code": "DCF-294",
+   "name": "Anti-Malware Tools Behavior",
+   "description": "The implemented anti-malware solutions are configured to perform periodic scans and active or real-time scans, or perform continuous behavioral analysis of systems or processes.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": [
+    "END-02"
+   ]
+  },
+  {
+   "code": "DCF-305",
+   "name": "Production Components Change Control Procedures",
+   "description": "Changes to all system components in the production environment (including software, code, infrastructure, network, configuration changes, etc.) are made according to established procedures that include documentation (change description, justification, evaluation of security impact, approval by authorized parties, rollback procedures) and testing (including security impact testing and code vulnerability testing for custom development changes).",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-312",
+   "name": "Secure Code Development Training",
+   "description": "Developers are required to complete secure code development training at least once every 12 months, including training on software security relevant to their job function and development languages, secure software design and secure coding techniques, and how to use tools for detecting vulnerabilities in software if these are used in the organization.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-326",
+   "name": "Need-to-Know Principle",
+   "description": "The organization limits access to system components storing sensitive data (e.g., databases, tables, file folders, etc. ) to only those individuals whose job requires such access.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-329",
+   "name": "Access Control System in Place",
+   "description": "For all system components, access is managed via an access control system that restricts access based on a user’s need to know such as role-based access control (RBAC) or attribute-based access control (ABAC). The access control system(s) is configured to enforce permissions assigned to individuals, applications, and systems based on job classification and function and is set to “deny all” by default.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": [
+    "ACC-09"
+   ]
+  },
+  {
+   "code": "DCF-330",
+   "name": "Role-Based Access Control System",
+   "description": "The organization's access control system(s) is configured to enforce assignment of privileges to individuals based on job classification and function.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-339",
+   "name": "Account Lockout after Failed Logins",
+   "description": "Invalid authentication attempts are limited by locking out the user ID after no more than 10 failed attempts.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": [
+    "ACC-04"
+   ]
+  },
+  {
+   "code": "DCF-340",
+   "name": "Lockout Duration",
+   "description": "The organization has implemented automated protections against brute-force and password-guessing attacks through account lockout or rate-limiting mechanisms across authentication platforms.\n\nWhere supported (such as in Microsoft Entra ID / Azure AD), smart lockout is configured to temporarily block repeated failed sign-in attempts by applying dynamic rate-limiting thresholds. This helps prevent credential-stuffing and password-spray attacks while minimizing disruption to legitimate users.\n\nFor systems that do not support adaptive lockout, the organization configures account lockout after a defined number of consecutive invalid authentication attempts (e.g., 10 attempts) and enforces a minimum lockout duration of 30 minutes or until the user’s identity is verified by an administrator.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-345",
+   "name": "User Identity Verification Before Modifying Authentication",
+   "description": "User identity is verified before allowing changes to any authentication factor (for example, performing password resets, provisioning new tokens, or generating new keys). Verification is done through secret question/answers, knowledge-based information, or other mechanisms.",
+   "archived": false,
+   "framework_tags": [],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-350",
+   "name": "Password History Enforcement",
+   "description": "System configuration settings are in place to prevent password reuse. Individuals are not allowed to submit a new password that is the same as any of the last four passwords used, at a minimum.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-355",
+   "name": "MFA for Remote Network Access",
+   "description": "All remote access to the entity’s network (including that of users, administrators, and third parties or vendors) requires multi-factor authentication.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "CCPA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-356",
+   "name": "Communication of Authentication Best Practices",
+   "description": "The organization has documented policies and procedures for authentication that are communicated to all personnel. These documents include guidance on selecting strong authentication factors, guidance on protecting authentication credentials, instructions not to reuse previously used credentials, instructions to change authentication credentials in the event of known or suspected compromise along with guidance on how to report the incident, etc.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-359",
+   "name": "Authentication Mechanism Use",
+   "description": "The organization ensures that where other authentication mechanisms are used, use of these mechanisms are assigned as follows: Authentication mechanisms must be assigned to an individual account and not shared among multiple accounts; physical and/or logical controls must be in place to ensure only the intended account can use that mechanism to gain access.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-363",
+   "name": "Entry Controls in Place",
+   "description": "Entry controls (e.g., badge access systems, etc.) are in place at the organization's locations to restrict physical access to corporate facilities, including systems or areas that may process or store sensitive data, to authorized personnel, and to monitor such access.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-365",
+   "name": "Secure Physical Access Control Mechanisms",
+   "description": "The organization physical surveillance mechanisms (e.g., video monitoring systems, sensors and detectors) are in place to deter and detect unauthorized physical access and are protected from tampering or disabling.\nHere is a link to our office facilities \nhttps://www.n58.no/fellesskapet",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-372",
+   "name": "Restricted Access to Badge System",
+   "description": "The organization restricts access to the identification or badge system to authorized personnel based on need-to-know principles.",
+   "archived": false,
+   "framework_tags": [],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-374",
+   "name": "Visitors Authorized and Escorted",
+   "description": "Visitors are authorized before entering, and escorted at all times within company facilities including areas where sensitive data may processed or maintained.",
+   "archived": false,
+   "framework_tags": [],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-375",
+   "name": "Personnel and Visitor Badges",
+   "description": "The organization personnel are required to wear a badge or other form of identification within company facilities. the organization provides visitors with a badge or other form of identification that visibly distinguishes visitors from onsite personnel.",
+   "archived": false,
+   "framework_tags": [],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-377",
+   "name": "Visitor Badge Control",
+   "description": "Visitor badges or identification are surrendered or deactivated before visitors leave the facility or at the date of expiration.",
+   "archived": false,
+   "framework_tags": [],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-378",
+   "name": "Visitor Log",
+   "description": "The organization maintains a visitor log to keep an audit trail of visitor activity to the company facilities, computer rooms or data centers where sensitive data may be stored or transmitted.",
+   "archived": false,
+   "framework_tags": [],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-381",
+   "name": "Media Physically Secured or Encrypted",
+   "description": "All media with sensitive data is encrypted and/or physically secured to prevent unauthorized persons from gaining access to the data.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-407",
+   "name": "Audit Logs Data Points",
+   "description": "The organization has configured audit logs to contain user or identity, type of event, date and time, success and failure indication, origination of event, affected data, and system component, resource, or service.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-409",
+   "name": "Audit Trail for Privileged Access",
+   "description": "Automated audit trails or logs are implemented for all system components to capture all actions taken by any individual with administrative access, including any interactive use of application or system accounts.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-411",
+   "name": "Audit Trail for Invalid Access Attempts",
+   "description": "Automated audit trails or logs are implemented for all system components to capture all invalid access attempts.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-412",
+   "name": "Audit Trail for Identification and Authentication Mechanism Changes",
+   "description": "Automated audit trails or logs are implemented to capture all changes to identification and authentication credentials (e.g., creation of new accounts, elevation of privileges, changes, additions, or deletions to accounts with administrative access, etc.).",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-414",
+   "name": "Audit Trail of System-Level Object Changes",
+   "description": "Automated audit trails or logs are implemented for all system components to capture all creation and deletion of system-level objects.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-440",
+   "name": "Policy for Audit Log Retention",
+   "description": "The organization has audit log retention policies and procedures in place.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-478",
+   "name": "Change Detection Mechanism",
+   "description": "The organization has enabled file integrity monitoring or a change-detection mechanism to detect unauthorized modification (including changes, additions, and deletions) of critical system files, configuration files, audit files, or content files to ensure critical data cannot be changed without generating alerts.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-503",
+   "name": "Multiple Methods for Security Awareness",
+   "description": "The organization's security awareness program includes multiple methods of communicating awareness and educating personnel, such as newsletters, web-based training, in-person training, team meetings, phishing simulations, etc. Periodic security updates are provided to personnel through these multiple methods of communication.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-507",
+   "name": "Vendor Due Diligence",
+   "description": "The organization performs due diligence activities prior to engaging with a new service provider or vendor (e.g., review of security questionnaires and compliance reports, review of vendor-provided policies, procedures or other documents, analysis of delegated or shared responsibilities with the prospective vendor, etc). Results of the due diligence activities including action items are documented.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": [
+    "VND-02"
+   ]
+  },
+  {
+   "code": "DCF-518",
+   "name": "Incident Response Plan Review and Update",
+   "description": "The organization has a process to modify and evolve the incident response plan according to lessons learned and to incorporate industry developments.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": [
+    "INC-01"
+   ]
+  },
+  {
+   "code": "DCF-522",
+   "name": "Anti-Malware Scans of Media",
+   "description": "The implemented anti-malware solutions are configured to perform automatic scans or continuous behavioral analysis of systems or processes when removable electronic media is inserted, connected, or logically mounted within the environment.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-526",
+   "name": "Scope of Privacy Program",
+   "description": "The organization has a well-defined documented scope that reflects the boundaries and applicability of its Privacy Program",
+   "archived": false,
+   "framework_tags": [
+    "GDPR"
+   ],
+   "library_controls": [
+    "GOV-09"
+   ]
+  },
+  {
+   "code": "DCF-527",
+   "name": "Designated Data Protection Officer",
+   "description": "The organization has appointed and documented responsibilities of an individual (e.g., data protection officer) responsible for developing, implementing, maintaining and monitoring an organization-wide governance and privacy program and acting as a point of contact to authorities and data subjects to ensure compliance with all applicable laws and regulations regarding the processing of PII.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2",
+    "GDPR"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-528",
+   "name": "Management of Sensitive Information",
+   "description": "The organization maintains policies and procedures to properly identify, label and store sensitive information (e.g., PII, PHI, Cardholder Data, etc.), and to manage and document the use, transfer, storage, and disposal of physical media containing sensitive information. Personnel are trained and made aware of how to handle sensitive information and report related incidents.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-529",
+   "name": "Data Subject Consent",
+   "description": "The organization has documented and implemented a process to obtain consent from data subjects prior to collecting PII. The organization obtains and records consent from data subjects according to the documented process.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": [
+    "PRV-04"
+   ]
+  },
+  {
+   "code": "DCF-530",
+   "name": "Data Subject Withdrawal of Consent",
+   "description": "The organization has an established process for acknowledging, logging and documenting withdrawal of consent.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": [
+    "PRV-04"
+   ]
+  },
+  {
+   "code": "DCF-531",
+   "name": "Notification of Disclosures to Third Parties",
+   "description": "The organization properly reports and retains records of PII disclosures to include PII disclosed to third parties, requests for legally-binding PII disclosures, subcontractors/sub-processors used for PII processing in accordance with contractual requirements, and changes in subcontractors.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": [
+    "PRV-08",
+    "PRV-23"
+   ]
+  },
+  {
+   "code": "DCF-532",
+   "name": "International Transfer of Personal Data",
+   "description": "The organization has established policies and procedures (e.g. Privacy Policy) for the transfer and transmission of PII to a non-EU country or international organization.",
+   "archived": false,
+   "framework_tags": [
+    "GDPR"
+   ],
+   "library_controls": [
+    "PRV-15"
+   ]
+  },
+  {
+   "code": "DCF-533",
+   "name": "Joint PII Controllers",
+   "description": "The organization has determined roles and responsibilities for the processing of PII with joint PII controllers.",
+   "archived": true,
+   "framework_tags": [
+    "GDPR"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-534",
+   "name": "Communication of Obligations to Data Subjects ",
+   "description": "The organization communicates its obligations to data subjects in a clear and transparent manner.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": [
+    "PRV-03"
+   ]
+  },
+  {
+   "code": "DCF-535",
+   "name": "Organizational Context",
+   "description": "The organization has identified its role and place in the data processing ecosystem, and has identified and documented responsibilities and expectations determined by applicable regulations, obligations, and internal and external factors, entities, and stakeholders, as they apply to its role.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": [
+    "GOV-09",
+    "PRV-16",
+    "PRV-19"
+   ]
+  },
+  {
+   "code": "DCF-536",
+   "name": "Record of Processing Activity (ROPA)",
+   "description": "The organization has an established and documented record of processing activity (ROPA), which includes descriptions of the of lawful collection and use of PII, including the specific purposes for which PII is processed.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": [
+    "PRV-01",
+    "PRV-02"
+   ]
+  },
+  {
+   "code": "DCF-537",
+   "name": "Data Processing Agreements",
+   "description": "The organization has data processing agreements (DPAs) in place with sub-processors that include the minimum technical and organizational measures that the third parties need to implement to meet the objectives of the organization’s privacy program.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": [
+    "VND-05",
+    "PRV-17"
+   ]
+  },
+  {
+   "code": "DCF-538",
+   "name": "Data Protection Impact Assessment (DPIA)",
+   "description": "The organization conducts a data protection impact assessment when required or when planning for the processing of new, or changing the processing of existing, PII.",
+   "archived": false,
+   "framework_tags": [
+    "GDPR"
+   ],
+   "library_controls": [
+    "PRV-10"
+   ]
+  },
+  {
+   "code": "DCF-539",
+   "name": "Collection of PII from Special Categories",
+   "description": "The organization's record of processing activity (ROPA) includes conditions for allowable collection of special categories of personal data.",
+   "archived": true,
+   "framework_tags": [
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-540",
+   "name": "Timely Response to Data Subject Requests or Inquiries",
+   "description": "Upon receiving a privacy right request, privacy inquiry, or privacy incident report, the organization provides confirmation of receipt and responds to the request, inquiry, or report within the timeframes established by regulatory requirements.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": [
+    "PRV-06",
+    "PRV-07"
+   ]
+  },
+  {
+   "code": "DCF-541",
+   "name": "Management of Data Subject Rights",
+   "description": "The organization has an established processes to properly manage data subject rights.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA",
+    "GDPR"
+   ],
+   "library_controls": [
+    "PRV-06",
+    "PRV-08",
+    "PRV-09"
+   ]
+  },
+  {
+   "code": "DCF-542",
+   "name": "Representative for Non-EU Controllers/Processors",
+   "description": "The organization, which is a controller/processor not established in the EU, has designated in writing a representative in an EU member state to manage all data processing issues concerning the organization.",
+   "archived": true,
+   "framework_tags": [
+    "GDPR"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-543",
+   "name": "Communication of Changes in Subprocessors",
+   "description": "The organization notifies customers of any intended changes (including additions and replacements) in subprocessors that process PII so that customers have an opportunity to object to such changes.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-545",
+   "name": "Personal Data Management Policy",
+   "description": "The organization has a defined Personal Data Management Policy that outlines how personal data will be managed across the organization, in accordance with applicable privacy laws and regulations.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": [
+    "GOV-09"
+   ]
+  },
+  {
+   "code": "DCF-546",
+   "name": "Management of Financial Incentives",
+   "description": "The organization has an established process and set of rules to manage financial incentives associated with consumer data.",
+   "archived": true,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-547",
+   "name": "Management of Data Subject Rights (Minors)",
+   "description": "%'s privacy policy includes the procedures for managing data rights related to data subjects below the age of 16.",
+   "archived": true,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-549",
+   "name": "Identity Verification for Data Subject Requests",
+   "description": "The organization has established, documented, and implemented a method for verifying that the person making a privacy right request is the data subject or an authorized agent. If the organization cannot confirm the identity or authorization of the requestor, the organization notifies the requestor, denies the request, and retains supporting documentation.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2",
+    "CCPA"
+   ],
+   "library_controls": [
+    "PRV-06"
+   ]
+  },
+  {
+   "code": "DCF-550",
+   "name": "Specific Requirements for Managing Data Subject Rights",
+   "description": "% has an established process for managing specific data subject requests, which include request submission methods, request response requirements, and opting in and out procedures.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": [
+    "PRV-06"
+   ]
+  },
+  {
+   "code": "DCF-551",
+   "name": "Specific Requirements for Data Subject Notices",
+   "description": "%'s notices to data subjects about their rights are easy to read and understandable, be clear and conspicuous, and readily accessible to data subjects with disabilities.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": [
+    "PRV-03"
+   ]
+  },
+  {
+   "code": "DCF-552",
+   "name": "Notice of Right to Opt-Out or Limit",
+   "description": "% provides a clear and conspicuous notice for data subjects to opt-out of disclosing personal information, which can be used or shared.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": [
+    "CCP-01"
+   ]
+  },
+  {
+   "code": "DCF-553",
+   "name": "Special Requirements for Record Keeping",
+   "description": "% has an established process for keeping records of the commercial use (e.g., sharing, buying, or selling) of the personal information of 10 million or more data subjects in a calendar year.",
+   "archived": true,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-554",
+   "name": "Timely Notice for Personal Data Collection",
+   "description": "The organization provides notice for the collection of personal data at or before the point of collection.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": [
+    "PRV-03"
+   ]
+  },
+  {
+   "code": "DCF-555",
+   "name": "Privacy by Design",
+   "description": "Privacy by design has been implemented into the design and architecture of the organization's IT systems and business practices.",
+   "archived": false,
+   "framework_tags": [
+    "CCPA"
+   ],
+   "library_controls": [
+    "PRV-11"
+   ]
+  },
+  {
+   "code": "DCF-557",
+   "name": "Shared Account Management",
+   "description": "Group, shared, or generic account usage is prevented unless strictly necessary and supported by documented business justification and management approval. Mechanisms are in place to confirm individual user identity before access to the account is granted and to trace every action to an individual user.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-558",
+   "name": "Restrictions on Software Installation",
+   "description": "The organization has implemented mechanisms to enable allow-by-exception or deny-by-exception rules to prevent the use of unauthorized software in the organization.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-562",
+   "name": "Management of Utility Programs",
+   "description": "Access to manage utility programs (including anti-virus consoles and diagnostic, patching, backup, or network tools, or any other utility can be capable of overriding system and application controls) is restricted to authorized system administrators. Standard users cannot disable privileged utilities or modify their configurations.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-567",
+   "name": "Change Management Policy",
+   "description": "The organization has a documented a policy that describes the requirements for managing changes across the organization, including changes to infrastructure, systems, and applications.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-570",
+   "name": "Disciplinary Process",
+   "description": "The organization has a defined disciplinary sanctions process to be enacted when a member of the workforce violates the company's policies or causes a security or privacy incident. Management retains documentation of instances when the disciplinary process was enacted.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": [
+    "HR-06"
+   ]
+  },
+  {
+   "code": "DCF-571",
+   "name": "Fire Detection and Suppression",
+   "description": "Fire detection and suppression systems are installed in critical locations to protect people and assets in the event of a disaster. Maintenance is conducted periodically in accordance with manufacturer guidance.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-572",
+   "name": "Temperature Monitoring Systems",
+   "description": "Server rooms and data centers are air conditioned to maintain appropriate atmospheric conditions. Systems are in place to monitor and control air temperature and humidity at appropriate levels. Maintenance is conducted periodically in accordance with manufacturer guidance.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-573",
+   "name": "Uninterruptible Power Supply",
+   "description": "Uninterruptible power supply (UPS) systems units are in place to provide backup power in the event of an electrical failure in the data centers or server rooms. Maintenance is conducted periodically in accordance with manufacturer guidance.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-574",
+   "name": "Mobile Device Management Software",
+   "description": "A mobile device management (MDM) is installed in company-issued devices and bring-your-own devices used for company purposes to enforce security for assets off-premise (e.g., location tracking, remote locking and wiping, threat detection, restrictions on software installation, etc.)",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": [
+    "AST-04"
+   ]
+  },
+  {
+   "code": "DCF-677",
+   "name": "Software Update and Patch Management",
+   "description": "The organization has implemented a software update management process where critical patches and application updates are installed for all authorized software within priority SLAs established in company policies.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-681",
+   "name": "Phishing Simulations",
+   "description": "The organization conducts periodic phishing simulations as part of the company's security awareness initiatives.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-684",
+   "name": "Redundancy of Processing",
+   "description": "The organization has implemented redundancy strategies for equipment, systems and processes as deemed necessary per the business continuity plans meet availability requirements (e.g., redundancy in network components, production resources, supporting utilities, service providers, processing sites, etc.)",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-688",
+   "name": "Return of Assets",
+   "description": "The organization tracks and documents the return of all electronic and physical assets upon termination as part of the offboarding process. Access mechanisms such as keys, access cards, MFA tokens, are disabled or collected by IT or HR personnel.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-689",
+   "name": "On-Call Team",
+   "description": "Specific personnel are designated to be available on a 24/7 basis to respond to suspected or confirmed security incidents and operational issues through an on-call rotation schedule.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-712",
+   "name": "Static Application Security Testing",
+   "description": "The organization uses static application security testing (SAST) or equivalent tool as part of the CI/CD pipeline to detect vulnerabilities in the code base. When vulnerabilities are identified, corrections are implemented prior to release as appropriate based on the nature of the vulnerability.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-741",
+   "name": "Logging and Monitoring Policy",
+   "description": "The organization has a documented policy that outlines requirements for audit logging and monitoring of system activity at the company.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": [
+    "LOG-01"
+   ]
+  },
+  {
+   "code": "DCF-746",
+   "name": "Privacy Training",
+   "description": "The organization has established training programs to help personnel understand their obligations and responsibilities for the protection of personally identifiable information (PII) and associated regulatory requirements. Personnel (including employees and contractors as applicable) are required to complete the training during onboarding and annually thereafter.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-747",
+   "name": "Secure Log-on for Customers",
+   "description": "The organization provides customers with the capabilities for secure log-on procedures for any user accounts under the customers' control (e.g., single sign-on, multi-factor authentication, masking of passwords, minimal information disclosures in error messages, etc.)",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-748",
+   "name": "Segmentation of Networks",
+   "description": "The organization uses network segmentation and/or other techniques to isolate portions of the environment and to control traffic between them based on security and business needs.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-749",
+   "name": "Leak Detection System",
+   "description": "Critical facilities are equipped with a leak detection system to detect water in the event of a flood or leakage.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-753",
+   "name": "Mechanisms to Object to PII Processing",
+   "description": "The organization provides customers with a mechanism for data subjects to object to the processing of their PII (e.g. objections relating to the processing of PII for direct marketing purposes, etc.).",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-756",
+   "name": "Dual Opt-In for Consent to Sell PII",
+   "description": "The organization provides a dual opt-in mechanism for consent to sell or share personal information whereby the data subject first requests to opt-in and then, separately confirms their choice to opt-in.\n>\nThis control is not applicable since the organization does not sell or share personal information",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-757",
+   "name": "User and System Guides",
+   "description": "The organization provides user guides, help articles, system documentation or other mechanisms to users to share information about the design and operation of the system and its boundaries. The information provided includes functional and nonfunctional requirements related to system processing and information specifications required to support the use of the system.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-765",
+   "name": "Limit Collection of PII",
+   "description": "Where any optionality in the collection and processing of PII exists, the organization has disabled that option by default and only enabled by explicit choice of the data subject.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-770",
+   "name": "Consulting with Customer Prior to PII Disclosures",
+   "description": "When a data subject an authorized agent to submit a privacy right request, the organization confirms directly with the data subject that they provided the authorized agent permission to submit the request prior to fulfilling the request and retains supporting documentation.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-774",
+   "name": "Data Processing Monitoring",
+   "description": "Application/data processing for the organization's system is logged and monitored to ensure processing is done completely and accurately. Errors in application/data processing are documented, investigated, escalated and corrected in accordance with policies and procedures.\n\nAs data is on the client's infrastructure, the organization does not have access to logs in production. We only log and monitor in our testing environment",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-775",
+   "name": "Cloud Deletion Protection",
+   "description": "The organization has enabled deletion protection for cloud resources to prevent irreversible data loss or downtime resulting from accidental or malicious actions.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-776",
+   "name": "Principle of Least Privilege",
+   "description": "The organization assigns permissions to accounts based on the principle of least privilege and limits the use of wildcard permissions or broad-access patterns.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-777",
+   "name": "Cloud Resource Tagging",
+   "description": "The organization uses tags to assign metadata to cloud resources to facilitate identification, inventory, and classification of virtual assets.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-778",
+   "name": "Fraud Risk Assessment",
+   "description": "The organization performs an evaluation of fraud risks at least annually, either as a separate evaluation or as part of the overall enterprise risk assessment. The evaluation of fraud risk is performed in accordance with the company's risk assessment methodology.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": [
+    "RSK-03"
+   ]
+  },
+  {
+   "code": "DCF-779",
+   "name": "Cryptographic Key Rotation",
+   "description": "The organization has implemented processes to change cryptographic keys periodically based on a defined schedule.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-781",
+   "name": "Secure Login Procedures",
+   "description": "The organization has implemented secure login procedures for in-house developed systems to deter enumeration or brute-force attacks (e.g., displaying limited information in login error messages without indicating which data is correct or incorrect, etc.)",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-782",
+   "name": "Cloud Storage Lifecycle",
+   "description": "The organization has configured lifecycle rules for cloud storage buckets to delete objects automatically after expiration of their retention periods.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-783",
+   "name": "Credentials Rotation",
+   "description": "The organization has implemented processes to change credentials (secrets, access keys, API keys, etc.) periodically based on a defined schedule.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-784",
+   "name": "Software Composition Analysis (SCA)",
+   "description": "The organization checks software components and libraries for policy and license compliance, security risks, and supported versions (e.g. using software composition analysis (SCA) tools in development pipeline, etc.). If vulnerabilities in these software components or libraries are identified, fixes are implemented in accordance with the company's vulnerability management policies.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-785",
+   "name": "Secure Runtime Configurations",
+   "description": "The organization maintains secure and supported configuration standards for application and platform runtimes.",
+   "archived": true,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  },
+  {
+   "code": "DCF-786",
+   "name": "Defined Company Objectives",
+   "description": "Management has defined company objectives, including operational objectives at the entity and functional levels, financial performance goals, and other objectives as appropriate to serve as the basis for risk assessment activities (e.g., objectives related to security, compliance, risk mitigation, etc.). Management communicates its objectives and any changes to those objectives to personnel.",
+   "archived": false,
+   "framework_tags": [
+    "SOC 2"
+   ],
+   "library_controls": []
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Incident & Breach"
+  short_description: "Notification decisions and deadlines across regimes"
+  default_prompt: "Use $compliance-incident-breach to work out notification duties for this incident."

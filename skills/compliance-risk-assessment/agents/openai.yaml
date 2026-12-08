@@ -1,0 +1,4 @@
+interface:
+  display_name: "Risk & Impact Assessments"
+  short_description: "ISMS risk, DPIA, HIPAA SRA, CCPA and AI Act assessments"
+  default_prompt: "Use $compliance-risk-assessment to assess risk for this system or processing."

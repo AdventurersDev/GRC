@@ -1,0 +1,4515 @@
+{
+ "name": "Common control library (SOC 2, GDPR, ISO 27001, EU AI Act; HIPAA/CCPA via Drata DCF links)",
+ "status_as_of": "2026-12-07",
+ "count": 166,
+ "controls": [
+  {
+   "id": "GOV-01",
+   "domain": "Governance",
+   "title": "Information security and privacy policy set",
+   "statement": "Management approves a set of information security and data protection policies, publishes them to personnel, and reviews and re-approves them at least annually.",
+   "frequency": "Annual",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Approved policy set with version history and approval record",
+    "Publication location and acknowledgment records",
+    "Annual review record"
+   ],
+   "soc2": [
+    "CC1.1",
+    "CC2.1",
+    "CC2.2",
+    "CC5.2",
+    "CC5.3"
+   ],
+   "gdpr": [
+    "5",
+    "24",
+    "32",
+    "25"
+   ],
+   "dcf": [
+    "DCF-13",
+    "DCF-32",
+    "DCF-33",
+    "DCF-37"
+   ],
+   "iso27001": [
+    "A.5.1",
+    "A.5.10",
+    "4.4",
+    "5.2"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "GOV-02",
+   "domain": "Governance",
+   "title": "Code of conduct",
+   "statement": "Personnel acknowledge the code of conduct at hire and annually; it sets ethical standards, conflicts of interest and reporting expectations.",
+   "frequency": "At hire; annual",
+   "owner": "HR",
+   "type": "Preventive",
+   "evidence": [
+    "Code of conduct",
+    "Signed acknowledgments for sampled personnel"
+   ],
+   "soc2": [
+    "CC1.1",
+    "CC1.4",
+    "CC1.5"
+   ],
+   "gdpr": [],
+   "dcf": [
+    "DCF-44"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "GOV-03",
+   "domain": "Governance",
+   "title": "Governing body oversight",
+   "statement": "A board or equivalent governing body with a documented charter, independent of management where required, meets at least annually to oversee security, privacy and risk, including significant findings.",
+   "frequency": "Annual or quarterly",
+   "owner": "CEO / Board",
+   "type": "Detective",
+   "evidence": [
+    "Board charter",
+    "Minutes with security/risk agenda items",
+    "Board composition"
+   ],
+   "soc2": [
+    "CC1.2",
+    "CC1.3",
+    "CC4.2"
+   ],
+   "gdpr": [
+    "24"
+   ],
+   "dcf": [
+    "DCF-41",
+    "DCF-144",
+    "DCF-146",
+    "DCF-143"
+   ],
+   "iso27001": [
+    "5.1"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "GOV-04",
+   "domain": "Governance",
+   "title": "Organizational structure, roles and responsibilities",
+   "statement": "An org chart and documented roles define reporting lines and security/privacy responsibilities, including a named security officer and privacy lead; reviewed annually.",
+   "frequency": "Annual",
+   "owner": "CEO",
+   "type": "Preventive",
+   "evidence": [
+    "Org chart",
+    "Role descriptions incl. security and privacy roles",
+    "Appointment of security officer"
+   ],
+   "soc2": [
+    "CC1.2",
+    "CC1.3",
+    "CC1.5",
+    "CC2.2",
+    "CC5.3"
+   ],
+   "gdpr": [
+    "24"
+   ],
+   "dcf": [
+    "DCF-14",
+    "DCF-42",
+    "DCF-34",
+    "DCF-190",
+    "DCF-179"
+   ],
+   "iso27001": [
+    "A.5.2",
+    "A.5.4",
+    "5.3"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "GOV-05",
+   "domain": "Governance",
+   "title": "Compliance obligations and objectives register",
+   "statement": "Legal, regulatory and contractual requirements and the related security, availability, confidentiality and privacy objectives are identified, owned and reviewed annually.",
+   "frequency": "Annual",
+   "owner": "Compliance Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Obligations register",
+    "Documented objectives"
+   ],
+   "soc2": [
+    "CC2.1",
+    "CC3.1"
+   ],
+   "gdpr": [
+    "5",
+    "24"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.5.31"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "GOV-06",
+   "domain": "Governance",
+   "title": "Policy exception management",
+   "statement": "Exceptions to policies are requested, risk-assessed, approved by an authorised owner, time-limited and tracked.",
+   "frequency": "Event-driven",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Exception register with approvals and expiry dates"
+   ],
+   "soc2": [
+    "CC5.3",
+    "CC3.2"
+   ],
+   "gdpr": [
+    "24"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "GOV-07",
+   "domain": "Governance",
+   "title": "Control monitoring and internal evaluation",
+   "statement": "Controls are monitored continuously where automated and evaluated periodically (internal audit or control self-assessment) by objective personnel; results are recorded.",
+   "frequency": "Continuous; annual internal evaluation",
+   "owner": "Compliance Officer",
+   "type": "Detective",
+   "evidence": [
+    "Continuous monitoring run history",
+    "Internal audit/self-assessment reports"
+   ],
+   "soc2": [
+    "CC4.1",
+    "CC3.3"
+   ],
+   "gdpr": [
+    "24",
+    "32"
+   ],
+   "dcf": [
+    "DCF-160"
+   ],
+   "iso27001": [
+    "A.5.36",
+    "9.1"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "GOV-08",
+   "domain": "Governance",
+   "title": "Deficiency and finding management",
+   "statement": "Control deficiencies, audit findings and test failures are logged, risk-rated, assigned, communicated to management (and the board when significant) and tracked to closure.",
+   "frequency": "Continuous",
+   "owner": "Compliance Officer",
+   "type": "Corrective",
+   "evidence": [
+    "Finding tracker with owners and dates",
+    "Management/board reporting"
+   ],
+   "soc2": [
+    "CC4.2"
+   ],
+   "gdpr": [
+    "24"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "10.1",
+    "10.2"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "GOV-09",
+   "domain": "Governance",
+   "title": "Privacy program scope and accountability",
+   "statement": "The privacy program documents its scope, the organization's controller/processor role per processing activity, applicable jurisdictions and accountable owners, and is reviewed annually.",
+   "frequency": "Annual",
+   "owner": "Privacy Lead / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Privacy program charter/scope",
+    "Role determination per processing activity",
+    "Annual review record"
+   ],
+   "soc2": [
+    "CC1.3",
+    "P8.1"
+   ],
+   "gdpr": [
+    "5",
+    "24",
+    "35",
+    "30"
+   ],
+   "dcf": [
+    "DCF-526",
+    "DCF-535",
+    "DCF-545"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "GOV-10",
+   "domain": "Governance",
+   "title": "Contact with authorities and special interest groups",
+   "statement": "Contacts with relevant authorities (e.g. data protection authority, CERT, law enforcement) and security interest groups are defined and maintained.",
+   "frequency": "Annual review",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Contact list",
+    "Memberships/subscriptions"
+   ],
+   "soc2": [
+    "CC2.3"
+   ],
+   "gdpr": [
+    "31"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.5.5",
+    "A.5.6"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "GOV-11",
+   "domain": "Governance",
+   "title": "Intellectual property and records protection",
+   "statement": "Licences and IP rights are respected; records are protected from loss, falsification and unauthorised access per retention rules.",
+   "frequency": "Continuous",
+   "owner": "Legal",
+   "type": "Preventive",
+   "evidence": [
+    "Licence inventory",
+    "Records retention and protection rules"
+   ],
+   "soc2": [
+    "CC2.3",
+    "C1.1"
+   ],
+   "gdpr": [
+    "5",
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.5.32",
+    "A.5.33"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ISMS-01",
+   "domain": "ISMS (ISO 27001)",
+   "title": "ISMS context and scope",
+   "statement": "Internal and external issues (including whether climate change is relevant), interested parties and their requirements, and the ISMS scope with interfaces and dependencies are documented and reviewed at least annually.",
+   "frequency": "Annual",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Context/issues register",
+    "Interested-party register",
+    "Scope statement"
+   ],
+   "soc2": [],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ISMS-02",
+   "domain": "ISMS (ISO 27001)",
+   "title": "Statement of Applicability",
+   "statement": "A versioned, approved Statement of Applicability lists necessary controls, justification for inclusion, implementation status and justification for any Annex A exclusion, consistent with the risk treatment plan.",
+   "frequency": "Annual; on change",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Approved SoA with version history",
+    "Reconciliation to risk treatment plan"
+   ],
+   "soc2": [],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [
+    "6.1.3"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ISMS-03",
+   "domain": "ISMS (ISO 27001)",
+   "title": "Security objectives and performance measurement",
+   "statement": "Measurable information security objectives are set, with metrics, owners and plans; performance is monitored and evaluated against them.",
+   "frequency": "Quarterly / annual",
+   "owner": "Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Objectives with metrics",
+    "Measurement results"
+   ],
+   "soc2": [
+    "CC3.1",
+    "CC4.1"
+   ],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [
+    "6.2",
+    "8.1",
+    "9.1"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ISMS-04",
+   "domain": "ISMS (ISO 27001)",
+   "title": "Management review",
+   "statement": "Top management reviews the ISMS at planned intervals covering status of actions, changes in issues, performance, feedback, risk results and improvement opportunities, recording decisions.",
+   "frequency": "Annual",
+   "owner": "CEO",
+   "type": "Detective",
+   "evidence": [
+    "Management review minutes covering required inputs and outputs"
+   ],
+   "soc2": [
+    "CC1.2",
+    "CC4.2"
+   ],
+   "gdpr": [
+    "24"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "5.1",
+    "7.1",
+    "9.3",
+    "10.1"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ISMS-05",
+   "domain": "ISMS (ISO 27001)",
+   "title": "Control of documented information",
+   "statement": "Documents and records required by the ISMS are identified, versioned, approved, distributed, protected and retained per defined rules.",
+   "frequency": "Continuous",
+   "owner": "Compliance Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Document control procedure",
+    "Document register"
+   ],
+   "soc2": [
+    "CC2.1",
+    "CC5.3"
+   ],
+   "gdpr": [
+    "5",
+    "24"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "7.5"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ISMS-06",
+   "domain": "ISMS (ISO 27001)",
+   "title": "Internal audit programme",
+   "statement": "An internal audit programme covers the ISMS and Annex A controls at planned intervals, uses objective auditors, and reports results to management.",
+   "frequency": "Annual",
+   "owner": "Compliance Officer",
+   "type": "Detective",
+   "evidence": [
+    "Audit programme",
+    "Audit reports",
+    "Auditor independence"
+   ],
+   "soc2": [
+    "CC4.1"
+   ],
+   "gdpr": [
+    "24",
+    "39"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.5.35",
+    "9.2"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "HR-01",
+   "domain": "People",
+   "title": "Background screening",
+   "statement": "Background checks proportionate to role and permitted by local law are completed before or at hire for employees and contractors with system access.",
+   "frequency": "At hire",
+   "owner": "HR",
+   "type": "Preventive",
+   "evidence": [
+    "Screening procedure",
+    "Completion records for sampled hires"
+   ],
+   "soc2": [
+    "CC1.1",
+    "CC1.4"
+   ],
+   "gdpr": [],
+   "dcf": [
+    "DCF-39",
+    "DCF-46",
+    "DCF-40"
+   ],
+   "iso27001": [
+    "A.6.1"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "HR-02",
+   "domain": "People",
+   "title": "Employment and contractor terms",
+   "statement": "Employment contracts and contractor agreements include confidentiality, acceptable use, security and data protection responsibilities.",
+   "frequency": "At hire",
+   "owner": "HR",
+   "type": "Preventive",
+   "evidence": [
+    "Signed agreements with confidentiality clauses"
+   ],
+   "soc2": [
+    "CC1.1",
+    "CC1.3",
+    "CC1.4",
+    "C1.1"
+   ],
+   "gdpr": [
+    "28",
+    "29",
+    "32"
+   ],
+   "dcf": [
+    "DCF-173",
+    "DCF-40"
+   ],
+   "iso27001": [
+    "A.6.2",
+    "A.6.6"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "HR-03",
+   "domain": "People",
+   "title": "Security awareness training",
+   "statement": "Personnel complete security awareness training at onboarding and at least annually, including phishing, incident reporting and policy obligations.",
+   "frequency": "At hire; annual",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Training content",
+    "Completion reports with dates"
+   ],
+   "soc2": [
+    "CC1.4",
+    "CC2.2"
+   ],
+   "gdpr": [
+    "32",
+    "39"
+   ],
+   "dcf": [
+    "DCF-36"
+   ],
+   "iso27001": [
+    "A.5.4",
+    "A.6.3",
+    "7.2",
+    "7.3"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "HR-04",
+   "domain": "People",
+   "title": "Data protection training",
+   "statement": "Personnel who handle personal data complete data protection training covering principles, rights requests, breach reporting and role-specific duties, at onboarding and annually.",
+   "frequency": "At hire; annual",
+   "owner": "Privacy Lead / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Privacy training content",
+    "Completion records"
+   ],
+   "soc2": [
+    "CC1.4",
+    "CC2.2"
+   ],
+   "gdpr": [
+    "5",
+    "24",
+    "32",
+    "39"
+   ],
+   "dcf": [
+    "DCF-196"
+   ],
+   "iso27001": [
+    "A.6.3"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "HR-05",
+   "domain": "People",
+   "title": "Performance evaluations",
+   "statement": "Managers evaluate personnel at least annually, including adherence to security and conduct responsibilities.",
+   "frequency": "Annual",
+   "owner": "HR",
+   "type": "Detective",
+   "evidence": [
+    "Evaluation records for sampled personnel"
+   ],
+   "soc2": [
+    "CC1.1",
+    "CC1.4",
+    "CC1.5"
+   ],
+   "gdpr": [],
+   "dcf": [
+    "DCF-38"
+   ],
+   "iso27001": [
+    "7.2"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "HR-06",
+   "domain": "People",
+   "title": "Disciplinary process",
+   "statement": "A documented disciplinary process addresses violations of security, privacy and conduct policies.",
+   "frequency": "Event-driven",
+   "owner": "HR",
+   "type": "Corrective",
+   "evidence": [
+    "Disciplinary policy",
+    "Case records where applicable"
+   ],
+   "soc2": [
+    "CC1.5"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-570"
+   ],
+   "iso27001": [
+    "A.6.4"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "HR-07",
+   "domain": "People",
+   "title": "Offboarding",
+   "statement": "On termination, a checklist revokes logical and physical access within a defined time (e.g. one business day), recovers assets and reminds of continuing confidentiality.",
+   "frequency": "Event-driven",
+   "owner": "HR / IT",
+   "type": "Preventive",
+   "evidence": [
+    "Offboarding checklist records",
+    "HR terminations reconciled to access removal timestamps"
+   ],
+   "soc2": [
+    "CC6.2",
+    "CC6.3",
+    "CC6.4",
+    "CC6.5",
+    "C1.2"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-43",
+    "DCF-70"
+   ],
+   "iso27001": [
+    "A.5.11",
+    "A.6.5"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "HR-08",
+   "domain": "People",
+   "title": "Remote working",
+   "statement": "Remote working is permitted under rules covering device security, network use, physical environment and data handling.",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "Remote working policy",
+    "Device compliance evidence"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.6"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.6.7"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "RSK-01",
+   "domain": "Risk",
+   "title": "Risk assessment",
+   "statement": "A documented methodology drives a risk assessment at least annually and on significant change, covering threats, vulnerabilities, fraud, vendors, business disruption and impact on commitments.",
+   "frequency": "Annual; on change",
+   "owner": "Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Risk methodology/policy",
+    "Dated risk assessment report and register"
+   ],
+   "soc2": [
+    "CC3.1",
+    "CC3.2",
+    "CC3.3",
+    "CC3.4",
+    "CC5.1",
+    "CC5.2",
+    "CC5.3",
+    "CC9.1",
+    "A1.2",
+    "CC4.1",
+    "CC4.2"
+   ],
+   "gdpr": [
+    "24",
+    "25",
+    "32"
+   ],
+   "dcf": [
+    "DCF-15",
+    "DCF-16"
+   ],
+   "iso27001": [
+    "6.1.1",
+    "6.1.2",
+    "8.2"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "RSK-02",
+   "domain": "Risk",
+   "title": "Risk treatment plan",
+   "statement": "Each assessed risk has a treatment decision, owner and due date; residual risk acceptance is approved by an authorised owner.",
+   "frequency": "Annual; on change",
+   "owner": "Security Officer",
+   "type": "Corrective",
+   "evidence": [
+    "Risk treatment plan",
+    "Risk acceptance approvals"
+   ],
+   "soc2": [
+    "CC3.1",
+    "CC3.2",
+    "CC3.3",
+    "CC3.4",
+    "CC4.2",
+    "CC5.1",
+    "CC5.2",
+    "CC9.1"
+   ],
+   "gdpr": [
+    "24",
+    "32"
+   ],
+   "dcf": [
+    "DCF-17"
+   ],
+   "iso27001": [
+    "6.1.3",
+    "8.3"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "RSK-03",
+   "domain": "Risk",
+   "title": "Fraud risk assessment",
+   "statement": "Fraud risks (incentives, opportunities, misuse of access, data manipulation) are assessed as part of or alongside the risk assessment.",
+   "frequency": "Annual",
+   "owner": "Security Officer / Finance",
+   "type": "Detective",
+   "evidence": [
+    "Fraud risk assessment"
+   ],
+   "soc2": [
+    "CC3.3"
+   ],
+   "gdpr": [],
+   "dcf": [
+    "DCF-778"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "RSK-04",
+   "domain": "Risk",
+   "title": "Significant change assessment",
+   "statement": "Significant changes to the business, technology, vendors, leadership or regulation trigger a documented reassessment of risks and controls.",
+   "frequency": "Event-driven",
+   "owner": "Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Change impact assessments",
+    "Management minutes"
+   ],
+   "soc2": [
+    "CC3.4"
+   ],
+   "gdpr": [
+    "24",
+    "35"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.5.8",
+    "6.3"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "RSK-05",
+   "domain": "Risk",
+   "title": "Threat intelligence",
+   "statement": "Threat and vulnerability information from external sources is collected and used in risk assessment and vulnerability management.",
+   "frequency": "Continuous",
+   "owner": "Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Threat feed subscriptions",
+    "Advisories acted on"
+   ],
+   "soc2": [
+    "CC3.2",
+    "CC7.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.5.7"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "RSK-06",
+   "domain": "Risk",
+   "title": "Cyber insurance",
+   "statement": "Cyber liability insurance is maintained and reviewed against the risk profile.",
+   "frequency": "Annual",
+   "owner": "CFO",
+   "type": "Corrective",
+   "evidence": [
+    "Insurance policy and renewal"
+   ],
+   "soc2": [
+    "CC9.1"
+   ],
+   "gdpr": [],
+   "dcf": [
+    "DCF-157"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "COM-01",
+   "domain": "Communication",
+   "title": "Customer commitments and system description",
+   "statement": "Service commitments, system requirements and responsibilities are communicated to customers through terms of service, MSAs, SLAs and published security documentation.",
+   "frequency": "On change",
+   "owner": "Legal / Product",
+   "type": "Preventive",
+   "evidence": [
+    "Terms of service/MSA/SLA",
+    "Security documentation or trust page",
+    "System description"
+   ],
+   "soc2": [
+    "CC2.3",
+    "CC3.1"
+   ],
+   "gdpr": [],
+   "dcf": [
+    "DCF-63",
+    "DCF-64"
+   ],
+   "iso27001": [
+    "7.4"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "COM-02",
+   "domain": "Communication",
+   "title": "External reporting channel",
+   "statement": "Customers and third parties have a published channel to report security issues, vulnerabilities, incidents and complaints (e.g. security contact, responsible disclosure policy).",
+   "frequency": "Continuous",
+   "owner": "Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Published contact/disclosure policy",
+    "Reports received and handled"
+   ],
+   "soc2": [
+    "CC2.3",
+    "CC7.3",
+    "P8.1"
+   ],
+   "gdpr": [],
+   "dcf": [
+    "DCF-8"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "COM-03",
+   "domain": "Communication",
+   "title": "Internal communication and whistleblowing channels",
+   "statement": "Internal channels communicate security responsibilities and let personnel report concerns, incidents and ethics issues, including anonymously.",
+   "frequency": "Continuous",
+   "owner": "HR / Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Internal channel description",
+    "Whistleblowing policy",
+    "Announcements"
+   ],
+   "soc2": [
+    "CC1.1",
+    "CC1.5",
+    "CC2.2"
+   ],
+   "gdpr": [],
+   "dcf": [
+    "DCF-9",
+    "DCF-35"
+   ],
+   "iso27001": [
+    "A.6.8",
+    "7.4"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "COM-04",
+   "domain": "Communication",
+   "title": "Customer change notifications",
+   "statement": "Customers are notified of significant changes affecting commitments, security or system boundaries.",
+   "frequency": "Event-driven",
+   "owner": "Product",
+   "type": "Preventive",
+   "evidence": [
+    "Release notes/change notices"
+   ],
+   "soc2": [
+    "CC2.3"
+   ],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "COM-05",
+   "domain": "Communication",
+   "title": "Architecture, network and data-flow diagrams",
+   "statement": "Current architecture, network and data-flow diagrams for in-scope systems are maintained and reviewed at least annually.",
+   "frequency": "Annual",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Dated diagrams with review record"
+   ],
+   "soc2": [
+    "CC2.1"
+   ],
+   "gdpr": [
+    "30",
+    "32"
+   ],
+   "dcf": [
+    "DCF-21",
+    "DCF-22"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "AST-01",
+   "domain": "Assets & endpoints",
+   "title": "Asset inventory",
+   "statement": "Hardware, software and cloud assets in scope are inventoried with owners and kept current (automated where possible).",
+   "frequency": "Continuous; quarterly review",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "Asset inventory export",
+    "Cloud resource inventory"
+   ],
+   "soc2": [
+    "CC2.1",
+    "CC6.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-20",
+    "DCF-182"
+   ],
+   "iso27001": [
+    "A.5.9"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "AST-02",
+   "domain": "Assets & endpoints",
+   "title": "Data classification",
+   "statement": "Information is classified by sensitivity (e.g. public, internal, confidential, restricted/personal) with handling rules for each level.",
+   "frequency": "Annual review",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Data classification policy",
+    "Classified data inventory"
+   ],
+   "soc2": [
+    "CC2.1",
+    "CC6.1",
+    "C1.1",
+    "CC6.7"
+   ],
+   "gdpr": [
+    "5",
+    "9",
+    "32"
+   ],
+   "dcf": [
+    "DCF-45",
+    "DCF-1"
+   ],
+   "iso27001": [
+    "A.5.12"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "AST-03",
+   "domain": "Assets & endpoints",
+   "title": "Secure disposal of media and devices",
+   "statement": "Devices and media are sanitised or destroyed using approved methods before disposal or reuse; paper with sensitive data is shredded; disposal is recorded.",
+   "frequency": "Event-driven",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "Disposal procedure",
+    "Wipe/destruction certificates"
+   ],
+   "soc2": [
+    "CC6.5",
+    "C1.2",
+    "P4.3"
+   ],
+   "gdpr": [
+    "5",
+    "32"
+   ],
+   "dcf": [
+    "DCF-107",
+    "DCF-109",
+    "DCF-123"
+   ],
+   "iso27001": [
+    "A.7.10",
+    "A.7.14"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "AST-04",
+   "domain": "Assets & endpoints",
+   "title": "Mobile device management",
+   "statement": "Company endpoints are enrolled in MDM enforcing encryption, screen lock, OS updates and remote wipe.",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "MDM enrolment and compliance report"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.4",
+    "CC6.5",
+    "CC6.7",
+    "CC6.8"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-574"
+   ],
+   "iso27001": [
+    "A.5.10",
+    "A.7.9",
+    "A.7.10",
+    "A.8.1"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "END-01",
+   "domain": "Assets & endpoints",
+   "title": "Endpoint disk encryption",
+   "statement": "Full-disk encryption is enforced on laptops and workstations.",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "MDM encryption compliance report"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.7"
+   ],
+   "gdpr": [
+    "32",
+    "34"
+   ],
+   "dcf": [
+    "DCF-52"
+   ],
+   "iso27001": [
+    "A.8.1"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "END-02",
+   "domain": "Assets & endpoints",
+   "title": "Anti-malware / EDR",
+   "statement": "Anti-malware or EDR is deployed on endpoints and servers where applicable, updates automatically and alerts are reviewed.",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Detective",
+   "evidence": [
+    "EDR coverage report",
+    "Alert handling records"
+   ],
+   "soc2": [
+    "CC6.8",
+    "CC7.1",
+    "CC7.2"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-50",
+    "DCF-293",
+    "DCF-294"
+   ],
+   "iso27001": [
+    "A.8.7"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "END-03",
+   "domain": "Assets & endpoints",
+   "title": "Automatic security updates",
+   "statement": "Operating system and application security updates are applied automatically or within defined timelines on endpoints and servers.",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "Patch compliance report"
+   ],
+   "soc2": [
+    "CC6.7",
+    "CC6.8",
+    "CC7.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-51",
+    "DCF-152",
+    "DCF-191"
+   ],
+   "iso27001": [
+    "A.8.1"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "END-04",
+   "domain": "Assets & endpoints",
+   "title": "Screen lock",
+   "statement": "Endpoints lock automatically after a short period of inactivity.",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "MDM screen-lock setting"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.6"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-48"
+   ],
+   "iso27001": [
+    "A.7.7"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "END-05",
+   "domain": "Assets & endpoints",
+   "title": "Password manager",
+   "statement": "Personnel use an approved password manager for credentials.",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "Password manager deployment records"
+   ],
+   "soc2": [
+    "CC6.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-49"
+   ],
+   "iso27001": [
+    "A.5.17"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "AST-05",
+   "domain": "Assets & endpoints",
+   "title": "Labelling and information transfer",
+   "statement": "Information is labelled per classification where practical, and transfer of information (email, file sharing, physical) follows rules and agreements protecting it.",
+   "frequency": "Continuous",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Labelling guidance",
+    "Transfer rules",
+    "Transfer agreements"
+   ],
+   "soc2": [
+    "CC6.7",
+    "C1.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.5.13",
+    "A.5.14"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ACC-01",
+   "domain": "Access control",
+   "title": "Access control policy",
+   "statement": "An access control policy defines least privilege, need to know, provisioning, review, removal and authentication requirements.",
+   "frequency": "Annual review",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Approved access control policy"
+   ],
+   "soc2": [
+    "CC5.2",
+    "CC5.3",
+    "CC6.1",
+    "CC6.2",
+    "CC6.3"
+   ],
+   "gdpr": [
+    "25",
+    "29",
+    "32"
+   ],
+   "dcf": [
+    "DCF-10"
+   ],
+   "iso27001": [
+    "A.5.15"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ACC-02",
+   "domain": "Access control",
+   "title": "Unique user IDs",
+   "statement": "Every user has a unique identity; shared and generic accounts are prohibited or tightly controlled.",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "User listings showing unique accounts",
+    "Exception list for service accounts"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.2",
+    "CC6.3"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-71"
+   ],
+   "iso27001": [
+    "A.5.16"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ACC-03",
+   "domain": "Access control",
+   "title": "Multi-factor authentication",
+   "statement": "MFA is enforced for workforce access to the identity provider, production, cloud consoles, code repositories and remote access.",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "IdP MFA enforcement settings",
+    "MFA coverage report"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.6"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-67"
+   ],
+   "iso27001": [
+    "A.8.5"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ACC-04",
+   "domain": "Access control",
+   "title": "Authentication standards and session management",
+   "statement": "SSO, password standards, lockout after failed attempts and application session timeouts are enforced.",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "IdP password and lockout settings",
+    "Session timeout configuration"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.6"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-62",
+    "DCF-339",
+    "DCF-124",
+    "DCF-58",
+    "DCF-68"
+   ],
+   "iso27001": [
+    "A.5.17",
+    "A.8.5"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ACC-05",
+   "domain": "Access control",
+   "title": "Access provisioning with approval",
+   "statement": "Access to systems and data is requested, approved by an authorised manager or owner based on least privilege, and recorded before being granted.",
+   "frequency": "Event-driven",
+   "owner": "IT / System owners",
+   "type": "Preventive",
+   "evidence": [
+    "Access request tickets with approvals for sampled grants"
+   ],
+   "soc2": [
+    "CC5.1",
+    "CC6.2",
+    "CC6.3"
+   ],
+   "gdpr": [
+    "25",
+    "29",
+    "32"
+   ],
+   "dcf": [
+    "DCF-69"
+   ],
+   "iso27001": [
+    "A.5.16",
+    "A.5.18"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ACC-06",
+   "domain": "Access control",
+   "title": "Timely access removal",
+   "statement": "Access is removed promptly on termination or role change, reconciled against HR records.",
+   "frequency": "Event-driven",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "Termination-to-removal reconciliation"
+   ],
+   "soc2": [
+    "CC6.2",
+    "CC6.3"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-70",
+    "DCF-43"
+   ],
+   "iso27001": [
+    "A.5.16",
+    "A.5.18"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ACC-07",
+   "domain": "Access control",
+   "title": "Periodic user access reviews",
+   "statement": "System owners review user and privileged access to in-scope systems at least quarterly; inappropriate access is removed and the review is evidenced.",
+   "frequency": "Quarterly",
+   "owner": "System owners",
+   "type": "Detective",
+   "evidence": [
+    "Review records with reviewer, date, population and resulting changes"
+   ],
+   "soc2": [
+    "CC4.1",
+    "CC6.1",
+    "CC6.2",
+    "CC6.3",
+    "CC6.4"
+   ],
+   "gdpr": [
+    "25",
+    "32"
+   ],
+   "dcf": [
+    "DCF-11"
+   ],
+   "iso27001": [
+    "A.5.18"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ACC-08",
+   "domain": "Access control",
+   "title": "Privileged access management",
+   "statement": "Administrative access is limited to named individuals, uses separate or elevated accounts with MFA, is logged, and reviewed.",
+   "frequency": "Continuous; quarterly review",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Privileged user list",
+    "Admin activity logs",
+    "Review records"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.3"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.8.2"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ACC-09",
+   "domain": "Access control",
+   "title": "Role-based access and segregation of duties",
+   "statement": "Access is granted through roles reflecting job function and least privilege; incompatible duties (e.g. develop and deploy unreviewed code) are separated.",
+   "frequency": "Continuous",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Role/permission matrix",
+    "SoD design"
+   ],
+   "soc2": [
+    "CC5.1",
+    "CC6.1",
+    "CC6.3",
+    "C1.1"
+   ],
+   "gdpr": [
+    "25",
+    "29",
+    "32"
+   ],
+   "dcf": [
+    "DCF-59",
+    "DCF-329"
+   ],
+   "iso27001": [
+    "A.5.3",
+    "A.8.3"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ACC-10",
+   "domain": "Access control",
+   "title": "Secrets and service account management",
+   "statement": "Secrets are stored in a managed vault, rotated, never committed to code; service accounts have owners and minimal rights.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Vault configuration",
+    "Secret scanning results",
+    "Service account inventory"
+   ],
+   "soc2": [
+    "CC6.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-60"
+   ],
+   "iso27001": [
+    "A.5.17"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "ACC-11",
+   "domain": "Access control",
+   "title": "Restricted and logged access to production and customer data",
+   "statement": "Access to production systems and customer/personal data is restricted to authorised roles, time-bound where possible, and logged for review.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Production access list",
+    "Access logs",
+    "Break-glass records"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.3",
+    "C1.1",
+    "CC7.2"
+   ],
+   "gdpr": [
+    "28",
+    "29",
+    "32"
+   ],
+   "dcf": [
+    "DCF-2"
+   ],
+   "iso27001": [
+    "A.8.3"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "NET-01",
+   "domain": "Network & cryptography",
+   "title": "Network security controls",
+   "statement": "Firewalls/security groups enforce default-deny with documented rules; rule sets are reviewed at least annually.",
+   "frequency": "Continuous; annual review",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Security-group/firewall configuration",
+    "Rule review record"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.6"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.8.20"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "NET-02",
+   "domain": "Network & cryptography",
+   "title": "Network segmentation and environment separation",
+   "statement": "Production is segmented from development/test and corporate networks.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Network diagram",
+    "VPC/account separation evidence"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.6",
+    "CC8.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.8.22",
+    "A.8.31"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "NET-03",
+   "domain": "Network & cryptography",
+   "title": "Secure remote access",
+   "statement": "Remote administrative access uses an approved VPN/zero-trust solution with MFA.",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "Remote access configuration"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.6"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.8.21"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "NET-04",
+   "domain": "Network & cryptography",
+   "title": "WAF and DDoS protection",
+   "statement": "Internet-facing applications are protected by a web application firewall and DDoS protection with monitored alerts.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "WAF configuration and alert logs"
+   ],
+   "soc2": [
+    "CC6.6",
+    "CC7.2"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-88"
+   ],
+   "iso27001": [
+    "A.8.21"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "NET-05",
+   "domain": "Network & cryptography",
+   "title": "Intrusion and threat detection",
+   "statement": "Intrusion detection/prevention or cloud threat detection monitors infrastructure and alerts on suspicious activity.",
+   "frequency": "Continuous",
+   "owner": "Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Threat detection configuration",
+    "Alert population and triage"
+   ],
+   "soc2": [
+    "CC6.8",
+    "CC7.1",
+    "CC7.2"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-87",
+    "DCF-91"
+   ],
+   "iso27001": [
+    "A.8.16"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CRY-01",
+   "domain": "Network & cryptography",
+   "title": "Encryption at rest",
+   "statement": "Databases, storage and backups containing customer or personal data are encrypted at rest with strong algorithms.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Storage/database encryption settings"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.6",
+    "C1.1"
+   ],
+   "gdpr": [
+    "32",
+    "34"
+   ],
+   "dcf": [
+    "DCF-54"
+   ],
+   "iso27001": [
+    "A.8.24"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CRY-02",
+   "domain": "Network & cryptography",
+   "title": "Encryption in transit",
+   "statement": "Data in transit over public networks uses TLS 1.2 or higher; weak protocols and ciphers are disabled.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "TLS configuration/scan results"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC6.6",
+    "CC6.7",
+    "C1.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-55",
+    "DCF-3"
+   ],
+   "iso27001": [
+    "A.5.14",
+    "A.8.24"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CRY-03",
+   "domain": "Network & cryptography",
+   "title": "Cryptographic key management",
+   "statement": "Encryption keys are generated, stored, rotated and access-restricted in a managed key service per an encryption policy.",
+   "frequency": "Continuous; annual review",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Encryption policy",
+    "KMS configuration and access policy"
+   ],
+   "soc2": [
+    "CC6.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-181",
+    "DCF-93"
+   ],
+   "iso27001": [
+    "A.8.24"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CFG-01",
+   "domain": "Operations & monitoring",
+   "title": "Hardening and configuration baselines",
+   "statement": "Systems are configured to documented hardening standards (e.g. CIS) and monitored for drift.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Hardening standards",
+    "Configuration monitoring results"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC7.1",
+    "CC8.1"
+   ],
+   "gdpr": [
+    "25",
+    "32"
+   ],
+   "dcf": [
+    "DCF-12",
+    "DCF-151"
+   ],
+   "iso27001": [
+    "A.8.9"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "VUL-01",
+   "domain": "Operations & monitoring",
+   "title": "Vulnerability scanning",
+   "statement": "Infrastructure, containers and applications are scanned for vulnerabilities at least monthly or continuously; results are triaged.",
+   "frequency": "Continuous / monthly",
+   "owner": "Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Scan reports with dates and scope"
+   ],
+   "soc2": [
+    "CC3.2",
+    "CC4.1",
+    "CC5.2",
+    "CC7.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-18"
+   ],
+   "iso27001": [
+    "A.8.8"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "VUL-02",
+   "domain": "Operations & monitoring",
+   "title": "Penetration testing",
+   "statement": "An independent penetration test of the production environment is performed at least annually; results are reviewed by management and findings tracked to resolution.",
+   "frequency": "Annual",
+   "owner": "Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Pen test report",
+    "Remediation tickets and retest"
+   ],
+   "soc2": [
+    "CC3.2",
+    "CC4.1",
+    "CC4.2",
+    "CC5.2",
+    "CC7.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-19"
+   ],
+   "iso27001": [
+    "A.5.35"
+   ],
+   "ai_act": [
+    "15"
+   ]
+  },
+  {
+   "id": "VUL-03",
+   "domain": "Operations & monitoring",
+   "title": "Vulnerability remediation SLAs",
+   "statement": "Vulnerabilities are remediated within severity-based timelines or have approved exceptions.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Corrective",
+   "evidence": [
+    "Remediation SLA policy",
+    "Ageing report",
+    "Exception approvals"
+   ],
+   "soc2": [
+    "CC4.2",
+    "CC7.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.8.8"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "VUL-04",
+   "domain": "Operations & monitoring",
+   "title": "Code and dependency scanning",
+   "statement": "Static analysis, dependency and secret scanning run in CI on code changes.",
+   "frequency": "Per change",
+   "owner": "Engineering Lead",
+   "type": "Detective",
+   "evidence": [
+    "CI scan configuration and results"
+   ],
+   "soc2": [
+    "CC7.1",
+    "CC8.1"
+   ],
+   "gdpr": [
+    "25",
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.8.28",
+    "A.8.29"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "LOG-01",
+   "domain": "Operations & monitoring",
+   "title": "Logging and monitoring policy",
+   "statement": "A policy defines what is logged, retention, protection and review responsibilities.",
+   "frequency": "Annual review",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Approved logging and monitoring policy"
+   ],
+   "soc2": [
+    "CC7.2"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-741"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "LOG-02",
+   "domain": "Operations & monitoring",
+   "title": "Centralised security logging",
+   "statement": "Security-relevant events from infrastructure, applications and identity systems are collected centrally, protected from tampering and retained per policy.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Detective",
+   "evidence": [
+    "Log sources list",
+    "Retention configuration",
+    "Access restrictions on logs"
+   ],
+   "soc2": [
+    "CC7.2"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-79",
+    "DCF-80",
+    "DCF-177"
+   ],
+   "iso27001": [
+    "A.8.15"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "LOG-03",
+   "domain": "Operations & monitoring",
+   "title": "Alerting and event triage",
+   "statement": "Alerts on security-relevant events are routed to responsible staff, triaged and escalated per defined criteria.",
+   "frequency": "Continuous",
+   "owner": "Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Alert rules",
+    "Alert population with triage outcomes"
+   ],
+   "soc2": [
+    "CC7.2",
+    "CC7.3"
+   ],
+   "gdpr": [
+    "32",
+    "33"
+   ],
+   "dcf": [
+    "DCF-189"
+   ],
+   "iso27001": [
+    "A.5.25",
+    "A.8.16"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "OPS-01",
+   "domain": "Operations & monitoring",
+   "title": "Documented operating procedures",
+   "statement": "Operating procedures for information processing facilities are documented and available to those who need them.",
+   "frequency": "Annual review",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Runbooks",
+    "Review dates"
+   ],
+   "soc2": [
+    "CC5.3",
+    "CC7.4"
+   ],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [
+    "A.5.37",
+    "8.1"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "OPS-02",
+   "domain": "Operations & monitoring",
+   "title": "Clock synchronisation",
+   "statement": "System clocks are synchronised to approved time sources so logs can be correlated.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "NTP configuration"
+   ],
+   "soc2": [
+    "CC7.2"
+   ],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [
+    "A.8.17"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "OPS-03",
+   "domain": "Operations & monitoring",
+   "title": "Software installation and privileged utilities",
+   "statement": "Installation of software on operational systems and use of privileged utility programs are restricted and controlled.",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "Install restrictions",
+    "Utility access list"
+   ],
+   "soc2": [
+    "CC6.8",
+    "CC6.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.8.18",
+    "A.8.19"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "OPS-04",
+   "domain": "Operations & monitoring",
+   "title": "Web filtering",
+   "statement": "Access to malicious or prohibited websites is filtered to reduce exposure.",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "Web filter configuration"
+   ],
+   "soc2": [
+    "CC6.8"
+   ],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [
+    "A.8.23"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "OPS-05",
+   "domain": "Operations & monitoring",
+   "title": "Protection during audit testing",
+   "statement": "Audit tests and assurance activities on operational systems are planned and agreed to minimise disruption and data exposure.",
+   "frequency": "Event-driven",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Test plans with approvals"
+   ],
+   "soc2": [
+    "CC4.1"
+   ],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [
+    "A.8.34"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "INC-01",
+   "domain": "Incident response",
+   "title": "Incident response plan and team",
+   "statement": "An incident response plan defines roles (incident response team), severity, escalation, containment, communication, evidence handling and regulatory notification steps; reviewed annually.",
+   "frequency": "Annual review",
+   "owner": "Security Officer",
+   "type": "Corrective",
+   "evidence": [
+    "Approved IR plan",
+    "IR team roster"
+   ],
+   "soc2": [
+    "CC7.3",
+    "CC7.4",
+    "CC7.5",
+    "CC9.1"
+   ],
+   "gdpr": [
+    "33",
+    "34"
+   ],
+   "dcf": [
+    "DCF-29",
+    "DCF-159",
+    "DCF-518"
+   ],
+   "iso27001": [
+    "A.5.24",
+    "A.5.26"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "INC-02",
+   "domain": "Incident response",
+   "title": "Security event tracking",
+   "statement": "Security events and incidents are recorded in a tracking system with classification, timeline, actions and closure.",
+   "frequency": "Event-driven",
+   "owner": "Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Incident tickets with timelines"
+   ],
+   "soc2": [
+    "CC7.3",
+    "CC7.4",
+    "CC7.5"
+   ],
+   "gdpr": [
+    "33"
+   ],
+   "dcf": [
+    "DCF-28",
+    "DCF-131"
+   ],
+   "iso27001": [
+    "A.5.25",
+    "A.5.26",
+    "A.5.28",
+    "A.6.8"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "INC-03",
+   "domain": "Incident response",
+   "title": "Incident response testing",
+   "statement": "The incident response plan is tested at least annually (e.g. tabletop) and updated from results.",
+   "frequency": "Annual",
+   "owner": "Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Tabletop report",
+    "Plan updates"
+   ],
+   "soc2": [
+    "CC7.3",
+    "CC7.4",
+    "CC7.5"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-154"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "INC-04",
+   "domain": "Incident response",
+   "title": "Post-incident review",
+   "statement": "Significant incidents get a documented post-incident review with root cause, lessons learned and corrective actions tracked to closure.",
+   "frequency": "Event-driven",
+   "owner": "Security Officer",
+   "type": "Corrective",
+   "evidence": [
+    "Post-incident reports",
+    "Corrective action tickets"
+   ],
+   "soc2": [
+    "CC7.3",
+    "CC7.4",
+    "CC7.5",
+    "CC4.2"
+   ],
+   "gdpr": [
+    "33"
+   ],
+   "dcf": [
+    "DCF-30"
+   ],
+   "iso27001": [
+    "A.5.27"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "INC-05",
+   "domain": "Incident response",
+   "title": "Personal data breach assessment and authority notification",
+   "statement": "Suspected personal data breaches are assessed for risk without delay; where required the competent supervisory authority is notified within 72 hours of awareness, with reasons for any delay.",
+   "frequency": "Event-driven",
+   "owner": "Privacy Lead / DPO",
+   "type": "Corrective",
+   "evidence": [
+    "Breach assessment records",
+    "Authority notifications with timestamps"
+   ],
+   "soc2": [
+    "CC7.3",
+    "CC7.4",
+    "P6.6"
+   ],
+   "gdpr": [
+    "33"
+   ],
+   "dcf": [
+    "DCF-130"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "INC-06",
+   "domain": "Incident response",
+   "title": "Notification of individuals and customers",
+   "statement": "Affected individuals are informed without undue delay where a breach is likely to result in high risk; as processor, the organization notifies controllers without undue delay; customer contractual notice duties are met.",
+   "frequency": "Event-driven",
+   "owner": "Privacy Lead / DPO",
+   "type": "Corrective",
+   "evidence": [
+    "Notification decision log",
+    "Notices sent with dates"
+   ],
+   "soc2": [
+    "CC2.3",
+    "CC7.3",
+    "CC7.4",
+    "CC7.5",
+    "P6.6"
+   ],
+   "gdpr": [
+    "33",
+    "34"
+   ],
+   "dcf": [
+    "DCF-135",
+    "DCF-193"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "INC-07",
+   "domain": "Incident response",
+   "title": "Breach register",
+   "statement": "All personal data breaches, including those not notified, are documented with facts, effects and remedial action.",
+   "frequency": "Event-driven",
+   "owner": "Privacy Lead / DPO",
+   "type": "Detective",
+   "evidence": [
+    "Breach register"
+   ],
+   "soc2": [
+    "CC7.3",
+    "P6.3"
+   ],
+   "gdpr": [
+    "33"
+   ],
+   "dcf": [
+    "DCF-130"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "INC-08",
+   "domain": "Incident response",
+   "title": "Third-party breach reporting instructions",
+   "statement": "Vendors and third parties are told how and how fast to report security incidents and breaches affecting the organization's data.",
+   "frequency": "At onboarding; contract",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Contract clauses or vendor communications"
+   ],
+   "soc2": [
+    "CC2.3",
+    "CC9.2",
+    "P6.5"
+   ],
+   "gdpr": [
+    "28",
+    "33"
+   ],
+   "dcf": [
+    "DCF-134"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "CHG-01",
+   "domain": "Change & SDLC",
+   "title": "SDLC and change management policy",
+   "statement": "A secure SDLC/change management policy defines change types, review, testing, approval, emergency changes and security/privacy considerations.",
+   "frequency": "Annual review",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Approved SDLC/change policy"
+   ],
+   "soc2": [
+    "CC5.2",
+    "CC5.3",
+    "CC8.1"
+   ],
+   "gdpr": [
+    "25",
+    "32"
+   ],
+   "dcf": [
+    "DCF-31"
+   ],
+   "iso27001": [
+    "A.8.25"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CHG-02",
+   "domain": "Change & SDLC",
+   "title": "Version control",
+   "statement": "All application code and infrastructure-as-code is maintained in version control with history.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Repository settings",
+    "Commit history"
+   ],
+   "soc2": [
+    "CC8.1"
+   ],
+   "gdpr": [],
+   "dcf": [
+    "DCF-4"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "CHG-03",
+   "domain": "Change & SDLC",
+   "title": "Peer review and approval before merge",
+   "statement": "Changes to production code require review and approval by someone other than the author, enforced by branch protection.",
+   "frequency": "Per change",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Branch protection settings",
+    "PR approvals for sampled changes"
+   ],
+   "soc2": [
+    "CC8.1",
+    "CC5.1"
+   ],
+   "gdpr": [
+    "25"
+   ],
+   "dcf": [
+    "DCF-5",
+    "DCF-6"
+   ],
+   "iso27001": [
+    "A.8.32"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CHG-04",
+   "domain": "Change & SDLC",
+   "title": "Automated testing before deployment",
+   "statement": "Automated tests and security checks run in CI and must pass before deployment.",
+   "frequency": "Per change",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "CI pipeline configuration",
+    "Test results for sampled changes"
+   ],
+   "soc2": [
+    "CC8.1",
+    "PI1.3"
+   ],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [
+    "A.8.29"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CHG-05",
+   "domain": "Change & SDLC",
+   "title": "Restricted deployment to production",
+   "statement": "Only authorised pipelines or personnel can deploy to production; direct changes to production are prohibited or logged and reviewed.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Deployment permissions",
+    "Deployment logs"
+   ],
+   "soc2": [
+    "CC5.1",
+    "CC6.1",
+    "CC8.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-6"
+   ],
+   "iso27001": [
+    "A.8.32"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CHG-06",
+   "domain": "Change & SDLC",
+   "title": "Emergency change process",
+   "statement": "Emergency changes follow an expedited path with retrospective review and approval.",
+   "frequency": "Event-driven",
+   "owner": "Engineering Lead",
+   "type": "Corrective",
+   "evidence": [
+    "Emergency change records with retrospective approval"
+   ],
+   "soc2": [
+    "CC8.1"
+   ],
+   "gdpr": [],
+   "dcf": [
+    "DCF-76"
+   ],
+   "iso27001": [
+    "A.8.32"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CHG-07",
+   "domain": "Change & SDLC",
+   "title": "Separate environments and test data",
+   "statement": "Development, test and production are separated; production personal or customer data is not used in non-production unless anonymised or approved with equivalent controls.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Environment separation evidence",
+    "Test data procedure"
+   ],
+   "soc2": [
+    "CC8.1",
+    "C1.1"
+   ],
+   "gdpr": [
+    "5",
+    "25",
+    "32"
+   ],
+   "dcf": [
+    "DCF-104"
+   ],
+   "iso27001": [
+    "A.8.31",
+    "A.8.33"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CHG-08",
+   "domain": "Change & SDLC",
+   "title": "Secure development training and standards",
+   "statement": "Developers follow secure coding standards and receive secure development training.",
+   "frequency": "Annual",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Secure coding standard",
+    "Training records"
+   ],
+   "soc2": [
+    "CC1.4",
+    "CC8.1"
+   ],
+   "gdpr": [
+    "25",
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.8.28"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CHG-09",
+   "domain": "Change & SDLC",
+   "title": "Source code access restriction",
+   "statement": "Read and write access to source code, development tools and libraries is restricted and reviewed.",
+   "frequency": "Quarterly review",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Repository permissions",
+    "Access reviews"
+   ],
+   "soc2": [
+    "CC6.1",
+    "CC8.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.8.4"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CHG-10",
+   "domain": "Change & SDLC",
+   "title": "Security requirements and secure architecture",
+   "statement": "Security requirements are defined for new applications and major changes; secure architecture and engineering principles are documented and applied.",
+   "frequency": "Per significant change",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Security requirements in specs",
+    "Architecture principles",
+    "Design reviews"
+   ],
+   "soc2": [
+    "CC8.1",
+    "CC5.2"
+   ],
+   "gdpr": [
+    "25",
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.5.8",
+    "A.8.26",
+    "A.8.27"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CHG-11",
+   "domain": "Change & SDLC",
+   "title": "Outsourced development oversight",
+   "statement": "Outsourced development is governed by contract requirements, security reviews and acceptance testing.",
+   "frequency": "Per engagement",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Contract security terms",
+    "Code review/acceptance records"
+   ],
+   "soc2": [
+    "CC8.1",
+    "CC9.2"
+   ],
+   "gdpr": [
+    "28"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.8.30"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "BCP-01",
+   "domain": "Continuity & availability",
+   "title": "Business continuity and disaster recovery plan",
+   "statement": "A BC/DR plan defines critical services, RTO/RPO, roles, recovery procedures and communication; reviewed annually.",
+   "frequency": "Annual review",
+   "owner": "Operations Lead",
+   "type": "Corrective",
+   "evidence": [
+    "Approved BC/DR plan"
+   ],
+   "soc2": [
+    "A1.2",
+    "A1.3",
+    "CC5.3",
+    "CC9.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-25",
+    "DCF-166",
+    "DCF-167"
+   ],
+   "iso27001": [
+    "A.5.29",
+    "A.5.30"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "BCP-02",
+   "domain": "Continuity & availability",
+   "title": "BC/DR testing",
+   "statement": "BC/DR plans are tested at least annually; results and improvements are documented.",
+   "frequency": "Annual",
+   "owner": "Operations Lead",
+   "type": "Detective",
+   "evidence": [
+    "Test report with outcomes vs RTO/RPO"
+   ],
+   "soc2": [
+    "A1.2",
+    "A1.3",
+    "CC5.3",
+    "CC9.1",
+    "CC7.5"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-26"
+   ],
+   "iso27001": [
+    "A.5.30"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "BCP-03",
+   "domain": "Continuity & availability",
+   "title": "Backups",
+   "statement": "Production data is backed up automatically on a defined schedule, encrypted, and stored in a separate location or region.",
+   "frequency": "Daily / continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Backup configuration",
+    "Backup job population"
+   ],
+   "soc2": [
+    "A1.2",
+    "CC9.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-77",
+    "DCF-98",
+    "DCF-169"
+   ],
+   "iso27001": [
+    "A.8.13"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "BCP-04",
+   "domain": "Continuity & availability",
+   "title": "Backup monitoring",
+   "statement": "Backup failures alert responsible staff and are followed up.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Detective",
+   "evidence": [
+    "Backup alerts and follow-up tickets"
+   ],
+   "soc2": [
+    "A1.2"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-99"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "BCP-05",
+   "domain": "Continuity & availability",
+   "title": "Backup restore testing",
+   "statement": "Restores from backup are tested at least annually to confirm integrity and completeness.",
+   "frequency": "Annual or more frequent",
+   "owner": "Engineering Lead",
+   "type": "Detective",
+   "evidence": [
+    "Restore test records"
+   ],
+   "soc2": [
+    "A1.3"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-100"
+   ],
+   "iso27001": [
+    "A.8.13"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "BCP-06",
+   "domain": "Continuity & availability",
+   "title": "Capacity and performance monitoring",
+   "statement": "Capacity and performance of system components are monitored against thresholds, with forecasting and alerting.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Detective",
+   "evidence": [
+    "Monitoring dashboards and alerts",
+    "Capacity review"
+   ],
+   "soc2": [
+    "A1.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-81",
+    "DCF-82"
+   ],
+   "iso27001": [
+    "A.8.6"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "BCP-07",
+   "domain": "Continuity & availability",
+   "title": "Redundancy and load balancing",
+   "statement": "Production uses redundant components across availability zones with load balancing/autoscaling.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Architecture configuration"
+   ],
+   "soc2": [
+    "A1.1",
+    "A1.2"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-96"
+   ],
+   "iso27001": [
+    "A.8.14"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "PHY-01",
+   "domain": "Physical",
+   "title": "Office physical access",
+   "statement": "Office access is restricted by badges or keys, visitors are logged and escorted, and physical access is reviewed periodically.",
+   "frequency": "Continuous; annual review",
+   "owner": "Office Manager",
+   "type": "Preventive",
+   "evidence": [
+    "Badge access lists and reviews",
+    "Visitor logs"
+   ],
+   "soc2": [
+    "CC6.4"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.7.1",
+    "A.7.2",
+    "A.7.3",
+    "A.7.4",
+    "A.7.6"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "PHY-02",
+   "domain": "Physical",
+   "title": "Data center controls via subservice provider",
+   "statement": "Data center physical and environmental controls are provided by the cloud provider (carve-out); its SOC report is reviewed annually and complementary controls are operated.",
+   "frequency": "Annual",
+   "owner": "Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Cloud provider SOC 2 report and review notes"
+   ],
+   "soc2": [
+    "CC6.4",
+    "A1.2",
+    "CC9.2"
+   ],
+   "gdpr": [
+    "28",
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.5.23",
+    "A.7.1",
+    "A.7.4",
+    "A.7.5",
+    "A.7.11",
+    "A.7.12"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "PHY-03",
+   "domain": "Physical",
+   "title": "Clear desk and clear screen",
+   "statement": "Clear desk and clear screen rules protect information in workspaces and on screens.",
+   "frequency": "Continuous",
+   "owner": "Office Manager",
+   "type": "Preventive",
+   "evidence": [
+    "Clear desk policy",
+    "Spot-check records"
+   ],
+   "soc2": [
+    "CC6.4"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.7.7"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "PHY-04",
+   "domain": "Physical",
+   "title": "Equipment and facility protection",
+   "statement": "Office equipment and facilities are protected from environmental threats, power and utility failures, cabling damage and unmaintained equipment; assets off-premises are protected.",
+   "frequency": "Continuous; annual review",
+   "owner": "Office Manager",
+   "type": "Preventive",
+   "evidence": [
+    "Facility controls",
+    "Maintenance records",
+    "Off-premises asset rules"
+   ],
+   "soc2": [
+    "CC6.4",
+    "A1.2"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.7.5",
+    "A.7.8",
+    "A.7.9",
+    "A.7.11",
+    "A.7.12",
+    "A.7.13"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "VND-01",
+   "domain": "Vendors",
+   "title": "Vendor management policy and inventory",
+   "statement": "A vendor management policy defines tiering, due diligence and review; vendors are inventoried with data access and risk tier.",
+   "frequency": "Annual review",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Vendor policy",
+    "Vendor inventory with tiers"
+   ],
+   "soc2": [
+    "CC9.2"
+   ],
+   "gdpr": [
+    "28"
+   ],
+   "dcf": [
+    "DCF-168"
+   ],
+   "iso27001": [
+    "A.5.19"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "VND-02",
+   "domain": "Vendors",
+   "title": "Vendor due diligence",
+   "statement": "Security and privacy due diligence is performed before onboarding vendors that access data or systems.",
+   "frequency": "At onboarding",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Due diligence records (questionnaires, reports, approvals)"
+   ],
+   "soc2": [
+    "CC3.2",
+    "CC9.2"
+   ],
+   "gdpr": [
+    "28"
+   ],
+   "dcf": [
+    "DCF-507"
+   ],
+   "iso27001": [
+    "A.5.19",
+    "A.5.21"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "VND-03",
+   "domain": "Vendors",
+   "title": "Annual vendor compliance review",
+   "statement": "Critical vendors' SOC 2/ISO reports or equivalent are reviewed at least annually, including exceptions and complementary user-entity controls.",
+   "frequency": "Annual",
+   "owner": "Security Officer",
+   "type": "Detective",
+   "evidence": [
+    "Vendor report reviews",
+    "CUEC mapping"
+   ],
+   "soc2": [
+    "CC2.3",
+    "CC4.1",
+    "CC6.4",
+    "CC9.2"
+   ],
+   "gdpr": [
+    "28"
+   ],
+   "dcf": [
+    "DCF-57"
+   ],
+   "iso27001": [
+    "A.5.21",
+    "A.5.22",
+    "A.5.23"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "VND-04",
+   "domain": "Vendors",
+   "title": "Vendor agreements",
+   "statement": "Vendor contracts include security, confidentiality, breach notification, audit and data return/deletion terms appropriate to risk.",
+   "frequency": "At contract",
+   "owner": "Legal",
+   "type": "Preventive",
+   "evidence": [
+    "Executed vendor agreements"
+   ],
+   "soc2": [
+    "CC2.3",
+    "CC3.2",
+    "CC9.2",
+    "P6.4",
+    "P6.5",
+    "CC3.4",
+    "CC6.4"
+   ],
+   "gdpr": [
+    "28"
+   ],
+   "dcf": [
+    "DCF-56"
+   ],
+   "iso27001": [
+    "A.5.20"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "VND-05",
+   "domain": "Vendors",
+   "title": "Data processing agreements",
+   "statement": "Processors and sub-processors sign DPAs containing Art. 28(3) terms before processing personal data.",
+   "frequency": "At contract",
+   "owner": "Legal / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Executed DPAs"
+   ],
+   "soc2": [
+    "CC9.2",
+    "P6.4"
+   ],
+   "gdpr": [
+    "28",
+    "29"
+   ],
+   "dcf": [
+    "DCF-537",
+    "DCF-129",
+    "DCF-127"
+   ],
+   "iso27001": [
+    "A.5.20"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "VND-06",
+   "domain": "Vendors",
+   "title": "Sub-processor register and change notice",
+   "statement": "A sub-processor list is maintained and published to customers; changes are notified in advance with a chance to object.",
+   "frequency": "Event-driven",
+   "owner": "Legal / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Published sub-processor list",
+    "Change notifications"
+   ],
+   "soc2": [
+    "CC2.3",
+    "CC9.2",
+    "P6.1"
+   ],
+   "gdpr": [
+    "28"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.5.22"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "VND-07",
+   "domain": "Vendors",
+   "title": "Vendor offboarding",
+   "statement": "On vendor termination, access is revoked and organization data is returned or deleted with confirmation.",
+   "frequency": "Event-driven",
+   "owner": "Security Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Offboarding records",
+    "Deletion confirmations"
+   ],
+   "soc2": [
+    "CC9.2",
+    "C1.2"
+   ],
+   "gdpr": [
+    "28"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "HIP-03",
+   "domain": "Vendors",
+   "title": "Business associate agreements",
+   "statement": "Business associate agreements with required terms are executed before PHI is shared with any business associate or subcontractor, and tracked in the vendor inventory.",
+   "frequency": "At contract",
+   "owner": "Legal / Privacy Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Executed BAAs",
+    "Vendor inventory PHI flag"
+   ],
+   "soc2": [
+    "CC9.2",
+    "P6.4",
+    "P6.5"
+   ],
+   "gdpr": [],
+   "dcf": [
+    "DCF-195",
+    "DCF-132"
+   ],
+   "iso27001": [
+    "A.5.20"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CNF-01",
+   "domain": "Confidentiality",
+   "title": "Customer data segregation",
+   "statement": "Customer data is logically segregated (tenant isolation) so customers and staff can access only authorised data.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Tenant isolation design and tests"
+   ],
+   "soc2": [
+    "C1.1",
+    "CC6.1",
+    "CC6.7"
+   ],
+   "gdpr": [
+    "25",
+    "32"
+   ],
+   "dcf": [
+    "DCF-61"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "CNF-02",
+   "domain": "Confidentiality",
+   "title": "Confidentiality agreements",
+   "statement": "NDAs or confidentiality clauses are in place with customers, partners and vendors receiving confidential information.",
+   "frequency": "At contract",
+   "owner": "Legal",
+   "type": "Preventive",
+   "evidence": [
+    "Executed NDAs/contract clauses"
+   ],
+   "soc2": [
+    "C1.1",
+    "CC2.3"
+   ],
+   "gdpr": [
+    "28"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.6.6"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CNF-03",
+   "domain": "Confidentiality",
+   "title": "Retention schedule and enforced deletion",
+   "statement": "A retention schedule defines retention per data category; deletion is automated or performed and recorded when periods expire.",
+   "frequency": "Continuous; annual review",
+   "owner": "Privacy Lead / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Retention schedule",
+    "Deletion job logs"
+   ],
+   "soc2": [
+    "C1.2",
+    "P4.2",
+    "P4.3"
+   ],
+   "gdpr": [
+    "5",
+    "17",
+    "25"
+   ],
+   "dcf": [
+    "DCF-197",
+    "DCF-101"
+   ],
+   "iso27001": [
+    "A.5.33",
+    "A.8.10"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CNF-04",
+   "domain": "Confidentiality",
+   "title": "Customer data deletion on termination",
+   "statement": "Customer data is deleted or returned within the committed period after contract end, with confirmation.",
+   "frequency": "Event-driven",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Deletion requests and confirmations"
+   ],
+   "soc2": [
+    "C1.2",
+    "P4.3"
+   ],
+   "gdpr": [
+    "17",
+    "28"
+   ],
+   "dcf": [
+    "DCF-103"
+   ],
+   "iso27001": [
+    "A.8.10"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "CNF-05",
+   "domain": "Confidentiality",
+   "title": "Data loss prevention",
+   "statement": "Controls restrict exfiltration of confidential data (e.g. DLP rules, removable media restrictions, sharing controls).",
+   "frequency": "Continuous",
+   "owner": "IT",
+   "type": "Preventive",
+   "evidence": [
+    "DLP/sharing configuration",
+    "Alerts"
+   ],
+   "soc2": [
+    "C1.1",
+    "CC6.7"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-150"
+   ],
+   "iso27001": [
+    "A.8.12"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "PIN-01",
+   "domain": "Processing integrity",
+   "title": "Processing specifications",
+   "statement": "Product, data and processing specifications are documented and communicated to users.",
+   "frequency": "On change",
+   "owner": "Product",
+   "type": "Preventive",
+   "evidence": [
+    "Specifications/API docs"
+   ],
+   "soc2": [
+    "PI1.1"
+   ],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PIN-02",
+   "domain": "Processing integrity",
+   "title": "Input validation",
+   "statement": "Inputs are validated for completeness and accuracy; rejected inputs are logged and resolved.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Validation rules",
+    "Rejection logs"
+   ],
+   "soc2": [
+    "PI1.2"
+   ],
+   "gdpr": [
+    "5"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PIN-03",
+   "domain": "Processing integrity",
+   "title": "Processing monitoring and error handling",
+   "statement": "Processing jobs are monitored; errors are detected, corrected and reconciled.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Detective",
+   "evidence": [
+    "Job monitoring",
+    "Error queue handling",
+    "Reconciliations"
+   ],
+   "soc2": [
+    "PI1.3"
+   ],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PIN-04",
+   "domain": "Processing integrity",
+   "title": "Output controls",
+   "statement": "Outputs are reviewed for completeness and accuracy and delivered only to intended recipients.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Detective",
+   "evidence": [
+    "Output reconciliation",
+    "Delivery logs"
+   ],
+   "soc2": [
+    "PI1.4"
+   ],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PIN-05",
+   "domain": "Processing integrity",
+   "title": "Storage integrity",
+   "statement": "Stored inputs, in-process items and outputs are protected from corruption and loss (checksums, versioning, immutability).",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Integrity/versioning configuration"
+   ],
+   "soc2": [
+    "PI1.5"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-01",
+   "domain": "Privacy",
+   "title": "Records of processing activities (RoPA)",
+   "statement": "A RoPA is maintained for controller and processor activities with Art. 30 content, linked to systems and vendors, and reviewed at least annually.",
+   "frequency": "Annual; on change",
+   "owner": "Privacy Lead / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "RoPA (controller and processor)",
+    "Review record"
+   ],
+   "soc2": [
+    "CC2.1",
+    "P3.1"
+   ],
+   "gdpr": [
+    "6",
+    "9",
+    "10",
+    "30"
+   ],
+   "dcf": [
+    "DCF-536"
+   ],
+   "iso27001": [
+    "A.5.34"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-02",
+   "domain": "Privacy",
+   "title": "Lawful basis register",
+   "statement": "Each processing purpose has a documented lawful basis; legitimate-interest assessments, special-category conditions and criminal-data authorisations are recorded.",
+   "frequency": "Annual; on change",
+   "owner": "Privacy Lead / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Lawful-basis register",
+    "LIAs",
+    "Art. 9/10 condition records"
+   ],
+   "soc2": [
+    "P3.1"
+   ],
+   "gdpr": [
+    "5",
+    "6",
+    "9",
+    "10"
+   ],
+   "dcf": [
+    "DCF-536"
+   ],
+   "iso27001": [
+    "A.5.34"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-03",
+   "domain": "Privacy",
+   "title": "Privacy notices",
+   "statement": "Privacy notices with Art. 13/14 content (including rights, complaint right, transfers, retention, ADM) are provided at collection, versioned and reviewed annually.",
+   "frequency": "Annual; on change",
+   "owner": "Privacy Lead / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Published notices with version history",
+    "Collection-point evidence"
+   ],
+   "soc2": [
+    "CC2.3",
+    "P1.1"
+   ],
+   "gdpr": [
+    "5",
+    "12",
+    "13",
+    "14",
+    "21",
+    "26",
+    "7",
+    "11",
+    "24"
+   ],
+   "dcf": [
+    "DCF-65",
+    "DCF-115",
+    "DCF-534",
+    "DCF-551",
+    "DCF-114",
+    "DCF-554"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-04",
+   "domain": "Privacy",
+   "title": "Consent management",
+   "statement": "Where consent is the basis, it is specific, informed, recorded with version and timestamp, as easy to withdraw as to give; children's consent rules are applied for online services.",
+   "frequency": "Continuous",
+   "owner": "Product / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Consent records",
+    "Withdrawal mechanism",
+    "Age-gating design where relevant"
+   ],
+   "soc2": [
+    "P2.1",
+    "P3.2"
+   ],
+   "gdpr": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "dcf": [
+    "DCF-529",
+    "DCF-530"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-05",
+   "domain": "Privacy",
+   "title": "Cookie and tracker consent",
+   "statement": "Non-essential cookies and trackers load only after valid consent; preferences are recorded and changeable.",
+   "frequency": "Continuous",
+   "owner": "Product / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Consent banner configuration",
+    "Tag firing tests"
+   ],
+   "soc2": [
+    "P2.1"
+   ],
+   "gdpr": [
+    "7"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-06",
+   "domain": "Privacy",
+   "title": "Data subject request procedure",
+   "statement": "Rights requests are received through defined channels, identity is verified proportionately, logged, and answered within one month (extended up to two further months with notice), free of charge unless manifestly unfounded or excessive.",
+   "frequency": "Event-driven",
+   "owner": "Privacy Lead / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "DSAR procedure",
+    "Request log with received/response dates",
+    "Verification records"
+   ],
+   "soc2": [
+    "P5.1",
+    "P5.2",
+    "P8.1"
+   ],
+   "gdpr": [
+    "11",
+    "12",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22"
+   ],
+   "dcf": [
+    "DCF-540",
+    "DCF-541",
+    "DCF-550",
+    "DCF-549"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-07",
+   "domain": "Privacy",
+   "title": "Access and portability fulfilment",
+   "statement": "Access responses include a copy of the data and Art. 15 information; portable data is provided in a structured, machine-readable format.",
+   "frequency": "Event-driven",
+   "owner": "Privacy Lead / DPO",
+   "type": "Corrective",
+   "evidence": [
+    "Sample access/portability responses"
+   ],
+   "soc2": [
+    "P5.1",
+    "P6.7"
+   ],
+   "gdpr": [
+    "15",
+    "20"
+   ],
+   "dcf": [
+    "DCF-540",
+    "DCF-125"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-08",
+   "domain": "Privacy",
+   "title": "Rectification, erasure and restriction handling",
+   "statement": "Rectification, erasure and restriction requests are executed across systems (with defined handling of backups) and communicated to recipients.",
+   "frequency": "Event-driven",
+   "owner": "Privacy Lead / DPO",
+   "type": "Corrective",
+   "evidence": [
+    "Request records",
+    "Deletion/correction evidence",
+    "Recipient notifications"
+   ],
+   "soc2": [
+    "P4.3",
+    "P5.2"
+   ],
+   "gdpr": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ],
+   "dcf": [
+    "DCF-531",
+    "DCF-541"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-09",
+   "domain": "Privacy",
+   "title": "Objection, marketing opt-out and automated decision safeguards",
+   "statement": "Objections are honoured; direct-marketing opt-outs are absolute and suppressed; solely automated decisions with significant effects have human review and contest options.",
+   "frequency": "Event-driven",
+   "owner": "Privacy Lead / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Suppression lists",
+    "Objection records",
+    "ADM inventory and human review procedure"
+   ],
+   "soc2": [
+    "P2.1"
+   ],
+   "gdpr": [
+    "21",
+    "22"
+   ],
+   "dcf": [
+    "DCF-541"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-10",
+   "domain": "Privacy",
+   "title": "DPIA procedure",
+   "statement": "New or changed processing is screened for high risk; DPIAs are carried out with DPO advice when required; prior consultation is sought when residual risk stays high.",
+   "frequency": "Event-driven",
+   "owner": "Privacy Lead / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "DPIA screening records",
+    "Completed DPIAs",
+    "Prior consultation records"
+   ],
+   "soc2": [
+    "CC3.2",
+    "CC3.4"
+   ],
+   "gdpr": [
+    "35",
+    "36"
+   ],
+   "dcf": [
+    "DCF-538"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-11",
+   "domain": "Privacy",
+   "title": "Privacy by design and default review",
+   "statement": "Product and system changes affecting personal data undergo a privacy review (minimisation, defaults, pseudonymisation, retention, access).",
+   "frequency": "Per significant change",
+   "owner": "Product / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Privacy review records in SDLC",
+    "Default settings"
+   ],
+   "soc2": [
+    "CC8.1"
+   ],
+   "gdpr": [
+    "25"
+   ],
+   "dcf": [
+    "DCF-555"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-12",
+   "domain": "Privacy",
+   "title": "Purpose limitation and minimisation review",
+   "statement": "Collected data fields and processing purposes are reviewed at least annually to confirm they remain necessary and compatible.",
+   "frequency": "Annual",
+   "owner": "Privacy Lead / DPO",
+   "type": "Detective",
+   "evidence": [
+    "Annual purpose/minimisation review"
+   ],
+   "soc2": [
+    "P3.1",
+    "P4.1"
+   ],
+   "gdpr": [
+    "5",
+    "11",
+    "25",
+    "24"
+   ],
+   "dcf": [
+    "DCF-117",
+    "DCF-120",
+    "DCF-121"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-13",
+   "domain": "Privacy",
+   "title": "Data protection officer",
+   "statement": "A DPO is designated where required (or the assessment that one is not required is documented), is independent, reports to top management, and contact details are published and notified to the authority.",
+   "frequency": "Annual review",
+   "owner": "CEO",
+   "type": "Preventive",
+   "evidence": [
+    "DPO appointment or assessment",
+    "Published contact",
+    "Authority notification"
+   ],
+   "soc2": [
+    "CC1.3"
+   ],
+   "gdpr": [
+    "37",
+    "38",
+    "39"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-14",
+   "domain": "Privacy",
+   "title": "EU/EEA representative",
+   "statement": "Where Art. 3(2) applies to a non-EU entity, an EU representative is designated in writing and named in notices.",
+   "frequency": "On change",
+   "owner": "Legal",
+   "type": "Preventive",
+   "evidence": [
+    "Representative appointment"
+   ],
+   "soc2": [
+    "CC1.3"
+   ],
+   "gdpr": [
+    "27"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-15",
+   "domain": "Privacy",
+   "title": "International transfer mechanisms",
+   "statement": "Transfers outside the EEA (incl. remote access and onward transfers) are recorded with their mechanism (adequacy/DPF, SCCs with TIA, BCRs or documented derogation).",
+   "frequency": "Per transfer; annual review",
+   "owner": "Privacy Lead / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Transfer register",
+    "SCCs",
+    "Transfer impact assessments"
+   ],
+   "soc2": [
+    "CC9.2",
+    "P6.1"
+   ],
+   "gdpr": [
+    "44",
+    "45",
+    "46",
+    "47",
+    "49"
+   ],
+   "dcf": [
+    "DCF-532"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-16",
+   "domain": "Privacy",
+   "title": "Government and law-enforcement request handling",
+   "statement": "Requests from authorities for personal data are validated, legally assessed (incl. Art. 48), minimised, logged and, where allowed, notified to the customer/individual.",
+   "frequency": "Event-driven",
+   "owner": "Legal",
+   "type": "Preventive",
+   "evidence": [
+    "Request procedure",
+    "Request log"
+   ],
+   "soc2": [
+    "P6.2"
+   ],
+   "gdpr": [
+    "48"
+   ],
+   "dcf": [
+    "DCF-535"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-17",
+   "domain": "Privacy",
+   "title": "Processor obligations",
+   "statement": "When acting as processor, the organization processes only on documented instructions, flags unlawful instructions, assists controllers with rights, security, DPIAs and breaches, and deletes or returns data at contract end.",
+   "frequency": "Continuous",
+   "owner": "Legal / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Customer DPA",
+    "Assistance records"
+   ],
+   "soc2": [
+    "CC2.3",
+    "P6.4"
+   ],
+   "gdpr": [
+    "28",
+    "29",
+    "32"
+   ],
+   "dcf": [
+    "DCF-537"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-18",
+   "domain": "Privacy",
+   "title": "Joint controller arrangements",
+   "statement": "Joint controller relationships are documented in an arrangement allocating responsibilities, with its essence available to individuals.",
+   "frequency": "On change",
+   "owner": "Legal",
+   "type": "Preventive",
+   "evidence": [
+    "Joint controller arrangements"
+   ],
+   "soc2": [
+    "CC2.3"
+   ],
+   "gdpr": [
+    "26"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-19",
+   "domain": "Privacy",
+   "title": "Supervisory authority cooperation",
+   "statement": "Requests from supervisory authorities are handled through a defined procedure and logged.",
+   "frequency": "Event-driven",
+   "owner": "Privacy Lead / DPO",
+   "type": "Corrective",
+   "evidence": [
+    "Regulator correspondence log"
+   ],
+   "soc2": [
+    "CC2.3",
+    "P8.1"
+   ],
+   "gdpr": [
+    "31"
+   ],
+   "dcf": [
+    "DCF-535"
+   ],
+   "iso27001": [],
+   "ai_act": [
+    "21"
+   ]
+  },
+  {
+   "id": "PRV-20",
+   "domain": "Privacy",
+   "title": "Data accuracy",
+   "statement": "Mechanisms let individuals and staff keep personal data accurate and up to date.",
+   "frequency": "Continuous",
+   "owner": "Product",
+   "type": "Preventive",
+   "evidence": [
+    "Self-service update features",
+    "Data quality checks"
+   ],
+   "soc2": [
+    "P7.1"
+   ],
+   "gdpr": [
+    "5",
+    "16"
+   ],
+   "dcf": [
+    "DCF-126"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-21",
+   "domain": "Privacy",
+   "title": "Pseudonymisation and anonymisation standard",
+   "statement": "A standard defines when and how personal data is pseudonymised or anonymised, including re-identification risk checks.",
+   "frequency": "Annual review",
+   "owner": "Privacy Lead / DPO",
+   "type": "Preventive",
+   "evidence": [
+    "Standard",
+    "Examples of application"
+   ],
+   "soc2": [
+    "C1.1"
+   ],
+   "gdpr": [
+    "11",
+    "25",
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [
+    "A.8.11"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-22",
+   "domain": "Privacy",
+   "title": "Privacy inquiries and complaints",
+   "statement": "Privacy inquiries and complaints are logged, answered and escalated; individuals are told of their right to complain to the authority.",
+   "frequency": "Event-driven",
+   "owner": "Privacy Lead / DPO",
+   "type": "Corrective",
+   "evidence": [
+    "Complaint log with outcomes"
+   ],
+   "soc2": [
+    "P8.1"
+   ],
+   "gdpr": [
+    "12",
+    "77"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-23",
+   "domain": "Privacy",
+   "title": "Recipient and disclosure register",
+   "statement": "Recipients and disclosures of personal data are recorded to support access requests, Art. 19 notifications and accounting of disclosures.",
+   "frequency": "Continuous",
+   "owner": "Privacy Lead / DPO",
+   "type": "Detective",
+   "evidence": [
+    "Recipient/disclosure register"
+   ],
+   "soc2": [
+    "P6.1",
+    "P6.2",
+    "P6.7"
+   ],
+   "gdpr": [
+    "15",
+    "19",
+    "30"
+   ],
+   "dcf": [
+    "DCF-531",
+    "DCF-128"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-24",
+   "domain": "Privacy",
+   "title": "Privacy program monitoring",
+   "statement": "The DPO or privacy lead monitors compliance at least annually (audits, KPIs on requests and breaches) and reports to management.",
+   "frequency": "Annual",
+   "owner": "Privacy Lead / DPO",
+   "type": "Detective",
+   "evidence": [
+    "Privacy compliance report",
+    "Management reporting"
+   ],
+   "soc2": [
+    "CC4.1",
+    "P8.1"
+   ],
+   "gdpr": [
+    "24",
+    "39"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "PRV-25",
+   "domain": "Privacy",
+   "title": "Security of processing assessment",
+   "statement": "Technical and organisational measures for personal data are documented, tied to risk, and their effectiveness is tested regularly.",
+   "frequency": "Annual",
+   "owner": "Security Officer / DPO",
+   "type": "Detective",
+   "evidence": [
+    "TOMs document",
+    "Testing evidence"
+   ],
+   "soc2": [
+    "CC5.1",
+    "CC4.1"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [
+    "DCF-13"
+   ],
+   "iso27001": [
+    "A.5.34"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "HIP-01",
+   "domain": "Privacy",
+   "title": "HIPAA permitted uses and disclosures",
+   "statement": "PHI is used and disclosed only as permitted by the Privacy Rule or authorisation, limited to the minimum necessary; individuals' Privacy Rule rights (access within 30 days, amendment, accounting of disclosures, restrictions, confidential communications) are honoured.",
+   "frequency": "Continuous",
+   "owner": "Privacy Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Uses and disclosures policy",
+    "Minimum-necessary role definitions",
+    "Rights request log"
+   ],
+   "soc2": [
+    "P4.1",
+    "P5.1",
+    "P6.1",
+    "P6.7"
+   ],
+   "gdpr": [],
+   "dcf": [
+    "DCF-192"
+   ],
+   "iso27001": [
+    "A.5.34"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "HIP-02",
+   "domain": "Privacy",
+   "title": "Notice of Privacy Practices",
+   "statement": "Covered entities publish a Notice of Privacy Practices with required content, keep it current (incl. the 2026 Part 2 update), and obtain acknowledgment of receipt where required.",
+   "frequency": "On change",
+   "owner": "Privacy Officer",
+   "type": "Preventive",
+   "evidence": [
+    "Current NPP with version history",
+    "Acknowledgment records"
+   ],
+   "soc2": [
+    "P1.1"
+   ],
+   "gdpr": [],
+   "dcf": [
+    "DCF-112"
+   ],
+   "iso27001": [],
+   "ai_act": []
+  },
+  {
+   "id": "CCP-01",
+   "domain": "Privacy",
+   "title": "Opt-out of sale/sharing and limit use of sensitive PI",
+   "statement": "Where personal information is sold or shared or sensitive PI is used beyond permitted purposes, consumers get 'Do Not Sell or Share' / 'Limit' links or alternatives, opt-out preference signals (Global Privacy Control) are honoured, and opt-outs are processed within 15 business days.",
+   "frequency": "Continuous",
+   "owner": "Privacy Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Opt-out links and flows",
+    "GPC handling test",
+    "Opt-out request log"
+   ],
+   "soc2": [
+    "P2.1"
+   ],
+   "gdpr": [
+    "21"
+   ],
+   "dcf": [
+    "DCF-552"
+   ],
+   "iso27001": [
+    "A.5.34"
+   ],
+   "ai_act": []
+  },
+  {
+   "id": "AI-01",
+   "domain": "AI governance (EU AI Act)",
+   "title": "AI system inventory and role classification",
+   "statement": "All AI systems and GPAI models developed, used or offered are inventoried with intended purpose, the organization's role (provider/deployer/importer/distributor) and EU nexus, reviewed on change.",
+   "frequency": "On change; annual review",
+   "owner": "AI Governance Lead",
+   "type": "Preventive",
+   "evidence": [
+    "AI inventory",
+    "Role determination per system"
+   ],
+   "soc2": [
+    "CC2.1",
+    "CC3.2"
+   ],
+   "gdpr": [
+    "30"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": [
+    "25"
+   ]
+  },
+  {
+   "id": "AI-02",
+   "domain": "AI governance (EU AI Act)",
+   "title": "Risk classification and prohibited-practice screening",
+   "statement": "Each AI system is screened against prohibited practices and classified (high-risk under Annex I/III, Art. 6(3) derogation documented, transparency-only, minimal).",
+   "frequency": "Before use; on change",
+   "owner": "AI Governance Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Classification records",
+    "Art. 6(3) assessments"
+   ],
+   "soc2": [
+    "CC3.2"
+   ],
+   "gdpr": [
+    "35"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": [
+    "5",
+    "6"
+   ]
+  },
+  {
+   "id": "AI-03",
+   "domain": "AI governance (EU AI Act)",
+   "title": "AI literacy programme",
+   "statement": "Staff and others operating or using AI systems on the organization's behalf receive AI literacy measures proportionate to their role and the systems used.",
+   "frequency": "At onboarding; annual",
+   "owner": "AI Governance Lead",
+   "type": "Preventive",
+   "evidence": [
+    "AI literacy materials",
+    "Completion records"
+   ],
+   "soc2": [
+    "CC1.4",
+    "CC2.2"
+   ],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": [
+    "4"
+   ]
+  },
+  {
+   "id": "AI-04",
+   "domain": "AI governance (EU AI Act)",
+   "title": "AI transparency notices and content marking",
+   "statement": "People are told when they interact with AI; synthetic content is marked machine-readably; deepfakes and AI-generated public-interest text are disclosed; emotion recognition/biometric categorisation is disclosed.",
+   "frequency": "Continuous",
+   "owner": "Product",
+   "type": "Preventive",
+   "evidence": [
+    "Disclosure UX",
+    "Marking/watermark configuration"
+   ],
+   "soc2": [
+    "CC2.3"
+   ],
+   "gdpr": [
+    "13",
+    "14"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": [
+    "50"
+   ]
+  },
+  {
+   "id": "AI-05",
+   "domain": "AI governance (EU AI Act)",
+   "title": "AI risk management and data governance",
+   "statement": "Providers of high-risk AI run a lifecycle risk management system and data governance (quality, representativeness, bias examination) with testing.",
+   "frequency": "Lifecycle",
+   "owner": "AI Governance Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Risk management file",
+    "Data governance records",
+    "Test reports"
+   ],
+   "soc2": [
+    "CC3.2",
+    "PI1.2"
+   ],
+   "gdpr": [
+    "5",
+    "25",
+    "35"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": [
+    "9",
+    "10",
+    "15"
+   ]
+  },
+  {
+   "id": "AI-06",
+   "domain": "AI governance (EU AI Act)",
+   "title": "AI technical documentation, QMS and conformity",
+   "statement": "For high-risk AI, Annex IV technical documentation and a QMS are maintained, conformity assessment completed, declaration of conformity issued, CE marking applied, systems registered and documentation kept 10 years.",
+   "frequency": "Lifecycle",
+   "owner": "AI Governance Lead",
+   "type": "Preventive",
+   "evidence": [
+    "Annex IV documentation",
+    "QMS manual",
+    "Declaration of conformity",
+    "EU database registration"
+   ],
+   "soc2": [
+    "CC5.3",
+    "CC8.1"
+   ],
+   "gdpr": [],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": [
+    "11",
+    "13",
+    "16",
+    "17",
+    "18",
+    "22",
+    "43",
+    "47",
+    "48",
+    "49"
+   ]
+  },
+  {
+   "id": "AI-07",
+   "domain": "AI governance (EU AI Act)",
+   "title": "Human oversight",
+   "statement": "High-risk AI is designed and operated with competent, authorised human oversight able to interpret, override and stop outputs; deployer overseers are assigned and trained.",
+   "frequency": "Continuous",
+   "owner": "System owner",
+   "type": "Preventive",
+   "evidence": [
+    "Oversight design",
+    "Assigned overseers and training"
+   ],
+   "soc2": [
+    "CC5.1"
+   ],
+   "gdpr": [
+    "22"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": [
+    "13",
+    "14",
+    "26"
+   ]
+  },
+  {
+   "id": "AI-08",
+   "domain": "AI governance (EU AI Act)",
+   "title": "AI logging and monitoring",
+   "statement": "AI system events are logged automatically, logs kept at least 6 months, and operation monitored for risks, drift and accuracy.",
+   "frequency": "Continuous",
+   "owner": "Engineering Lead",
+   "type": "Detective",
+   "evidence": [
+    "Log configuration and retention",
+    "Monitoring dashboards"
+   ],
+   "soc2": [
+    "CC7.2",
+    "PI1.3"
+   ],
+   "gdpr": [
+    "32"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": [
+    "12",
+    "15",
+    "19",
+    "26"
+   ]
+  },
+  {
+   "id": "AI-09",
+   "domain": "AI governance (EU AI Act)",
+   "title": "Post-market monitoring and serious incident reporting",
+   "statement": "Providers run post-market monitoring; serious incidents are reported within 15 days (2 days widespread/critical infrastructure; 10 days death); deployers inform providers of risks and incidents.",
+   "frequency": "Continuous; event-driven",
+   "owner": "AI Governance Lead",
+   "type": "Corrective",
+   "evidence": [
+    "Post-market monitoring plan",
+    "Incident reports with timestamps"
+   ],
+   "soc2": [
+    "CC7.3",
+    "CC7.4"
+   ],
+   "gdpr": [
+    "33"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": [
+    "20",
+    "21",
+    "55",
+    "72",
+    "73"
+   ]
+  },
+  {
+   "id": "AI-10",
+   "domain": "AI governance (EU AI Act)",
+   "title": "Fundamental rights impact assessment",
+   "statement": "Deployers in scope of Art. 27 complete an FRIA before first use and notify the market surveillance authority.",
+   "frequency": "Before first use; on change",
+   "owner": "AI Governance Lead",
+   "type": "Preventive",
+   "evidence": [
+    "FRIA",
+    "Authority notification"
+   ],
+   "soc2": [
+    "CC3.2"
+   ],
+   "gdpr": [
+    "35"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": [
+    "27"
+   ]
+  },
+  {
+   "id": "AI-11",
+   "domain": "AI governance (EU AI Act)",
+   "title": "AI value-chain and GPAI obligations",
+   "statement": "Contracts and reviews track AI vendors' obligations, Art. 25 provider-switch triggers, GPAI documentation and downstream information; GPAI providers keep documentation, copyright policy and training-data summary.",
+   "frequency": "At contract; annual",
+   "owner": "Legal",
+   "type": "Preventive",
+   "evidence": [
+    "AI vendor reviews",
+    "GPAI documentation",
+    "Copyright policy"
+   ],
+   "soc2": [
+    "CC9.2"
+   ],
+   "gdpr": [
+    "28"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": [
+    "23",
+    "24",
+    "25",
+    "51",
+    "53",
+    "54",
+    "55"
+   ]
+  },
+  {
+   "id": "AI-12",
+   "domain": "AI governance (EU AI Act)",
+   "title": "Affected-person information and explanation",
+   "statement": "Workers' representatives and affected persons are informed about high-risk AI use, and explanations of the AI's role in decisions are provided on request.",
+   "frequency": "Event-driven",
+   "owner": "System owner",
+   "type": "Corrective",
+   "evidence": [
+    "Notices to workers/affected persons",
+    "Explanation request records"
+   ],
+   "soc2": [
+    "P1.1"
+   ],
+   "gdpr": [
+    "13",
+    "15",
+    "22"
+   ],
+   "dcf": [],
+   "iso27001": [],
+   "ai_act": [
+    "26",
+    "86"
+   ]
+  }
+ ]
+}

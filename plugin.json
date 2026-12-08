@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "infosec-compliance",
+  "version": "1.2.0",
+  "author": {
+    "name": "Tobias Gundhus"
+  },
+  "description": "Information security and privacy compliance for SOC 2, ISO/IEC 27001, GDPR, HIPAA, the EU AI Act and CCPA/CPRA: full requirement catalogs, a 166-control library, Drata DCF controls and tests, policy and document templates, verified regulatory updates, a Norway layer, deadline and sampling scripts, and skills for guidance, evidence, readiness, risk, vendors, incidents and defensible framing of partial compliance. Company-neutral.",
+  "license": "MIT",
+  "keywords": [
+    "compliance",
+    "information security",
+    "SOC 2",
+    "ISO 27001",
+    "GDPR",
+    "HIPAA",
+    "EU AI Act",
+    "CCPA",
+    "evidence"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Which SOC 2 and ISO 27001 requirements does our access review control cover, and what evidence do we need?",
+          "Evaluate this evidence for SOC 2 Type II and HIPAA and list gaps and remediation.",
+          "Do we need a DPIA, a CCPA risk assessment or an AI Act FRIA for this new feature?"
+        ],
+        "developerName": "Tobias Gundhus",
+        "displayName": "InfoSec Compliance",
+        "longDescription": "Framework knowledge and a fixed, evidence-first working method for SOC 2, ISO/IEC 27001, GDPR, HIPAA, the EU AI Act and CCPA/CPRA. Explain requirements, draft and evaluate evidence, run gap analyses and remediation plans, perform risk and impact assessments, review vendors, and handle breach notification decisions. Organization-specific facts come from a separate company-knowledge skill, a GRC connector or uploaded documents.",
+        "shortDescription": "Security & privacy compliance across six frameworks"
+      }
+    }
+  }
+}

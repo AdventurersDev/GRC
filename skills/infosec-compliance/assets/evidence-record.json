@@ -1,0 +1,75 @@
+{
+  "template_version": "2.0",
+  "organization": null,
+  "status": "DRAFT — evidence not yet collected",
+  "package_id": null,
+  "version": null,
+  "scope": {
+    "framework": null,
+    "engagement_type": null,
+    "system": null,
+    "environment": null,
+    "period_start": null,
+    "period_end": null,
+    "as_of": null,
+    "timezone": null,
+    "categories_or_scope_statement": []
+  },
+  "requirements": [
+    {
+      "framework": null,
+      "edition": null,
+      "requirement_id": null,
+      "source_locator": null,
+      "paraphrase": null,
+      "mapping_type": "Unverified",
+      "mapping_rationale": null
+    }
+  ],
+  "control": {
+    "id": null,
+    "objective": null,
+    "description": null,
+    "performer": null,
+    "owner": null,
+    "reviewer": null,
+    "frequency": null,
+    "effective_dates": []
+  },
+  "expected_evidence": [],
+  "provenance": [],
+  "population": {
+    "definition": null,
+    "source": null,
+    "count": null,
+    "query": null,
+    "exclusions": [],
+    "reconciliation": null
+  },
+  "sample": {
+    "method": null,
+    "seed": null,
+    "size": null,
+    "selected_ids": [],
+    "rationale": null,
+    "auditor_guidance": null,
+    "limitations": []
+  },
+  "tests": [],
+  "results": [],
+  "assessment": {
+    "design": "Not assessed",
+    "operation": "Not assessed",
+    "evidence": "Missing",
+    "readiness": "Not assessed",
+    "confidence_rationale": null
+  },
+  "exceptions": [],
+  "remediation": [],
+  "review": {
+    "status": "Pending",
+    "reviewer": null,
+    "timestamp": null,
+    "approval_source": null
+  }
+}

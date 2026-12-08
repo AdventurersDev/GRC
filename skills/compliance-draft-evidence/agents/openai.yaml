@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draft Evidence"
+  short_description: "Draft evidence from notes, photos and records"
+  default_prompt: "Use $compliance-draft-evidence to turn this activity into an evidence record."

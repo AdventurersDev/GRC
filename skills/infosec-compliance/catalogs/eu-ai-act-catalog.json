@@ -1,0 +1,436 @@
+{
+ "framework": "EU AI Act",
+ "edition": "Regulation (EU) 2024/1689 as amended by Regulation (EU) 2026/1744",
+ "status_as_of": "2026-12-07",
+ "chapters": "Chapter I general provisions (Arts 1-4); II prohibited practices (5); III high-risk (6-49); IV transparency (50); V GPAI (51-56); VI innovation/sandboxes (57-63); VII governance (64-70); VIII EU database (71); IX post-market monitoring, information sharing, market surveillance (72-94, incl. new 75a-75d AI Office powers); X codes of conduct (95-96); XI delegation (97-98); XII penalties (99-101); XIII final (102-113).",
+ "note": "Covers every article that creates an obligation for organizations plus scope, penalties and dates. Governance, authority and procedural articles are summarised by chapter, not itemised. Summaries are paraphrases; cite EUR-Lex.",
+ "articles": [
+  {
+   "article": "2",
+   "title": "Scope",
+   "type": "scope",
+   "roles": "all",
+   "applies_from": "",
+   "summary": "Applies to providers placing AI on the EU market, deployers in the EU, and third-country providers/deployers whose output is used in the EU; exclusions for military, research, personal use.",
+   "library_controls": []
+  },
+  {
+   "article": "3",
+   "title": "Definitions",
+   "type": "scope",
+   "roles": "all",
+   "applies_from": "",
+   "summary": "Defines AI system, provider, deployer, substantial modification, serious incident, GPAI model and others.",
+   "library_controls": []
+  },
+  {
+   "article": "4",
+   "title": "AI literacy",
+   "type": "obligation",
+   "roles": "provider, deployer",
+   "applies_from": "2025-02-02",
+   "summary": "Take measures to support a sufficient level of AI literacy of staff dealing with AI systems (softened by 2026/1744).",
+   "library_controls": [
+    "AI-03"
+   ]
+  },
+  {
+   "article": "5",
+   "title": "Prohibited AI practices",
+   "type": "obligation",
+   "roles": "all",
+   "applies_from": "2025-02-02",
+   "summary": "Bans manipulative/exploitative AI, social scoring, certain predictive policing, untargeted facial scraping, workplace/education emotion recognition, sensitive biometric categorisation, most real-time remote biometric ID by police; two further bans (non-consensual intimate imagery, CSAM) from 2026-12-02.",
+   "library_controls": [
+    "AI-02"
+   ]
+  },
+  {
+   "article": "6",
+   "title": "Classification rules for high-risk AI systems",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "High-risk if a safety component/product under Annex I needing third-party conformity assessment, or listed in Annex III unless the Art. 6(3) no-significant-risk derogation applies and is documented.",
+   "library_controls": [
+    "AI-02"
+   ]
+  },
+  {
+   "article": "9",
+   "title": "Risk management system",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Establish and maintain a lifecycle risk management system for high-risk AI, including testing.",
+   "library_controls": [
+    "AI-05"
+   ]
+  },
+  {
+   "article": "10",
+   "title": "Data and data governance",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Training, validation and test data meet quality criteria, bias examination and governance practices.",
+   "library_controls": [
+    "AI-05"
+   ]
+  },
+  {
+   "article": "11",
+   "title": "Technical documentation",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Draw up Annex IV technical documentation before placing on the market and keep it current.",
+   "library_controls": [
+    "AI-06"
+   ]
+  },
+  {
+   "article": "12",
+   "title": "Record-keeping",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "High-risk systems technically allow automatic event logging over their lifetime.",
+   "library_controls": [
+    "AI-08"
+   ]
+  },
+  {
+   "article": "13",
+   "title": "Transparency and provision of information to deployers",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Design for interpretability and supply instructions for use with specified content.",
+   "library_controls": [
+    "AI-06",
+    "AI-07"
+   ]
+  },
+  {
+   "article": "14",
+   "title": "Human oversight",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Design so natural persons can effectively oversee, interpret, override and stop the system.",
+   "library_controls": [
+    "AI-07"
+   ]
+  },
+  {
+   "article": "15",
+   "title": "Accuracy, robustness and cybersecurity",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Achieve appropriate accuracy, robustness and cybersecurity, resilient to errors and attacks (e.g. data poisoning, adversarial inputs).",
+   "library_controls": [
+    "VUL-02",
+    "AI-05",
+    "AI-08"
+   ]
+  },
+  {
+   "article": "16",
+   "title": "Obligations of providers of high-risk AI systems",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Umbrella duties: comply with Section 2, name/contact on system, QMS, documentation, logs, conformity assessment, declaration, CE marking, registration, corrective action, accessibility.",
+   "library_controls": [
+    "AI-06"
+   ]
+  },
+  {
+   "article": "17",
+   "title": "Quality management system",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Documented QMS covering compliance strategy, design, testing, data management, risk management, post-market monitoring, incident reporting, accountability.",
+   "library_controls": [
+    "AI-06"
+   ]
+  },
+  {
+   "article": "18",
+   "title": "Documentation keeping",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Keep technical documentation, QMS documentation and declarations for 10 years.",
+   "library_controls": [
+    "AI-06"
+   ]
+  },
+  {
+   "article": "19",
+   "title": "Automatically generated logs",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Keep logs under provider control for at least 6 months.",
+   "library_controls": [
+    "AI-08"
+   ]
+  },
+  {
+   "article": "20",
+   "title": "Corrective actions and duty of information",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Take corrective action for non-conforming systems and inform distributors, deployers and authorities.",
+   "library_controls": [
+    "AI-09"
+   ]
+  },
+  {
+   "article": "21",
+   "title": "Cooperation with competent authorities",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Provide information and log access to authorities on reasoned request.",
+   "library_controls": [
+    "PRV-19",
+    "AI-09"
+   ]
+  },
+  {
+   "article": "22",
+   "title": "Authorised representatives of providers of high-risk AI systems",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Non-EU providers appoint an EU authorised representative by written mandate.",
+   "library_controls": [
+    "AI-06"
+   ]
+  },
+  {
+   "article": "23",
+   "title": "Obligations of importers",
+   "type": "obligation",
+   "roles": "importer",
+   "applies_from": "2027-12-02",
+   "summary": "Verify conformity assessment, documentation, CE marking and representative before placing on the market.",
+   "library_controls": [
+    "AI-11"
+   ]
+  },
+  {
+   "article": "24",
+   "title": "Obligations of distributors",
+   "type": "obligation",
+   "roles": "distributor",
+   "applies_from": "2027-12-02",
+   "summary": "Verify CE marking, declaration and instructions before making available.",
+   "library_controls": [
+    "AI-11"
+   ]
+  },
+  {
+   "article": "25",
+   "title": "Responsibilities along the AI value chain",
+   "type": "obligation",
+   "roles": "all",
+   "applies_from": "2027-12-02",
+   "summary": "Distributors, importers, deployers or others become providers if they rebrand, substantially modify, or change intended purpose to high-risk; cooperation and information duties.",
+   "library_controls": [
+    "AI-01",
+    "AI-11"
+   ]
+  },
+  {
+   "article": "26",
+   "title": "Obligations of deployers of high-risk AI systems",
+   "type": "obligation",
+   "roles": "deployer",
+   "applies_from": "2027-12-02",
+   "summary": "Use per instructions, assign competent human oversight, ensure relevant input data, monitor, keep logs at least 6 months, inform workers and affected persons, cooperate with authorities.",
+   "library_controls": [
+    "AI-07",
+    "AI-08",
+    "AI-12"
+   ]
+  },
+  {
+   "article": "27",
+   "title": "Fundamental rights impact assessment for high-risk AI systems",
+   "type": "obligation",
+   "roles": "deployer",
+   "applies_from": "2027-12-02",
+   "summary": "Public bodies, private entities providing public services, and deployers of Annex III 5(b)/(c) systems assess fundamental-rights impact before first use and notify the authority.",
+   "library_controls": [
+    "AI-10"
+   ]
+  },
+  {
+   "article": "43",
+   "title": "Conformity assessment",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Follow the applicable conformity assessment procedure (internal control or notified body) before placing on the market and after substantial modification.",
+   "library_controls": [
+    "AI-06"
+   ]
+  },
+  {
+   "article": "47",
+   "title": "EU declaration of conformity",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Draw up and keep a declaration of conformity for 10 years.",
+   "library_controls": [
+    "AI-06"
+   ]
+  },
+  {
+   "article": "48",
+   "title": "CE marking",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Affix CE marking visibly to high-risk systems.",
+   "library_controls": [
+    "AI-06"
+   ]
+  },
+  {
+   "article": "49",
+   "title": "Registration",
+   "type": "obligation",
+   "roles": "provider, deployer",
+   "applies_from": "2027-12-02",
+   "summary": "Register high-risk systems (and Art. 6(3) derogation systems) in the EU database; public-body deployers register their use.",
+   "library_controls": [
+    "AI-06"
+   ]
+  },
+  {
+   "article": "50",
+   "title": "Transparency obligations for providers and deployers of certain AI systems",
+   "type": "obligation",
+   "roles": "provider, deployer",
+   "applies_from": "2026-08-02",
+   "summary": "Inform people they interact with AI; mark synthetic content machine-readably (legacy generative systems until 2026-12-02); disclose emotion recognition/biometric categorisation; label deepfakes and AI-generated public-interest text.",
+   "library_controls": [
+    "AI-04"
+   ]
+  },
+  {
+   "article": "51",
+   "title": "Classification of general-purpose AI models as GPAI models with systemic risk",
+   "type": "obligation",
+   "roles": "GPAI provider",
+   "applies_from": "2025-08-02",
+   "summary": "GPAI models with high-impact capabilities (presumed above 10^25 FLOPs) are systemic-risk models; notify the Commission.",
+   "library_controls": [
+    "AI-11"
+   ]
+  },
+  {
+   "article": "53",
+   "title": "Obligations for providers of general-purpose AI models",
+   "type": "obligation",
+   "roles": "GPAI provider",
+   "applies_from": "2025-08-02",
+   "summary": "Technical documentation, information to downstream providers, copyright policy, public training-content summary.",
+   "library_controls": [
+    "AI-11"
+   ]
+  },
+  {
+   "article": "54",
+   "title": "Authorised representatives of providers of general-purpose AI models",
+   "type": "obligation",
+   "roles": "GPAI provider",
+   "applies_from": "2025-08-02",
+   "summary": "Non-EU GPAI providers appoint an EU authorised representative.",
+   "library_controls": [
+    "AI-11"
+   ]
+  },
+  {
+   "article": "55",
+   "title": "Obligations for providers of GPAI models with systemic risk",
+   "type": "obligation",
+   "roles": "GPAI provider",
+   "applies_from": "2025-08-02",
+   "summary": "Model evaluation, adversarial testing, systemic-risk assessment and mitigation, serious-incident reporting, cybersecurity.",
+   "library_controls": [
+    "AI-09",
+    "AI-11"
+   ]
+  },
+  {
+   "article": "72",
+   "title": "Post-market monitoring by providers",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Run a documented post-market monitoring system and plan.",
+   "library_controls": [
+    "AI-09"
+   ]
+  },
+  {
+   "article": "73",
+   "title": "Reporting of serious incidents",
+   "type": "obligation",
+   "roles": "provider",
+   "applies_from": "2027-12-02",
+   "summary": "Report serious incidents to market surveillance authorities: within 15 days, 2 days for widespread infringement or critical infrastructure, 10 days for a death.",
+   "library_controls": [
+    "AI-09"
+   ]
+  },
+  {
+   "article": "86",
+   "title": "Right to explanation of individual decision-making",
+   "type": "obligation",
+   "roles": "deployer",
+   "applies_from": "2027-12-02",
+   "summary": "Affected persons can obtain clear explanations of the role of a high-risk Annex III system in decisions with legal or similarly significant effects.",
+   "library_controls": [
+    "AI-12"
+   ]
+  },
+  {
+   "article": "99",
+   "title": "Penalties",
+   "type": "penalty",
+   "roles": "all",
+   "applies_from": "2025-08-02",
+   "summary": "Up to EUR 35M/7% for prohibited practices, EUR 15M/3% for other obligations, EUR 7.5M/1% for incorrect information; lower of the two for SMEs and small mid-caps.",
+   "library_controls": []
+  },
+  {
+   "article": "111",
+   "title": "AI systems already placed on the market or put into service",
+   "type": "transitional",
+   "roles": "provider",
+   "applies_from": "",
+   "summary": "Transitional rules incl. new Art. 111(4) (2026/1744): Art. 50(2) marking for generative systems already on the market applies from 2026-12-02.",
+   "library_controls": []
+  },
+  {
+   "article": "113",
+   "title": "Entry into force and application",
+   "type": "final",
+   "roles": "all",
+   "applies_from": "",
+   "summary": "Application dates as amended by 2026/1744: 2025-02-02, 2025-08-02, 2026-08-02, 2026-12-02, 2027-12-02 (Annex III), 2028-08-02 (Annex I).",
+   "library_controls": []
+  }
+ ]
+}

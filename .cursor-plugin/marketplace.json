@@ -1,0 +1,15 @@
+{
+  "name": "adventurersdev-grc",
+  "owner": {
+    "name": "AdventurersDev"
+  },
+  "description": "Security and privacy compliance plugins from AdventurersDev.",
+  "plugins": [
+    {
+      "name": "infosec-compliance",
+      "source": "./",
+      "description": "Information security and privacy compliance for SOC 2, ISO/IEC 27001, GDPR, HIPAA, the EU AI Act and CCPA/CPRA, with catalogs, templates, deadline and sampling scripts, and skills for evidence, readiness, risk, vendors, incidents and defensible framing of partial compliance.",
+      "category": "Security"
+    }
+  ]
+}

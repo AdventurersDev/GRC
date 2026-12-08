@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compliance Guidance"
+  short_description: "Explain SOC 2, ISO 27001, GDPR, HIPAA, AI Act and CCPA requirements"
+  default_prompt: "Use $infosec-compliance to explain the requirements and evidence needed for this control."

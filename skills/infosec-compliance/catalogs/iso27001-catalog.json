@@ -1,0 +1,1107 @@
+{
+ "framework": "ISO/IEC 27001",
+ "edition": "ISO/IEC 27001:2022 + Amd 1:2024",
+ "status_as_of": "2026-12-07",
+ "note": "Identifiers and titles only; requirement summaries are paraphrases. The standard is copyrighted: use the organization's licensed copy for exact wording.",
+ "clauses": [
+  {
+   "id": "4.1",
+   "title": "Understanding the organization and its context",
+   "summary": "Determine internal and external issues relevant to the ISMS, including whether climate change is a relevant issue (Amd 1:2024).",
+   "library_controls": [
+    "ISMS-01"
+   ]
+  },
+  {
+   "id": "4.2",
+   "title": "Understanding the needs and expectations of interested parties",
+   "summary": "Identify interested parties, their relevant requirements (which may include climate-related ones) and which are addressed by the ISMS.",
+   "library_controls": [
+    "ISMS-01"
+   ]
+  },
+  {
+   "id": "4.3",
+   "title": "Determining the scope of the ISMS",
+   "summary": "Define and document ISMS boundaries and applicability, considering issues, requirements and interfaces/dependencies.",
+   "library_controls": [
+    "ISMS-01"
+   ]
+  },
+  {
+   "id": "4.4",
+   "title": "Information security management system",
+   "summary": "Establish, implement, maintain and continually improve the ISMS and its processes.",
+   "library_controls": [
+    "GOV-01",
+    "ISMS-01"
+   ]
+  },
+  {
+   "id": "5.1",
+   "title": "Leadership and commitment",
+   "summary": "Top management demonstrates leadership: policy and objectives aligned with strategy, resources, integration into processes, promoting improvement.",
+   "library_controls": [
+    "GOV-03",
+    "ISMS-04"
+   ]
+  },
+  {
+   "id": "5.2",
+   "title": "Policy",
+   "summary": "Top management sets an information security policy with objectives framework and commitments; documented, communicated, available.",
+   "library_controls": [
+    "GOV-01"
+   ]
+  },
+  {
+   "id": "5.3",
+   "title": "Organizational roles, responsibilities and authorities",
+   "summary": "Assign and communicate responsibilities for ISMS conformity and performance reporting.",
+   "library_controls": [
+    "GOV-04"
+   ]
+  },
+  {
+   "id": "6.1.1",
+   "title": "Actions to address risks and opportunities - general",
+   "summary": "Plan actions for risks and opportunities affecting ISMS outcomes.",
+   "library_controls": [
+    "RSK-01"
+   ]
+  },
+  {
+   "id": "6.1.2",
+   "title": "Information security risk assessment",
+   "summary": "Define and apply a repeatable risk assessment process with acceptance criteria, risk owners, analysis and evaluation; keep documented information.",
+   "library_controls": [
+    "RSK-01"
+   ]
+  },
+  {
+   "id": "6.1.3",
+   "title": "Information security risk treatment",
+   "summary": "Select treatment options and necessary controls, compare with Annex A, produce the Statement of Applicability and a risk treatment plan approved by risk owners.",
+   "library_controls": [
+    "ISMS-02",
+    "RSK-02"
+   ]
+  },
+  {
+   "id": "6.2",
+   "title": "Information security objectives and planning to achieve them",
+   "summary": "Set measurable objectives at relevant functions and plan how to achieve them; documented.",
+   "library_controls": [
+    "ISMS-03"
+   ]
+  },
+  {
+   "id": "6.3",
+   "title": "Planning of changes",
+   "summary": "Carry out changes to the ISMS in a planned manner.",
+   "library_controls": [
+    "RSK-04"
+   ]
+  },
+  {
+   "id": "7.1",
+   "title": "Resources",
+   "summary": "Provide resources needed for the ISMS.",
+   "library_controls": [
+    "ISMS-04"
+   ]
+  },
+  {
+   "id": "7.2",
+   "title": "Competence",
+   "summary": "Determine and ensure competence; keep evidence.",
+   "library_controls": [
+    "HR-03",
+    "HR-05"
+   ]
+  },
+  {
+   "id": "7.3",
+   "title": "Awareness",
+   "summary": "Personnel are aware of the policy, their contribution and implications of nonconformity.",
+   "library_controls": [
+    "HR-03"
+   ]
+  },
+  {
+   "id": "7.4",
+   "title": "Communication",
+   "summary": "Determine internal and external communications relevant to the ISMS.",
+   "library_controls": [
+    "COM-01",
+    "COM-03"
+   ]
+  },
+  {
+   "id": "7.5",
+   "title": "Documented information",
+   "summary": "Maintain required and necessary documented information; control creation, updating, distribution, access, retention.",
+   "library_controls": [
+    "ISMS-05"
+   ]
+  },
+  {
+   "id": "8.1",
+   "title": "Operational planning and control",
+   "summary": "Plan, implement and control processes, including outsourced ones, and keep documented information that they were carried out as planned.",
+   "library_controls": [
+    "ISMS-03",
+    "OPS-01"
+   ]
+  },
+  {
+   "id": "8.2",
+   "title": "Information security risk assessment (operation)",
+   "summary": "Perform risk assessments at planned intervals or on significant change; retain results.",
+   "library_controls": [
+    "RSK-01"
+   ]
+  },
+  {
+   "id": "8.3",
+   "title": "Information security risk treatment (operation)",
+   "summary": "Implement the risk treatment plan; retain results.",
+   "library_controls": [
+    "RSK-02"
+   ]
+  },
+  {
+   "id": "9.1",
+   "title": "Monitoring, measurement, analysis and evaluation",
+   "summary": "Determine what is measured, how, when and by whom; evaluate performance and effectiveness; retain evidence.",
+   "library_controls": [
+    "GOV-07",
+    "ISMS-03"
+   ]
+  },
+  {
+   "id": "9.2",
+   "title": "Internal audit",
+   "summary": "Run an internal audit programme at planned intervals with objective auditors; report results; retain evidence.",
+   "library_controls": [
+    "ISMS-06"
+   ]
+  },
+  {
+   "id": "9.3",
+   "title": "Management review",
+   "summary": "Top management reviews the ISMS at planned intervals considering specified inputs; retain results.",
+   "library_controls": [
+    "ISMS-04"
+   ]
+  },
+  {
+   "id": "10.1",
+   "title": "Continual improvement",
+   "summary": "Continually improve the suitability, adequacy and effectiveness of the ISMS.",
+   "library_controls": [
+    "GOV-08",
+    "ISMS-04"
+   ]
+  },
+  {
+   "id": "10.2",
+   "title": "Nonconformity and corrective action",
+   "summary": "React to nonconformities, determine causes, take corrective action, review effectiveness; retain evidence.",
+   "library_controls": [
+    "GOV-08"
+   ]
+  }
+ ],
+ "annex_a": [
+  {
+   "id": "A.5.1",
+   "theme": "Organizational",
+   "title": "Policies for information security",
+   "new_in_2022": false,
+   "library_controls": [
+    "GOV-01"
+   ]
+  },
+  {
+   "id": "A.5.2",
+   "theme": "Organizational",
+   "title": "Information security roles and responsibilities",
+   "new_in_2022": false,
+   "library_controls": [
+    "GOV-04"
+   ]
+  },
+  {
+   "id": "A.5.3",
+   "theme": "Organizational",
+   "title": "Segregation of duties",
+   "new_in_2022": false,
+   "library_controls": [
+    "ACC-09"
+   ]
+  },
+  {
+   "id": "A.5.4",
+   "theme": "Organizational",
+   "title": "Management responsibilities",
+   "new_in_2022": false,
+   "library_controls": [
+    "GOV-04",
+    "HR-03"
+   ]
+  },
+  {
+   "id": "A.5.5",
+   "theme": "Organizational",
+   "title": "Contact with authorities",
+   "new_in_2022": false,
+   "library_controls": [
+    "GOV-10"
+   ]
+  },
+  {
+   "id": "A.5.6",
+   "theme": "Organizational",
+   "title": "Contact with special interest groups",
+   "new_in_2022": false,
+   "library_controls": [
+    "GOV-10"
+   ]
+  },
+  {
+   "id": "A.5.7",
+   "theme": "Organizational",
+   "title": "Threat intelligence",
+   "new_in_2022": true,
+   "library_controls": [
+    "RSK-05"
+   ]
+  },
+  {
+   "id": "A.5.8",
+   "theme": "Organizational",
+   "title": "Information security in project management",
+   "new_in_2022": false,
+   "library_controls": [
+    "RSK-04",
+    "CHG-10"
+   ]
+  },
+  {
+   "id": "A.5.9",
+   "theme": "Organizational",
+   "title": "Inventory of information and other associated assets",
+   "new_in_2022": false,
+   "library_controls": [
+    "AST-01"
+   ]
+  },
+  {
+   "id": "A.5.10",
+   "theme": "Organizational",
+   "title": "Acceptable use of information and other associated assets",
+   "new_in_2022": false,
+   "library_controls": [
+    "GOV-01",
+    "AST-04"
+   ]
+  },
+  {
+   "id": "A.5.11",
+   "theme": "Organizational",
+   "title": "Return of assets",
+   "new_in_2022": false,
+   "library_controls": [
+    "HR-07"
+   ]
+  },
+  {
+   "id": "A.5.12",
+   "theme": "Organizational",
+   "title": "Classification of information",
+   "new_in_2022": false,
+   "library_controls": [
+    "AST-02"
+   ]
+  },
+  {
+   "id": "A.5.13",
+   "theme": "Organizational",
+   "title": "Labelling of information",
+   "new_in_2022": false,
+   "library_controls": [
+    "AST-05"
+   ]
+  },
+  {
+   "id": "A.5.14",
+   "theme": "Organizational",
+   "title": "Information transfer",
+   "new_in_2022": false,
+   "library_controls": [
+    "AST-05",
+    "CRY-02"
+   ]
+  },
+  {
+   "id": "A.5.15",
+   "theme": "Organizational",
+   "title": "Access control",
+   "new_in_2022": false,
+   "library_controls": [
+    "ACC-01"
+   ]
+  },
+  {
+   "id": "A.5.16",
+   "theme": "Organizational",
+   "title": "Identity management",
+   "new_in_2022": false,
+   "library_controls": [
+    "ACC-02",
+    "ACC-05",
+    "ACC-06"
+   ]
+  },
+  {
+   "id": "A.5.17",
+   "theme": "Organizational",
+   "title": "Authentication information",
+   "new_in_2022": false,
+   "library_controls": [
+    "END-05",
+    "ACC-04",
+    "ACC-10"
+   ]
+  },
+  {
+   "id": "A.5.18",
+   "theme": "Organizational",
+   "title": "Access rights",
+   "new_in_2022": false,
+   "library_controls": [
+    "ACC-05",
+    "ACC-06",
+    "ACC-07"
+   ]
+  },
+  {
+   "id": "A.5.19",
+   "theme": "Organizational",
+   "title": "Information security in supplier relationships",
+   "new_in_2022": false,
+   "library_controls": [
+    "VND-01",
+    "VND-02"
+   ]
+  },
+  {
+   "id": "A.5.20",
+   "theme": "Organizational",
+   "title": "Addressing information security within supplier agreements",
+   "new_in_2022": false,
+   "library_controls": [
+    "VND-04",
+    "VND-05",
+    "HIP-03"
+   ]
+  },
+  {
+   "id": "A.5.21",
+   "theme": "Organizational",
+   "title": "Managing information security in the ICT supply chain",
+   "new_in_2022": false,
+   "library_controls": [
+    "VND-02",
+    "VND-03"
+   ]
+  },
+  {
+   "id": "A.5.22",
+   "theme": "Organizational",
+   "title": "Monitoring, review and change management of supplier services",
+   "new_in_2022": false,
+   "library_controls": [
+    "VND-03",
+    "VND-06"
+   ]
+  },
+  {
+   "id": "A.5.23",
+   "theme": "Organizational",
+   "title": "Information security for use of cloud services",
+   "new_in_2022": true,
+   "library_controls": [
+    "PHY-02",
+    "VND-03"
+   ]
+  },
+  {
+   "id": "A.5.24",
+   "theme": "Organizational",
+   "title": "Information security incident management planning and preparation",
+   "new_in_2022": false,
+   "library_controls": [
+    "INC-01"
+   ]
+  },
+  {
+   "id": "A.5.25",
+   "theme": "Organizational",
+   "title": "Assessment and decision on information security events",
+   "new_in_2022": false,
+   "library_controls": [
+    "LOG-03",
+    "INC-02"
+   ]
+  },
+  {
+   "id": "A.5.26",
+   "theme": "Organizational",
+   "title": "Response to information security incidents",
+   "new_in_2022": false,
+   "library_controls": [
+    "INC-01",
+    "INC-02"
+   ]
+  },
+  {
+   "id": "A.5.27",
+   "theme": "Organizational",
+   "title": "Learning from information security incidents",
+   "new_in_2022": false,
+   "library_controls": [
+    "INC-04"
+   ]
+  },
+  {
+   "id": "A.5.28",
+   "theme": "Organizational",
+   "title": "Collection of evidence",
+   "new_in_2022": false,
+   "library_controls": [
+    "INC-02"
+   ]
+  },
+  {
+   "id": "A.5.29",
+   "theme": "Organizational",
+   "title": "Information security during disruption",
+   "new_in_2022": false,
+   "library_controls": [
+    "BCP-01"
+   ]
+  },
+  {
+   "id": "A.5.30",
+   "theme": "Organizational",
+   "title": "ICT readiness for business continuity",
+   "new_in_2022": true,
+   "library_controls": [
+    "BCP-01",
+    "BCP-02"
+   ]
+  },
+  {
+   "id": "A.5.31",
+   "theme": "Organizational",
+   "title": "Legal, statutory, regulatory and contractual requirements",
+   "new_in_2022": false,
+   "library_controls": [
+    "GOV-05"
+   ]
+  },
+  {
+   "id": "A.5.32",
+   "theme": "Organizational",
+   "title": "Intellectual property rights",
+   "new_in_2022": false,
+   "library_controls": [
+    "GOV-11"
+   ]
+  },
+  {
+   "id": "A.5.33",
+   "theme": "Organizational",
+   "title": "Protection of records",
+   "new_in_2022": false,
+   "library_controls": [
+    "GOV-11",
+    "CNF-03"
+   ]
+  },
+  {
+   "id": "A.5.34",
+   "theme": "Organizational",
+   "title": "Privacy and protection of PII",
+   "new_in_2022": false,
+   "library_controls": [
+    "PRV-01",
+    "PRV-02",
+    "PRV-25",
+    "HIP-01",
+    "CCP-01"
+   ]
+  },
+  {
+   "id": "A.5.35",
+   "theme": "Organizational",
+   "title": "Independent review of information security",
+   "new_in_2022": false,
+   "library_controls": [
+    "ISMS-06",
+    "VUL-02"
+   ]
+  },
+  {
+   "id": "A.5.36",
+   "theme": "Organizational",
+   "title": "Compliance with policies, rules and standards for information security",
+   "new_in_2022": false,
+   "library_controls": [
+    "GOV-07"
+   ]
+  },
+  {
+   "id": "A.5.37",
+   "theme": "Organizational",
+   "title": "Documented operating procedures",
+   "new_in_2022": false,
+   "library_controls": [
+    "OPS-01"
+   ]
+  },
+  {
+   "id": "A.6.1",
+   "theme": "People",
+   "title": "Screening",
+   "new_in_2022": false,
+   "library_controls": [
+    "HR-01"
+   ]
+  },
+  {
+   "id": "A.6.2",
+   "theme": "People",
+   "title": "Terms and conditions of employment",
+   "new_in_2022": false,
+   "library_controls": [
+    "HR-02"
+   ]
+  },
+  {
+   "id": "A.6.3",
+   "theme": "People",
+   "title": "Information security awareness, education and training",
+   "new_in_2022": false,
+   "library_controls": [
+    "HR-03",
+    "HR-04"
+   ]
+  },
+  {
+   "id": "A.6.4",
+   "theme": "People",
+   "title": "Disciplinary process",
+   "new_in_2022": false,
+   "library_controls": [
+    "HR-06"
+   ]
+  },
+  {
+   "id": "A.6.5",
+   "theme": "People",
+   "title": "Responsibilities after termination or change of employment",
+   "new_in_2022": false,
+   "library_controls": [
+    "HR-07"
+   ]
+  },
+  {
+   "id": "A.6.6",
+   "theme": "People",
+   "title": "Confidentiality or non-disclosure agreements",
+   "new_in_2022": false,
+   "library_controls": [
+    "HR-02",
+    "CNF-02"
+   ]
+  },
+  {
+   "id": "A.6.7",
+   "theme": "People",
+   "title": "Remote working",
+   "new_in_2022": false,
+   "library_controls": [
+    "HR-08"
+   ]
+  },
+  {
+   "id": "A.6.8",
+   "theme": "People",
+   "title": "Information security event reporting",
+   "new_in_2022": false,
+   "library_controls": [
+    "COM-03",
+    "INC-02"
+   ]
+  },
+  {
+   "id": "A.7.1",
+   "theme": "Physical",
+   "title": "Physical security perimeters",
+   "new_in_2022": false,
+   "library_controls": [
+    "PHY-01",
+    "PHY-02"
+   ]
+  },
+  {
+   "id": "A.7.2",
+   "theme": "Physical",
+   "title": "Physical entry",
+   "new_in_2022": false,
+   "library_controls": [
+    "PHY-01"
+   ]
+  },
+  {
+   "id": "A.7.3",
+   "theme": "Physical",
+   "title": "Securing offices, rooms and facilities",
+   "new_in_2022": false,
+   "library_controls": [
+    "PHY-01"
+   ]
+  },
+  {
+   "id": "A.7.4",
+   "theme": "Physical",
+   "title": "Physical security monitoring",
+   "new_in_2022": true,
+   "library_controls": [
+    "PHY-01",
+    "PHY-02"
+   ]
+  },
+  {
+   "id": "A.7.5",
+   "theme": "Physical",
+   "title": "Protecting against physical and environmental threats",
+   "new_in_2022": false,
+   "library_controls": [
+    "PHY-02",
+    "PHY-04"
+   ]
+  },
+  {
+   "id": "A.7.6",
+   "theme": "Physical",
+   "title": "Working in secure areas",
+   "new_in_2022": false,
+   "library_controls": [
+    "PHY-01"
+   ]
+  },
+  {
+   "id": "A.7.7",
+   "theme": "Physical",
+   "title": "Clear desk and clear screen",
+   "new_in_2022": false,
+   "library_controls": [
+    "END-04",
+    "PHY-03"
+   ]
+  },
+  {
+   "id": "A.7.8",
+   "theme": "Physical",
+   "title": "Equipment siting and protection",
+   "new_in_2022": false,
+   "library_controls": [
+    "PHY-04"
+   ]
+  },
+  {
+   "id": "A.7.9",
+   "theme": "Physical",
+   "title": "Security of assets off-premises",
+   "new_in_2022": false,
+   "library_controls": [
+    "AST-04",
+    "PHY-04"
+   ]
+  },
+  {
+   "id": "A.7.10",
+   "theme": "Physical",
+   "title": "Storage media",
+   "new_in_2022": false,
+   "library_controls": [
+    "AST-03",
+    "AST-04"
+   ]
+  },
+  {
+   "id": "A.7.11",
+   "theme": "Physical",
+   "title": "Supporting utilities",
+   "new_in_2022": false,
+   "library_controls": [
+    "PHY-02",
+    "PHY-04"
+   ]
+  },
+  {
+   "id": "A.7.12",
+   "theme": "Physical",
+   "title": "Cabling security",
+   "new_in_2022": false,
+   "library_controls": [
+    "PHY-02",
+    "PHY-04"
+   ]
+  },
+  {
+   "id": "A.7.13",
+   "theme": "Physical",
+   "title": "Equipment maintenance",
+   "new_in_2022": false,
+   "library_controls": [
+    "PHY-04"
+   ]
+  },
+  {
+   "id": "A.7.14",
+   "theme": "Physical",
+   "title": "Secure disposal or re-use of equipment",
+   "new_in_2022": false,
+   "library_controls": [
+    "AST-03"
+   ]
+  },
+  {
+   "id": "A.8.1",
+   "theme": "Technological",
+   "title": "User endpoint devices",
+   "new_in_2022": false,
+   "library_controls": [
+    "AST-04",
+    "END-01",
+    "END-03"
+   ]
+  },
+  {
+   "id": "A.8.2",
+   "theme": "Technological",
+   "title": "Privileged access rights",
+   "new_in_2022": false,
+   "library_controls": [
+    "ACC-08"
+   ]
+  },
+  {
+   "id": "A.8.3",
+   "theme": "Technological",
+   "title": "Information access restriction",
+   "new_in_2022": false,
+   "library_controls": [
+    "ACC-09",
+    "ACC-11"
+   ]
+  },
+  {
+   "id": "A.8.4",
+   "theme": "Technological",
+   "title": "Access to source code",
+   "new_in_2022": false,
+   "library_controls": [
+    "CHG-09"
+   ]
+  },
+  {
+   "id": "A.8.5",
+   "theme": "Technological",
+   "title": "Secure authentication",
+   "new_in_2022": false,
+   "library_controls": [
+    "ACC-03",
+    "ACC-04"
+   ]
+  },
+  {
+   "id": "A.8.6",
+   "theme": "Technological",
+   "title": "Capacity management",
+   "new_in_2022": false,
+   "library_controls": [
+    "BCP-06"
+   ]
+  },
+  {
+   "id": "A.8.7",
+   "theme": "Technological",
+   "title": "Protection against malware",
+   "new_in_2022": false,
+   "library_controls": [
+    "END-02"
+   ]
+  },
+  {
+   "id": "A.8.8",
+   "theme": "Technological",
+   "title": "Management of technical vulnerabilities",
+   "new_in_2022": false,
+   "library_controls": [
+    "VUL-01",
+    "VUL-03"
+   ]
+  },
+  {
+   "id": "A.8.9",
+   "theme": "Technological",
+   "title": "Configuration management",
+   "new_in_2022": true,
+   "library_controls": [
+    "CFG-01"
+   ]
+  },
+  {
+   "id": "A.8.10",
+   "theme": "Technological",
+   "title": "Information deletion",
+   "new_in_2022": true,
+   "library_controls": [
+    "CNF-03",
+    "CNF-04"
+   ]
+  },
+  {
+   "id": "A.8.11",
+   "theme": "Technological",
+   "title": "Data masking",
+   "new_in_2022": true,
+   "library_controls": [
+    "PRV-21"
+   ]
+  },
+  {
+   "id": "A.8.12",
+   "theme": "Technological",
+   "title": "Data leakage prevention",
+   "new_in_2022": true,
+   "library_controls": [
+    "CNF-05"
+   ]
+  },
+  {
+   "id": "A.8.13",
+   "theme": "Technological",
+   "title": "Information backup",
+   "new_in_2022": false,
+   "library_controls": [
+    "BCP-03",
+    "BCP-05"
+   ]
+  },
+  {
+   "id": "A.8.14",
+   "theme": "Technological",
+   "title": "Redundancy of information processing facilities",
+   "new_in_2022": false,
+   "library_controls": [
+    "BCP-07"
+   ]
+  },
+  {
+   "id": "A.8.15",
+   "theme": "Technological",
+   "title": "Logging",
+   "new_in_2022": false,
+   "library_controls": [
+    "LOG-02"
+   ]
+  },
+  {
+   "id": "A.8.16",
+   "theme": "Technological",
+   "title": "Monitoring activities",
+   "new_in_2022": true,
+   "library_controls": [
+    "NET-05",
+    "LOG-03"
+   ]
+  },
+  {
+   "id": "A.8.17",
+   "theme": "Technological",
+   "title": "Clock synchronization",
+   "new_in_2022": false,
+   "library_controls": [
+    "OPS-02"
+   ]
+  },
+  {
+   "id": "A.8.18",
+   "theme": "Technological",
+   "title": "Use of privileged utility programs",
+   "new_in_2022": false,
+   "library_controls": [
+    "OPS-03"
+   ]
+  },
+  {
+   "id": "A.8.19",
+   "theme": "Technological",
+   "title": "Installation of software on operational systems",
+   "new_in_2022": false,
+   "library_controls": [
+    "OPS-03"
+   ]
+  },
+  {
+   "id": "A.8.20",
+   "theme": "Technological",
+   "title": "Networks security",
+   "new_in_2022": false,
+   "library_controls": [
+    "NET-01"
+   ]
+  },
+  {
+   "id": "A.8.21",
+   "theme": "Technological",
+   "title": "Security of network services",
+   "new_in_2022": false,
+   "library_controls": [
+    "NET-03",
+    "NET-04"
+   ]
+  },
+  {
+   "id": "A.8.22",
+   "theme": "Technological",
+   "title": "Segregation of networks",
+   "new_in_2022": false,
+   "library_controls": [
+    "NET-02"
+   ]
+  },
+  {
+   "id": "A.8.23",
+   "theme": "Technological",
+   "title": "Web filtering",
+   "new_in_2022": true,
+   "library_controls": [
+    "OPS-04"
+   ]
+  },
+  {
+   "id": "A.8.24",
+   "theme": "Technological",
+   "title": "Use of cryptography",
+   "new_in_2022": false,
+   "library_controls": [
+    "CRY-01",
+    "CRY-02",
+    "CRY-03"
+   ]
+  },
+  {
+   "id": "A.8.25",
+   "theme": "Technological",
+   "title": "Secure development life cycle",
+   "new_in_2022": false,
+   "library_controls": [
+    "CHG-01"
+   ]
+  },
+  {
+   "id": "A.8.26",
+   "theme": "Technological",
+   "title": "Application security requirements",
+   "new_in_2022": false,
+   "library_controls": [
+    "CHG-10"
+   ]
+  },
+  {
+   "id": "A.8.27",
+   "theme": "Technological",
+   "title": "Secure system architecture and engineering principles",
+   "new_in_2022": false,
+   "library_controls": [
+    "CHG-10"
+   ]
+  },
+  {
+   "id": "A.8.28",
+   "theme": "Technological",
+   "title": "Secure coding",
+   "new_in_2022": true,
+   "library_controls": [
+    "VUL-04",
+    "CHG-08"
+   ]
+  },
+  {
+   "id": "A.8.29",
+   "theme": "Technological",
+   "title": "Security testing in development and acceptance",
+   "new_in_2022": false,
+   "library_controls": [
+    "VUL-04",
+    "CHG-04"
+   ]
+  },
+  {
+   "id": "A.8.30",
+   "theme": "Technological",
+   "title": "Outsourced development",
+   "new_in_2022": false,
+   "library_controls": [
+    "CHG-11"
+   ]
+  },
+  {
+   "id": "A.8.31",
+   "theme": "Technological",
+   "title": "Separation of development, test and production environments",
+   "new_in_2022": false,
+   "library_controls": [
+    "NET-02",
+    "CHG-07"
+   ]
+  },
+  {
+   "id": "A.8.32",
+   "theme": "Technological",
+   "title": "Change management",
+   "new_in_2022": false,
+   "library_controls": [
+    "CHG-03",
+    "CHG-05",
+    "CHG-06"
+   ]
+  },
+  {
+   "id": "A.8.33",
+   "theme": "Technological",
+   "title": "Test information",
+   "new_in_2022": false,
+   "library_controls": [
+    "CHG-07"
+   ]
+  },
+  {
+   "id": "A.8.34",
+   "theme": "Technological",
+   "title": "Protection of information systems during audit testing",
+   "new_in_2022": false,
+   "library_controls": [
+    "OPS-05"
+   ]
+  }
+ ]
+}

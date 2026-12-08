@@ -1,0 +1,4231 @@
+{
+ "source": "Drata automated test (monitor) catalog from a workspace export. Results, findings and run status removed.",
+ "count": 185,
+ "dcf_not_in_catalog": [
+  "DCF-218",
+  "DCF-285",
+  "DCF-335",
+  "DCF-346",
+  "DCF-406"
+ ],
+ "dcf_not_in_catalog_note": "These DCF codes are referenced by Drata tests but were not enabled in the exported workspace, so their names and statements are unknown here. Look them up in Drata before relying on the link.",
+ "tests": [
+  {
+   "test_id": 1,
+   "name": "Policies Cover Employee Access",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-1"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27017:2015",
+    "NIST SP 800-53"
+   ]
+  },
+  {
+   "test_id": 2,
+   "name": "Policies Cover Employee Confidentiality",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-1"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27017:2015",
+    "NIST SP 800-53"
+   ]
+  },
+  {
+   "test_id": 3,
+   "name": "Least Privilege Policy for Customer Data Access",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-2"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1"
+   ]
+  },
+  {
+   "test_id": 4,
+   "name": "SSL/TLS on Admin Page of Infrastructure Console",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-3"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1"
+   ]
+  },
+  {
+   "test_id": 5,
+   "name": "A Version Control System is being Used",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-4"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 6,
+   "name": "Only Authorized Employees Access Version Control",
+   "category": "VERSION_CONTROL",
+   "connections": [
+    "GITHUB"
+   ],
+   "controls": [
+    "DCF-4"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 7,
+   "name": "Only Authorized Employees Change Code",
+   "category": "VERSION_CONTROL",
+   "connections": [
+    "GITHUB"
+   ],
+   "controls": [
+    "DCF-4"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 8,
+   "name": "Formal Code Review Process",
+   "category": "VERSION_CONTROL",
+   "connections": [
+    "GITHUB"
+   ],
+   "controls": [
+    "DCF-5"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 9,
+   "name": "Production Code Changes Restricted",
+   "category": "VERSION_CONTROL",
+   "connections": [
+    "GITHUB"
+   ],
+   "controls": [
+    "DCF-6"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 11,
+   "name": "Contact Information Available to Customers",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-8"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "HIPAA",
+    "ISO 27001:2013",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 12,
+   "name": "Process for Responsible Disclosure",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-9"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 13,
+   "name": "System Access Control Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-10"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 16,
+   "name": "Information Security Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-13"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 17,
+   "name": "Maintains Organization Chart",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-14"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 18,
+   "name": "Risk Assessment Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-15"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 21,
+   "name": "Vulnerability Scanning",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 26,
+   "name": "Security Issues are Prioritized",
+   "category": "TICKETING",
+   "connections": [
+    "JIRA"
+   ],
+   "controls": [
+    "DCF-23"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "Cyber Essentials",
+    "ISO 27001:2013",
+    "NIST CSF",
+    "NIST SP 800-53"
+   ]
+  },
+  {
+   "test_id": 27,
+   "name": "SLA for Security Bugs",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-24"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "Cyber Essentials",
+    "ISO 27001:2013"
+   ]
+  },
+  {
+   "test_id": 28,
+   "name": "Disaster Recovery Plan",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-25"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 32,
+   "name": "Policies for Tracking Security Items",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-28"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 33,
+   "name": "Incident Response Plan (IRP)",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-159"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 34,
+   "name": "IRP Designates Responsible Team Members",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-29"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 35,
+   "name": "IRP Includes Lessons Learned",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-30"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 36,
+   "name": "Has a SDLC Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-31"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 37,
+   "name": "Has Security Policies",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-32"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "GDPR",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 38,
+   "name": "Policies are Acknowledged by Employees",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-32"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "GDPR",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 39,
+   "name": "Security Policies are Reviewed",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-33"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 40,
+   "name": "Security Team Designated",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-34"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "HIPAA",
+    "ISO 27001:2013",
+    "NIST CSF",
+    "NIST SP 800-53"
+   ]
+  },
+  {
+   "test_id": 42,
+   "name": "Policies for Security Awareness Training",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-36"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 43,
+   "name": "Security Awareness Training Completed",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-36"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 44,
+   "name": "Acceptable Use Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-37"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 45,
+   "name": "Employees Acknowledge the Acceptable Use Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-37"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 46,
+   "name": "Performance Evaluation Process",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-38"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "ISO 27001:2013",
+    "NIST CSF",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 47,
+   "name": "Employee Background Checks",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-39"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 48,
+   "name": "Contractors Acknowledge The Code of Conduct",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-40"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 49,
+   "name": "Contractors Acknowledge the Acceptable Use Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-40"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 50,
+   "name": "Contractor Background Checks",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-40"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 51,
+   "name": "Independent Board of Directors",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-41"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 54,
+   "name": "Formal Code of Conduct",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-44"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 55,
+   "name": "Employees Acknowledge the Code of Conduct",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-44"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 56,
+   "name": "Data Protection Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-45"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 57,
+   "name": "Employees Acknowledge Data Protection Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-45"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 58,
+   "name": "New Hire Contracts",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-46"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CMMC 2.0",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 59,
+   "name": "Job Descriptions",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-47"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 60,
+   "name": "Engineering Job Description",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-47"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 61,
+   "name": "Screen Lock Required on Employee Computers",
+   "category": "AGENT",
+   "connections": [],
+   "controls": [
+    "DCF-48"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 62,
+   "name": "Password Manager Required",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-49"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 63,
+   "name": "Password Manager Records on Employee Computers",
+   "category": "AGENT",
+   "connections": [],
+   "controls": [
+    "DCF-49"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 64,
+   "name": "Malware Detection Software Installed on Employee Computers",
+   "category": "AGENT",
+   "connections": [],
+   "controls": [
+    "DCF-50"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 65,
+   "name": "Security Patches Auto-Applied on Employee Computers",
+   "category": "AGENT",
+   "connections": [],
+   "controls": [
+    "DCF-51"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 66,
+   "name": "Hard-Disk Encryption Enabled on Employee Computers",
+   "category": "AGENT",
+   "connections": [],
+   "controls": [
+    "DCF-52"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 67,
+   "name": "Cryptography Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-53"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27017:2015",
+    "NIST SP 800-53"
+   ]
+  },
+  {
+   "test_id": 69,
+   "name": "Customer Data in Cloud Storage is Encrypted at Rest",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-54"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 70,
+   "name": "SSL/TLS Enforced on Company Website",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-55"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 71,
+   "name": "SSL/TLS Configuration has No Known Issues",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-55"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 72,
+   "name": "SSL Certificate has Not Expired",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-55"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 83,
+   "name": "MSAs Offered to Customers",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-64"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "NIST CSF",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 84,
+   "name": "Privacy Policy Publicly Available",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-65"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 85,
+   "name": "Terms of Service Publicly Available",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-66"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "ISO 27001:2013",
+    "NIST CSF",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 86,
+   "name": "MFA on Identity Provider",
+   "category": "IDENTITY",
+   "connections": [
+    "MICROSOFT_365"
+   ],
+   "controls": [
+    "DCF-67"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 87,
+   "name": "MFA on Version Control System",
+   "category": "VERSION_CONTROL",
+   "connections": [
+    "GITHUB"
+   ],
+   "controls": [
+    "DCF-67"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 88,
+   "name": "MFA on Cloud Infrastructure",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-67"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 89,
+   "name": "Internal Password Policy for Employees",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-68"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 94,
+   "name": "Terminated Version Control Accounts Removed",
+   "category": "VERSION_CONTROL",
+   "connections": [
+    "GITHUB"
+   ],
+   "controls": [
+    "DCF-70"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 95,
+   "name": "Infrastructure Accounts Properly Removed",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-70"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 96,
+   "name": "Employees have Unique Email Accounts",
+   "category": "IDENTITY",
+   "connections": [
+    "MICROSOFT_365"
+   ],
+   "controls": [
+    "DCF-71"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 97,
+   "name": "Employees have Unique Version Control Accounts",
+   "category": "VERSION_CONTROL",
+   "connections": [
+    "GITHUB"
+   ],
+   "controls": [
+    "DCF-71"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 98,
+   "name": "Employees have Unique Infrastructure Accounts",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-71"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 104,
+   "name": "Cloud Storage Public Access Disabled",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-75"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 106,
+   "name": "Has a Backup Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-169"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 107,
+   "name": "Database Backups",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-77",
+    "DCF-99"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 108,
+   "name": "Cloud Storage Buckets Versioned",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-78"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 109,
+   "name": "Logs are Centrally Stored",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-79"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 110,
+   "name": "Only Authorized Users can Access Log Sinks",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-79"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 111,
+   "name": "Logs are Retained for 365 Days",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-80"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27017:2015",
+    "ISO 27018:2019",
+    "NIST CSF",
+    "NIST SP 800-53"
+   ]
+  },
+  {
+   "test_id": 112,
+   "name": "Database CPU Monitored",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-81",
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 113,
+   "name": "Database Free Storage Space Monitored",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-81",
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 114,
+   "name": "Database Read I/O Monitored",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-81",
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 116,
+   "name": "NoSQL Cluster CPU Load Monitored",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-83"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 117,
+   "name": "NoSQL Cluster Storage Utilization Monitored",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-83",
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 118,
+   "name": "Infrastructure Instance CPU Monitored",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-84",
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 121,
+   "name": "Logs Monitored for Suspicious Activity",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-87"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 123,
+   "name": "Cloud Infrastructure Linked to Drata",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-89"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 127,
+   "name": "Security Policies Cover Encryption",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-93",
+    "DCF-181"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 128,
+   "name": "Physical Security Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-94"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 129,
+   "name": "Capacity and Usage Monitoring",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-95"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 131,
+   "name": "Autoscaling Configurations in Place",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-97"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 132,
+   "name": "Daily Backups Monitored",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-99"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 133,
+   "name": "Failed Backup Alerts Being Sent",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-99"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 134,
+   "name": "Failed Backups Addressed in Timely Manner",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-99"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 136,
+   "name": "Data Retention Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-101"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 137,
+   "name": "Data Classification Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-102"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 138,
+   "name": "Deleting Customer Data Upon Terminated Contract",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-103"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 141,
+   "name": "Clean Desk Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-106"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019"
+   ]
+  },
+  {
+   "test_id": 143,
+   "name": "Sensitive Data Disposal Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-107"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 190,
+   "name": "Policies are Acknowledged by Contractors",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-32"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "GDPR",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 191,
+   "name": "Contractors Acknowledge the Data Protection Policy",
+   "category": "POLICY",
+   "connections": [],
+   "controls": [
+    "DCF-45"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 199,
+   "name": "Former Personnel Offboarded",
+   "category": "IN_DRATA",
+   "connections": [],
+   "controls": [
+    "DCF-43"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "NIST CSF",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 205,
+   "name": "CloudTrail Log File Integrity Validation Enabled",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-478"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 206,
+   "name": "SQL freeable memory monitored",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 208,
+   "name": "Excessive Privileges Assigned",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-59",
+    "DCF-326",
+    "DCF-776"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 209,
+   "name": "External Exposure of Cloud Resources",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-75",
+    "DCF-85",
+    "DCF-218"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-218"
+   ],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 210,
+   "name": "Encryption in Transit",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-55"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 212,
+   "name": "Critical Vulnerabilities Addressed (AWS Inspector)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 213,
+   "name": "High Vulnerabilities Addressed (AWS Inspector)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 214,
+   "name": "MFA for AWS Root Account",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-90"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "ISO 27001:2022",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 215,
+   "name": "AWS IAM Password Minimum Length",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-68",
+    "DCF-346"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-346"
+   ],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 216,
+   "name": "AWS IAM Password Reuse",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-350"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CMMC 2.0",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST SP 800-171 Rev. 2",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 217,
+   "name": "AWS IAM Group-Based Access Control",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-776"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CMMC 2.0",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST SP 800-171 Rev. 2",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 218,
+   "name": "AWS EBS Volume Encryption",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-54"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 219,
+   "name": "AWS RDS Auto Minor Version Upgrade",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-152"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CMMC 2.0",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 220,
+   "name": "AWS RDS Public Access Restricted",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-75"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 221,
+   "name": "AWS S3 Bucket Access Logging",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-406"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CMMC 2.0",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1"
+   ]
+  },
+  {
+   "test_id": 222,
+   "name": "AWS CloudTrail Logs Encrypted",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-54"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 223,
+   "name": "AWS CMK Rotation",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-779"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CMMC 2.0",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST SP 800-171 Rev. 2",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 224,
+   "name": "AWS VPC Flow Logging",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-406"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CMMC 2.0",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1"
+   ]
+  },
+  {
+   "test_id": 225,
+   "name": "Hardware MFA for AWS Root Account",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-90"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "ISO 27001:2022",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 226,
+   "name": "AWS S3 Object-Level Logging for Read & Write Events",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-406"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CMMC 2.0",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1"
+   ]
+  },
+  {
+   "test_id": 227,
+   "name": "AWS Network ACLs Public Remote Server Administration Access Restricted",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-73"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 228,
+   "name": "AWS Security Groups Restrict Public RDP Access",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-73"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 229,
+   "name": "AWS IAM Unused Credentials",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-335"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-335"
+   ],
+   "frameworks": [
+    "CMMC 2.0",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1"
+   ]
+  },
+  {
+   "test_id": 230,
+   "name": "AWS IAM Principle of Least Privilege",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-776"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CMMC 2.0",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST SP 800-171 Rev. 2",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 231,
+   "name": "AWS EFS Encrypted at Rest",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-54"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 232,
+   "name": "AWS IAM Access Key Rotation",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-783"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 233,
+   "name": "AWS VPC Default Security Groups Restrict All Traffic",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-85"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 234,
+   "name": "AWS S3 HTTP Requests Denied",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-55"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 235,
+   "name": "Critical Vulnerabilities Addressed (Tenable Vulnerability Management)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 236,
+   "name": "High Vulnerabilities Addressed (Tenable Vulnerability Management)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 237,
+   "name": "Critical Vulnerabilities Addressed (Snyk)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 238,
+   "name": "High Vulnerabilities Addressed (Snyk)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 239,
+   "name": "Critical Vulnerabilities Addressed (Semgrep)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 240,
+   "name": "High Vulnerabilities Addressed (Semgrep)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 241,
+   "name": "Critical Vulnerabilities Addressed (Qualys)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 242,
+   "name": "High Vulnerabilities Addressed (Qualys)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 243,
+   "name": "Azure Log Alert for Create Policy Assignment",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-86",
+    "DCF-406",
+    "DCF-407"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 244,
+   "name": "Azure Log Alert for Delete Public IP Address",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-86",
+    "DCF-406",
+    "DCF-407"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 245,
+   "name": "Azure Log Alert for Delete Policy Assignment",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-86",
+    "DCF-406",
+    "DCF-407"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 246,
+   "name": "Azure Log Alert for Create or Update Network Security Group",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-86",
+    "DCF-406",
+    "DCF-407"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 247,
+   "name": "Azure Log Alert for Delete Network Security Group",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-86",
+    "DCF-406",
+    "DCF-407"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 248,
+   "name": "Azure Log Alert for Create or Update Security Solution",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-86",
+    "DCF-406",
+    "DCF-407"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 249,
+   "name": "Azure Log Alert for Delete Security Solution",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-86",
+    "DCF-406",
+    "DCF-407"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 250,
+   "name": "Azure Log Alert for Create or Update SQL Server Firewall Rule",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-86",
+    "DCF-406",
+    "DCF-407"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 251,
+   "name": "Azure Log Alert for Delete SQL Server Firewall Rule",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-86",
+    "DCF-406",
+    "DCF-407"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 252,
+   "name": "Azure Log Alert for Create or Update Public IP Address rule",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-86",
+    "DCF-406",
+    "DCF-407"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 253,
+   "name": "Azure Storage Accounts Accessed Via Private Endpoints",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-55",
+    "DCF-748"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 254,
+   "name": "Azure Key Vaults Key Expiration",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-779"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CMMC 2.0",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST SP 800-171 Rev. 2",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 256,
+   "name": "Azure SQL Servers Auditing",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-406",
+    "DCF-407"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-406"
+   ],
+   "frameworks": [
+    "CMMC 2.0",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 263,
+   "name": "Azure Storage Accounts Secure TLS Configuration",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-55",
+    "DCF-285"
+   ],
+   "controls_not_in_catalog": [
+    "DCF-285"
+   ],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 268,
+   "name": "Azure Network Security Group SSH Public Access Restricted",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-73"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 269,
+   "name": "Azure App Service Web App Redirects HTTP Traffic to HTTPS",
+   "category": "INFRASTRUCTURE",
+   "connections": [
+    "AZURE"
+   ],
+   "controls": [
+    "DCF-55"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 270,
+   "name": "Azure SQL Data Encryption",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-54"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 282,
+   "name": "Critical Vulnerabilities Addressed (CrowdStrike Falcon Exposure Management)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 283,
+   "name": "High Vulnerabilities Addressed (CrowdStrike Falcon Exposure Management)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 284,
+   "name": "Critical Vulnerabilities Addressed (SentinelOne Singularity Vulnerability Management)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 285,
+   "name": "High Vulnerabilities Addressed (SentinelOne Singularity Vulnerability Management)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 286,
+   "name": "Critical Vulnerabilities Addressed (Microsoft Defender Vulnerability Management)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 287,
+   "name": "High Vulnerabilities Addressed (Microsoft Defender Vulnerability Management)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 288,
+   "name": "Critical Vulnerabilities Addressed (Rapid7)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 289,
+   "name": "High Vulnerabilities Addressed (Rapid7)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 290,
+   "name": "AWS Database Writes I/O Monitored",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 291,
+   "name": "AWS Security Groups HTTP Access Restricted",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-85"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 292,
+   "name": "AWS EC2 Instances IMDSv1 Disabled",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-12"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27017:2015",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "PCI DSS v3.2.1",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 293,
+   "name": "AWS Classic Load Balancer Latency Monitored",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 294,
+   "name": "AWS Application Load Balancer Target Response Time Monitored",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 295,
+   "name": "AWS Classic Load Balancer Server Errors Monitored",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 296,
+   "name": "AWS Application Load Balancer Server Errors Monitored",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 297,
+   "name": "AWS Classic Load Balancer Unhealthy Hosts Monitored",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 298,
+   "name": "AWS Application Load Balancer Unhealthy Hosts Monitored",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 299,
+   "name": "AWS Application Load Balancer Redirects HTTP to HTTPS",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-55"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27018:2019",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 300,
+   "name": "AWS Lambda Error Rate Monitored",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 301,
+   "name": "AWS DynamoDB Point-in-Time Recovery Enabled",
+   "category": "INFRASTRUCTURE",
+   "connections": [],
+   "controls": [
+    "DCF-86"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CMMC 2.0",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 313,
+   "name": "Critical Vulnerabilities Addressed (Arnica)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 314,
+   "name": "High Vulnerabilities Addressed (Arnica)",
+   "category": "OBSERVABILITY",
+   "connections": [],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 315,
+   "name": "Critical Vulnerabilities Addressed (Aikido)",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "LEEN_AIKIDO"
+   ],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 316,
+   "name": "High Vulnerabilities Addressed (Aikido)",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "LEEN_AIKIDO"
+   ],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 317,
+   "name": "Critical Vulnerabilities Addressed (Wiz Vulnerability Management)",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "LEEN_WIZ_VMS"
+   ],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 318,
+   "name": "High Vulnerabilities Addressed (Wiz Vulnerability Management)",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "LEEN_WIZ_VMS"
+   ],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 319,
+   "name": "Critical Vulnerabilities Addressed (Wiz Code)",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "LEEN_WIZ_CODE"
+   ],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 320,
+   "name": "High Vulnerabilities Addressed (Wiz Code)",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "LEEN_WIZ_CODE"
+   ],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 323,
+   "name": "Critical Vulnerabilities Addressed (Orca Security)",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "LEEN_ORCA_SECURITY"
+   ],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 324,
+   "name": "High Vulnerabilities Addressed (Orca Security)",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "LEEN_ORCA_SECURITY"
+   ],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 325,
+   "name": "Critical Vulnerabilities Addressed (Upwind)",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "LEEN_UPWIND"
+   ],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 326,
+   "name": "High Vulnerabilities Addressed (Upwind)",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "LEEN_UPWIND"
+   ],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 327,
+   "name": "Critical Vulnerabilities Addressed (GitLab)",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "LEEN_GITLAB_VMS"
+   ],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  },
+  {
+   "test_id": 328,
+   "name": "High Vulnerabilities Addressed (GitLab)",
+   "category": "OBSERVABILITY",
+   "connections": [
+    "LEEN_GITLAB_VMS"
+   ],
+   "controls": [
+    "DCF-18"
+   ],
+   "controls_not_in_catalog": [],
+   "frameworks": [
+    "CCM v4",
+    "CCPA",
+    "CMMC 2.0",
+    "Cyber Essentials",
+    "GDPR",
+    "HIPAA",
+    "ISO 27001:2013",
+    "ISO 27001:2022",
+    "ISO 27701:2019",
+    "NIST CSF",
+    "NIST SP 800-171 Rev. 2",
+    "NIST SP 800-53",
+    "SOC 2"
+   ]
+  }
+ ]
+}

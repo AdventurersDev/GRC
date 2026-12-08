@@ -1,0 +1,104 @@
+{
+ "purpose": "Where this plugin's control library deliberately does not follow a Drata framework mapping. Every other Drata SOC 2 and GDPR requirement-to-DCF mapping is reproduced by an equivalent library control (checked by tests/run_tests.py, group 'drata-alignment').",
+ "status_as_of": "2026-12-07",
+ "rejected": [
+  {
+   "framework": "SOC2",
+   "requirement": "CC1.2",
+   "dcf": "DCF-19",
+   "library": "VUL-02",
+   "rationale": "A penetration test is a monitoring activity (CC4.1/CC7.1). It does not show board independence or oversight; use GOV-03 board minutes for CC1.2."
+  },
+  {
+   "framework": "SOC2",
+   "requirement": "CC3.1",
+   "dcf": "DCF-19",
+   "library": "VUL-02",
+   "rationale": "Pen test results inform risk identification (CC3.2) but do not specify objectives; CC3.1 is met by documented objectives (GOV-05, COM-01)."
+  },
+  {
+   "framework": "SOC2",
+   "requirement": "CC3.4",
+   "dcf": "DCF-19",
+   "library": "VUL-02",
+   "rationale": "An annual pen test is calendar-driven, not a change-impact assessment. Use RSK-04 for CC3.4; a pen test after a major change can be cited as supporting evidence."
+  },
+  {
+   "framework": "SOC2",
+   "requirement": "CC5.1",
+   "dcf": "DCF-19",
+   "library": "VUL-02",
+   "rationale": "Control selection is evidenced by the risk-to-control mapping (RSK-01/RSK-02, ACC-09), not by a test of controls."
+  },
+  {
+   "framework": "SOC2",
+   "requirement": "CC4.1",
+   "dcf": "DCF-56",
+   "library": "VND-04",
+   "rationale": "Signed vendor agreements are design evidence; ongoing evaluation of vendors is VND-03 (annual compliance review), which maps to CC4.1."
+  },
+  {
+   "framework": "SOC2",
+   "requirement": "CC4.2",
+   "dcf": "DCF-56",
+   "library": "VND-04",
+   "rationale": "Agreements do not communicate internal-control deficiencies; deficiency handling is GOV-08 and RSK-02."
+  },
+  {
+   "framework": "GDPR",
+   "requirement": "8",
+   "dcf": "DCF-115",
+   "library": "PRV-03",
+   "rationale": "Art. 8 concerns verifying parental authorisation for children's consent; that is PRV-04 (consent management incl. age-gating), not notice content."
+  },
+  {
+   "framework": "GDPR",
+   "requirement": "25",
+   "dcf": "DCF-65",
+   "library": "PRV-03",
+   "rationale": "Publishing a privacy notice is transparency (Arts. 12-14), not data protection by design or default; Art. 25 is PRV-11 and PRV-12."
+  },
+  {
+   "framework": "GDPR",
+   "requirement": "25",
+   "dcf": "DCF-115",
+   "library": "PRV-03",
+   "rationale": "Same as DCF-65: notice content does not evidence privacy by design or default."
+  },
+  {
+   "framework": "GDPR",
+   "requirement": "28",
+   "dcf": "DCF-531",
+   "library": "PRV-23",
+   "rationale": "A recipient register supports Arts. 15 and 19; processor contract obligations under Art. 28 are VND-05 and PRV-17."
+  },
+  {
+   "framework": "GDPR",
+   "requirement": "29",
+   "dcf": "DCF-531",
+   "library": "PRV-23",
+   "rationale": "Art. 29 (processing only on instructions) is evidenced by access restrictions and confidentiality terms (ACC-05, ACC-09, HR-02), not a disclosure register."
+  },
+  {
+   "framework": "GDPR",
+   "requirement": "28",
+   "dcf": "DCF-535",
+   "library": "GOV-09",
+   "rationale": "Drata's broad 'organizational context' control is split here: processor duties are VND-05/PRV-17."
+  },
+  {
+   "framework": "GDPR",
+   "requirement": "36",
+   "dcf": "DCF-535",
+   "library": "GOV-09",
+   "rationale": "Prior consultation is a DPIA outcome (PRV-10), not part of program scope."
+  },
+  {
+   "framework": "GDPR",
+   "requirement": "47",
+   "dcf": "DCF-535",
+   "library": "GOV-09",
+   "rationale": "Binding corporate rules are a transfer mechanism handled by PRV-15."
+  }
+ ]
+}

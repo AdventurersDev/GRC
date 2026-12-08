@@ -1,0 +1,4 @@
+interface:
+  display_name: "Readiness & Gaps"
+  short_description: "Prioritize compliance gaps and remediation"
+  default_prompt: "Use $compliance-readiness-gaps to assess readiness and build a remediation plan."

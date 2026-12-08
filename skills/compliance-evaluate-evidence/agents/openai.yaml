@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate Evidence"
+  short_description: "Assess evidence against framework requirements"
+  default_prompt: "Use $compliance-evaluate-evidence to check whether this evidence is sufficient."

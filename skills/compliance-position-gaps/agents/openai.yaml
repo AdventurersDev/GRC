@@ -1,0 +1,4 @@
+interface:
+  display_name: "Position Gaps"
+  short_description: "Strongest accurate framing of partial compliance"
+  default_prompt: "Use $compliance-position-gaps to write a management response for this audit exception."

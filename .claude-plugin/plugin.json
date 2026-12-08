@@ -1,0 +1,21 @@
+{
+  "name": "infosec-compliance",
+  "version": "1.2.0",
+  "description": "Information security and privacy compliance for SOC 2, ISO/IEC 27001, GDPR, HIPAA, the EU AI Act and CCPA/CPRA: full requirement catalogs, a 166-control library, Drata DCF controls and tests, policy and document templates, verified regulatory updates, a Norway layer, deadline and sampling scripts, and skills for guidance, evidence, readiness, risk, vendors, incidents and defensible framing of partial compliance. Company-neutral.",
+  "author": {
+    "name": "Tobias Gundhus"
+  },
+  "license": "MIT",
+  "keywords": [
+    "compliance",
+    "information security",
+    "SOC 2",
+    "ISO 27001",
+    "GDPR",
+    "HIPAA",
+    "EU AI Act",
+    "CCPA",
+    "evidence",
+    "audit readiness"
+  ]
+}
